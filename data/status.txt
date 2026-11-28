@@ -1,29 +1,79 @@
-2026-11-28T11:18:10.192Z
+2026-11-28T13:30:58.609Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
+[billa] kontrolujem: leták končí, hľadáme nový
+[billa] nájdené letáky: 1
+[kaufland] kontrolujem: kontrola dát na stránke
+[kaufland] uložené: kaufland/2026-11-26.json (672 zliav, 2026-11-26 až 2026-12-02)
+[lidl] kontrolujem: kontrola dát na stránke
+[tesco] kontrolujem: kontrola dát na stránke
+[coop] kontrolujem: kontrola dát na stránke
 [kraj] kontrolujem: kontrola dát na stránke
-  [ai] batch msgbatch_01UPAUP7uioDB3Hvg5C5qXLZ: 18 strán odoslaných
-  [ai] strana 1/18: 5 zliav (batch)
-  [ai] strana 2/18: 10 zliav (batch)
-  [ai] strana 3/18: 1 zliav (batch)
-  [ai] strana 4/18: 9 zliav (batch)
-  [ai] strana 5/18: 1 zliav (batch)
-  [ai] strana 6/18: 11 zliav (batch)
-  [ai] strana 7/18: 2 zliav (batch)
-  [ai] strana 8/18: 7 zliav (batch)
-  [ai] strana 9/18: 12 zliav (batch)
-  [ai] strana 10/18: 12 zliav (batch)
-  [ai] strana 11/18: 2 zliav (batch)
-  [ai] strana 12/18: 1 zliav (batch)
-  [ai] strana 13/18: 11 zliav (batch)
-  [ai] strana 14/18: 7 zliav (batch)
-  [ai] strana 15/18: 6 zliav (batch)
-  [ai] strana 16/18: 1 zliav (batch)
-  [ai] strana 17/18: 0 zliav (batch)
-  [ai] strana 18/18: 11 zliav (batch)
-[kraj] AI: 102 zliav (pôvodný parser 67), strán 18, model claude-sonnet-5-5, tokeny 38808/6417 (z cache 0 strán, batch 18), zahodených 0, opravených percent 1
-[kraj] uložené: kraj/2026-11-26.json (102 zliav, 2026-11-26 až 2026-12-02)
-[kraj] kraj/2026-11-26.json: znova zaradených 15 produktov do kategórií
-[classify] názvy na zaradenie: 54, typy od AI: 53, kategórie od AI: 54, slová od AI: 54
+[drogerie101] kontrolujem: kontrola dát na stránke
+  [ai] batch msgbatch_018boCNcDBBTLMKNi5saxj1J: 11 strán odoslaných
+  [ai] strana 1/11: 7 zliav (batch)
+  [ai] strana 2/11: 9 zliav (batch)
+  [ai] strana 3/11: 12 zliav (batch)
+  [ai] strana 4/11: 17 zliav (batch)
+  [ai] strana 5/11: 12 zliav (batch)
+  [ai] strana 6/11: 14 zliav (batch)
+  [ai] strana 7/11: 12 zliav (batch)
+  [ai] strana 8/11: 7 zliav (batch)
+  [ai] strana 9/11: 5 zliav (batch)
+  [ai] strana 10/11: 15 zliav (batch)
+  [ai] strana 11/11: 15 zliav (batch)
+[drogerie101] AI: 123 zliav (pôvodný parser 67), strán 11, model claude-sonnet-5-5, tokeny 24948/10171 (z cache 0 strán, batch 11), zahodených 2, opravených percent 0
+[drogerie101] uložené: drogerie101/2026-11-18.json (123 zliav, 2026-11-18 až 2026-12-01)
+[yeme] kontrolujem: kontrola dát na stránke
+[yeme] zmeny od 2026-11-27: 774 → 769 produktov, pribudlo 1, ubudlo 6, zmenená cena 0
+[yeme] uložené: yeme/2026-11-28.json (769 zliav, 2026-11-28 až 2026-11-29)
+[teta] kontrolujem: kontrola dát na stránke
+[teta] strana 0: 57 produktov doteraz
+[teta] strana 1: 113 produktov doteraz
+[teta] strana 2: 170 produktov doteraz
+[teta] strana 3: 226 produktov doteraz
+[teta] strana 4: 286 produktov doteraz
+[teta] strana 5: 341 produktov doteraz
+[teta] strana 6: 395 produktov doteraz
+[teta] strana 7: 447 produktov doteraz
+[teta] strana 8: 502 produktov doteraz
+[teta] strana 9: 556 produktov doteraz
+[teta] strana 10: 611 produktov doteraz
+[teta] strana 11: 663 produktov doteraz
+[teta] strana 12: 720 produktov doteraz
+[teta] strana 13: 778 produktov doteraz
+[teta] strana 14: 826 produktov doteraz
+[teta] strana 15: 870 produktov doteraz
+[teta] strana 16: 929 produktov doteraz
+[teta] strana 17: 987 produktov doteraz
+[teta] strana 18: 1047 produktov doteraz
+[teta] strana 19: 1107 produktov doteraz
+[teta] strana 20: 1167 produktov doteraz
+[teta] strana 21: 1227 produktov doteraz
+[teta] strana 22: 1287 produktov doteraz
+[teta] strana 23: 1346 produktov doteraz
+[teta] strana 24: 1402 produktov doteraz
+[teta] strana 25: 1453 produktov doteraz
+[teta] strana 26: 1507 produktov doteraz
+[teta] strana 27: 1562 produktov doteraz
+[teta] strana 28: 1616 produktov doteraz
+[teta] strana 29: 1676 produktov doteraz
+[teta] strana 30: 1735 produktov doteraz
+[teta] strana 31: 1795 produktov doteraz
+[teta] strana 32: 1855 produktov doteraz
+[teta] strana 33: 1915 produktov doteraz
+[teta] strana 34: 1975 produktov doteraz
+[teta] strana 35: 2027 produktov doteraz
+[teta] strana 36: 2085 produktov doteraz
+[teta] strana 37: 2144 produktov doteraz
+[teta] strana 38: 2162 produktov doteraz
+[teta] strana 39: 2162 produktov doteraz
+[teta] zmeny od 2026-11-27: 2261 → 2162 produktov, pribudlo 3, ubudlo 94, zmenená cena 5
+[teta] uložené: teta/2026-11-28.json (2162 zliav, 2026-11-28 až 2026-11-29)
+[kaufland] kaufland/2026-11-26.json: znova zaradených 175 produktov do kategórií
+[drogerie101] drogerie101/2026-11-18.json: znova zaradených 3 produktov do kategórií
+[yeme] yeme/2026-11-28.json: znova zaradených 268 produktov do kategórií
+[teta] teta/2026-11-28.json: znova zaradených 798 produktov do kategórií
+[classify] názvy na zaradenie: 127, typy od AI: 124, kategórie od AI: 127, slová od AI: 127
 index.json aktualizovaný
-[preklad] 8290 názvov, 2019 častí podrobností a podmienok; nových 96 (z 96), model claude-haiku-5-5, tokeny 1947/1101
+[preklad] 8349 názvov, 2042 častí podrobností a podmienok; nových 137 (z 137), model claude-haiku-5-5, tokeny 2949/7547
