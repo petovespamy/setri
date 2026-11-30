@@ -14,7 +14,7 @@ import { classifyAll, keyOf, loadCategoryCache } from "./classify.mjs";
 import { readFlyerWithAI, toAppDeals } from "./aiReader.mjs";
 import { translateAll } from "./translate.mjs";
 import { fillCondition, tidyCondition } from "./conditions.mjs";
-import { dedupeDeals } from "./utils.mjs";
+import { dedupeDeals, carryOverDeals } from "./utils.mjs";
 
 // Žiadne sieťové volanie nesmie visieť donekonečna (server, ktorý neodpovedá, by zablokoval celý beh):
 // stránky a PDF majú 60 sekúnd, AI odpovede 180 sekúnd. Po uplynutí sa volanie preruší a zvyšok behu pokračuje.
@@ -355,6 +355,29 @@ async function prune(index) {
  * Znova zaradí produkty do kategórií podľa aktuálnych pravidiel (categorize.mjs).
  * Vďaka tomu sa oprava pravidiel prejaví aj v letákoch, ktoré už máme stiahnuté.
  */
+async function carryOverAll(index) {
+  let changed = false;
+  for (const store of new Set(index.leaflets.map((l) => l.store))) {
+    if (only && store !== only) continue;
+    const mine = index.leaflets.filter((l) => l.store === store).sort((a, b) => a.validFrom.localeCompare(b.validFrom));
+    const loaded = [];
+    for (const l of mine) {
+      try {
+        const data = JSON.parse(await fs.readFile(path.join(DATA, l.file), "utf8"));
+        loaded.push({ ...data, meta: l });
+      } catch { /* súbor chýba – ohlási audit */ }
+    }
+    for (const j of carryOverDeals(loaded)) {
+      const { meta, ...data } = loaded[j];
+      await fs.writeFile(path.join(DATA, meta.file), JSON.stringify(data), "utf8");
+      if (meta.count !== undefined) meta.count = data.deals.length;
+      console.log(`[${store}] ${meta.file}: doplnené ponuky z predchádzajúceho letáku, ktorých platnosť ešte trvá`);
+      changed = true;
+    }
+  }
+  return changed;
+}
+
 async function recategorizeAll(index) {
   let changed = false;
   const aiCategories = await loadCategoryCache(DATA);
@@ -437,6 +460,7 @@ async function main() {
   await prune(index);
   changed = changed || index.leaflets.length !== before;
 
+  changed = (await carryOverAll(index)) || changed;
   changed = (await recategorizeAll(index)) || changed;
   changed = (await classifyAll(index, DATA, only)) || changed;
   changed = (await stampRevisions(index)) || changed;

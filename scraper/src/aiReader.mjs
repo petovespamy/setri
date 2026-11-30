@@ -17,7 +17,7 @@ import { guessCategory } from "./categorize.mjs";
 export const AI_READ_MODEL = process.env.AI_READ_MODEL || process.env.AI_TEST_MODEL || "claude-sonnet-5-5";
 
 /** Zmeň pri každej úprave promptu, aby sa staré výsledky z cache nepoužili. */
-const PROMPT_VERSION = "3-validity";
+const PROMPT_VERSION = "4-validity";
 const API = "https://api.anthropic.com/v1";
 const CACHE_KEEP_DAYS = 14;
 const BATCH_MIN_PAGES = 10;                       // pod tento počet strán sa batch nevypláca čakať
@@ -33,7 +33,7 @@ Pre každú zľavu uveď:
 - oldPrice: pôvodná (prečiarknutá) cena v eurách, alebo null, ak na letáku nie je
 - discountPercent: zľava v percentách ako celé číslo, ako je vytlačená na letáku, alebo null, ak na letáku nie je
 - condition: podmienka, za ktorej cena alebo zľava platí, krátko po slovensky a podľa letáku, napr. "pri kúpe 2 ks", "pri kúpe 4 ks", "s vernostnou kartou", "od 2 ks", "2+1 zdarma". Ak je cena bez podmienky, daj null.
-- from, to: dátum, od ktorého a do ktorého táto konkrétna zľava platí, ak ho leták uvádza pri nej alebo v záhlaví jej strany či sekcie (napr. pruh "od štvrtka 3. 12. do 6. 12." → from "3.12.", to "6.12."; "od piatka 4. 12." → from "4.12."; "od soboty 5. 12. do 6. 12." → from "5.12.", to "6.12."). Dátum píš ako "D.M." (deň.mesiac.). Platí aj pre dátum priamo pri produkte ("platí od 23. 11." → from "23.11."). Ak pruh uvádza len deň v týždni bez dátumu, nič neuvádzaj. Pozor: drobný text v pätičke strany ("Ponuka tovaru v letáku platí od … do …") je len všeobecná pätička, ten NEpoužívaj. Ak pri zľave žiadny vlastný dátum nie je, from ani to neuvádzaj.
+- from, to: dátum, od ktorého a do ktorého táto konkrétna zľava platí, ak ho leták uvádza pri nej alebo v záhlaví jej strany či sekcie (napr. pruh "od štvrtka 3. 12. do 6. 12." → from "3.12.", to "6.12."; "od piatka 4. 12." → from "4.12."; "od soboty 5. 12. do 6. 12." → from "5.12.", to "6.12."). Dátum píš ako "D.M." (deň.mesiac.). Platí aj pre dátum priamo pri produkte ("platí od 23. 11." → from "23.11."). Ak pruh uvádza len deň v týždni bez dátumu, nič neuvádzaj. Aj pätička strany ("Akciové ponuky platia od 11. 11. do 8. 12. 2026") platí pre všetky zľavy na tej strane, takže z nej tiež vezmi from a to (rok vynechaj). Ak pri zľave nie je žiadny dátum, from ani to neuvádzaj.
 
 Dôležité:
 - Ak cena platí len pri kúpe viacerých kusov alebo len s kartou, VŽDY to uveď v condition. Nikdy takú cenu nevydávaj za bežnú.
@@ -324,10 +324,11 @@ export function toAppDeals(raw, { validFrom, validTo } = {}) {
 
     // Vlastná platnosť ponuky (vf/vt): len ak je v letáku a leží vnútri platnosti letáku a je užšia než leták.
     if (validFrom && validTo) {
+      const maxEnd = new Date(Date.parse(validTo) + 60 * 86400000).toISOString().slice(0, 10); // vlastná platnosť môže presahovať leták (brožúry), nie však o viac než 60 dní
       const f = isoFromSk(r.from, validFrom, validTo);
       const t = isoFromSk(r.to, validFrom, validTo);
       if (f && f > validFrom && f <= validTo) deal.vf = f;
-      if (t && t < validTo && t >= validFrom && (!deal.vf || t >= deal.vf)) deal.vt = t;
+      if (t && t !== validTo && t >= validFrom && t <= maxEnd && (!deal.vf || t >= deal.vf)) deal.vt = t;
     }
 
     const key = `${deal.n}|${deal.p ?? ""}|${deal.o ?? ""}|${deal.q ?? ""}|${deal.vf ?? ""}|${deal.vt ?? ""}`.toLowerCase();
