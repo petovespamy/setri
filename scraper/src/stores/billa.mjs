@@ -1,5 +1,6 @@
 // Billa: aktuálny a budúci leták sú na stránke billa.sk ako PDF (Publitas).
 // Budúci leták sa na stránke objaví pár dní pred začiatkom platnosti.
+import { fetchRetry } from "../utils.mjs";
 
 const PAGES = [
   "https://www.billa.sk/letaky-a-akcie/letaky",
@@ -10,7 +11,7 @@ const USER_AGENT =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15";
 
 async function getHtml(url) {
-  const res = await fetch(url, { headers: { "user-agent": USER_AGENT, "accept-language": "sk-SK,sk;q=0.9" } });
+  const res = await fetchRetry(url, { headers: { "user-agent": USER_AGENT, "accept-language": "sk-SK,sk;q=0.9" } });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   const raw = await res.text();
   // Stránka ukladá dáta ako JSON, takže znaky sú zakódované (/, <, &).

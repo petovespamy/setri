@@ -14,6 +14,7 @@ import { classifyAll, keyOf, loadCategoryCache } from "./classify.mjs";
 import { readFlyerWithAI, toAppDeals } from "./aiReader.mjs";
 import { translateAll } from "./translate.mjs";
 import { fillCondition, tidyCondition } from "./conditions.mjs";
+import { dedupeDeals } from "./utils.mjs";
 
 // Žiadne sieťové volanie nesmie visieť donekonečna (server, ktorý neodpovedá, by zablokoval celý beh):
 // stránky a PDF majú 60 sekúnd, AI odpovede 180 sekúnd. Po uplynutí sa volanie preruší a zvyšok behu pokračuje.
@@ -198,7 +199,7 @@ async function processStore(store, index) {
           continue;
         }
         const read = await readWithAI(store.id, lf.pdf, lf.deals);
-        lf.deals = read.deals;
+        lf.deals = dedupeDeals(read.deals);
         lf.ai = read.ai;
         if (!read.ai) {
           console.error(`[${store.id}] POZOR: leták ${lf.validFrom} až ${lf.validTo} prečítal len záložný parser, môže byť neúplný. Pri ďalšom behu sa AI skúsi znova.`);
@@ -287,7 +288,7 @@ async function processStore(store, index) {
     let aiRead;
     if (AI_STORES.has(store.id) && process.env.ANTHROPIC_API_KEY) {
       const read = await readWithAI(store.id, pdf, deals);
-      deals = read.deals;
+      deals = dedupeDeals(read.deals);
       aiRead = read.ai;
       if (!read.ai) {
         console.error(`[${store.id}] POZOR: leták ${validity.validFrom} až ${validity.validTo} prečítal len záložný parser, môže byť neúplný. Pri ďalšom behu sa AI skúsi znova.`);

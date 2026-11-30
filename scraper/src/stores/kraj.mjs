@@ -2,13 +2,14 @@
 // Leták je PDF; platnosť je napísaná v popise publikácie ("Ponuka platí od 22. 10. do 28. 10. 2026").
 import { readPdfPages } from "../pdf.mjs";
 import { parseKraj } from "../krajParser.mjs";
+import { fetchRetry } from "../utils.mjs";
 
 const PAGE = "https://www.krajpotravin.sk/aktualna-ponuka";
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15";
 const pad = (n) => String(n).padStart(2, "0");
 
 async function text(url) {
-  const res = await fetch(url, { headers: { "user-agent": UA } });
+  const res = await fetchRetry(url, { headers: { "user-agent": UA } });
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
   return res.text();
 }
@@ -31,7 +32,7 @@ export default {
         continue;
       }
       if (known.has(pdf)) continue;
-      const res = await fetch(pdf, { headers: { "user-agent": UA } });
+      const res = await fetchRetry(pdf, { headers: { "user-agent": UA } });
       if (!res.ok) throw new Error(`PDF ${pdf}: HTTP ${res.status}`);
       const pdfBytes = Buffer.from(await res.arrayBuffer());
       const pages = await readPdfPages(pdfBytes.buffer.slice(pdfBytes.byteOffset, pdfBytes.byteOffset + pdfBytes.byteLength));
