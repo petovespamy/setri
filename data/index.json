@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T13:46:17.624Z",
+  "updatedAt": "2026-11-30T13:54:32.385Z",
   "leaflets": [
     {
       "store": "billa",
@@ -15,7 +15,7 @@
       "validFrom": "2026-11-25",
       "validTo": "2026-12-01",
       "source": "https://view.publitas.com/64070/3552309/pdfs/0b34f835-67c8-457c-86fd-e359678a25a9.pdf",
-      "rev": "902470d493"
+      "rev": "ec11d6ce56"
     },
     {
       "store": "billa",
@@ -24,7 +24,7 @@
       "validTo": "2026-12-08",
       "source": "https://view.publitas.com/64070/3577404/pdfs/2d6fcf54-99af-4029-889d-823d20e1a0a5.pdf",
       "ai": true,
-      "rev": "579b87031b",
+      "rev": "7c567ecb16",
       "count": 711
     },
     {

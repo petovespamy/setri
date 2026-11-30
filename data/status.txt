@@ -1,4 +1,4 @@
-2026-11-30T13:46:19.159Z
+2026-11-30T13:54:32.522Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [billa] preskakujem (aktuálny leták platí do 2026-12-01)
@@ -53,7 +53,5 @@ WARN: [coop] podozrivo málo zliav (0), leták neukladám
 [teta] strana 38: 2161 produktov doteraz
 [teta] strana 39: 2161 produktov doteraz
 [teta] zmeny od 2026-11-29: 2162 → 2161 produktov, pribudlo 0, ubudlo 1, zmenená cena 2
-[lidl] lidl/2026-11-30.json: znova zaradených 2 produktov do kategórií
-[classify] názvy na zaradenie: 3, typy od AI: 3, kategórie od AI: 3, slová od AI: 3
 index.json aktualizovaný
-[preklad] 8842 názvov, 2283 častí podrobností a podmienok; nových 7 (z 7), model claude-haiku-5-5, tokeny 861/92
+[preklad] 8842 názvov, 2283 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
