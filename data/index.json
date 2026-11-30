@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T13:42:28.315Z",
+  "updatedAt": "2026-11-30T12:48:07.674Z",
   "leaflets": [
     {
       "store": "billa",
@@ -16,6 +16,15 @@
       "validTo": "2026-12-01",
       "source": "https://view.publitas.com/64070/3552309/pdfs/0b34f835-67c8-457c-86fd-e359678a25a9.pdf",
       "rev": "267bc4023c"
+    },
+    {
+      "store": "billa",
+      "file": "billa/2026-12-02.json",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-08",
+      "source": "https://view.publitas.com/64070/3577404/pdfs/2d6fcf54-99af-4029-889d-823d20e1a0a5.pdf",
+      "ai": true,
+      "rev": "9d63241699"
     },
     {
       "store": "coop",
@@ -60,8 +69,8 @@
       "validFrom": "2026-11-26",
       "validTo": "2026-12-02",
       "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-11-26",
-      "count": 675,
-      "rev": "54918a9f9e"
+      "count": 660,
+      "rev": "45ce1a17f7"
     },
     {
       "store": "kraj",
@@ -84,15 +93,6 @@
     },
     {
       "store": "lidl",
-      "file": "lidl/2026-11-16.json",
-      "validFrom": "2026-11-16",
-      "validTo": "2026-11-22",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1d0a9-8597-7b22-9bbc-7240942c8f71/Aktualny-letak-Platny-od-16-11-2026-01.pdf",
-      "count": 126,
-      "rev": "c5cb92be1b"
-    },
-    {
-      "store": "lidl",
       "file": "lidl/2026-11-23.json",
       "validFrom": "2026-11-23",
       "validTo": "2026-11-29",
@@ -105,9 +105,10 @@
       "file": "lidl/2026-11-30.json",
       "validFrom": "2026-11-30",
       "validTo": "2026-12-06",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a21d2e-847d-7e3b-ada4-e800dd6e5d28/Letak-OD-PONDELKA-Platny-od-30-11-2026-00.pdf",
-      "count": 675,
-      "rev": "e69e21347a"
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a21d2e-847d-7e3b-ada4-e800dd6e5d28/Aktualny-letak-Platny-od-30-11-2026-01.pdf",
+      "count": 676,
+      "ai": true,
+      "rev": "0b00e7b5ca"
     },
     {
       "store": "tesco",
@@ -129,13 +130,14 @@
       "rev": "7508c30f75"
     },
     {
-      "store": "teta",
-      "file": "teta/2026-11-21.json",
-      "validFrom": "2026-11-21",
-      "validTo": "2026-11-22",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-11-21",
-      "count": 573,
-      "rev": "870d116827"
+      "store": "tesco",
+      "file": "tesco/2026-12-02.json",
+      "validFrom": "2026-12-02",
+      "validTo": "2026-12-06",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/c129d58c-c5c5-4965-b328-418adc3c23d5/20261126005200863_2026_P40_SK_HM-CHM.pdf",
+      "count": 530,
+      "ai": true,
+      "rev": "7080ca42eb"
     },
     {
       "store": "teta",
@@ -210,13 +212,13 @@
       "rev": "d2a230876e"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-11-21.json",
-      "validFrom": "2026-11-21",
-      "validTo": "2026-11-22",
-      "source": "https://www.yeme.sk/hrdinovia#2026-11-21",
-      "count": 761,
-      "rev": "de21a5f8a9"
+      "store": "teta",
+      "file": "teta/2026-11-30.json",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-01",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-11-30",
+      "count": 2161,
+      "rev": "7c6fd0b3d4"
     },
     {
       "store": "yeme",
@@ -289,6 +291,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-11-29",
       "count": 769,
       "rev": "5291f70771"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-11-30.json",
+      "validFrom": "2026-11-30",
+      "validTo": "2026-12-01",
+      "source": "https://www.yeme.sk/hrdinovia#2026-11-30",
+      "count": 762,
+      "rev": "17c6e629d1"
     }
   ]
 }

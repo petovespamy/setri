@@ -1,34 +1,135 @@
-2026-11-29T13:42:29.715Z
+2026-11-30T12:50:09.911Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [billa] kontrolujem: leták končí, hľadáme nový
-WARN:   [billa] https://www.billa.sk/letaky-a-akcie/letaky: HTTP 403
-WARN:   [billa] https://www.billa.sk/letaky-a-akcie%2Fletaky?tab=letaky-a-akcie/buduci-letak: HTTP 403
-[billa] nájdené letáky: 0
+[billa] nájdené letáky: 2
+[billa] sťahujem https://view.publitas.com/64070/3577404/pdfs/2d6fcf54-99af-4029-889d-823d20e1a0a5.pdf
+  [ai] batch msgbatch_01VUh9t4jocKGJvaqsSyoa3Q: 29 strán odoslaných
+  [ai] strana 1/29: 11 zliav (batch)
+  [ai] strana 2/29: 10 zliav (batch)
+  [ai] strana 3/29: 10 zliav (batch)
+  [ai] strana 4/29: 10 zliav (batch)
+  [ai] strana 5/29: 12 zliav (batch)
+  [ai] strana 6/29: 12 zliav (batch)
+  [ai] strana 7/29: 11 zliav (batch)
+  [ai] strana 8/29: 11 zliav (batch)
+  [ai] strana 9/29: 12 zliav (batch)
+  [ai] strana 10/29: 10 zliav (batch)
+  [ai] strana 11/29: 22 zliav (batch)
+  [ai] strana 12/29: 8 zliav (batch)
+  [ai] strana 13/29: 11 zliav (batch)
+  [ai] strana 14/29: 9 zliav (batch)
+  [ai] strana 15/29: 12 zliav (batch)
+  [ai] strana 16/29: 7 zliav (batch)
+  [ai] strana 17/29: 11 zliav (batch)
+  [ai] strana 18/29: 11 zliav (batch)
+  [ai] strana 19/29: 11 zliav (batch)
+  [ai] strana 20/29: 11 zliav (batch)
+  [ai] strana 21/29: 11 zliav (batch)
+  [ai] strana 22/29: 10 zliav (batch)
+  [ai] strana 23/29: 11 zliav (batch)
+  [ai] strana 24/29: 11 zliav (batch)
+  [ai] strana 25/29: 5 zliav (batch)
+  [ai] strana 26/29: 5 zliav (batch)
+  [ai] strana 27/29: 4 zliav (batch)
+  [ai] strana 28/29: 0 zliav (batch)
+  [ai] strana 29/29: 0 zliav (batch)
+[billa] AI: 279 zliav (pôvodný parser 224), strán 29, model claude-sonnet-5-5, tokeny 65772/19810 (z cache 0 strán, batch 29), zahodených 0, opravených percent 1
+[billa] uložené: billa/2026-12-02.json (279 zliav, 2026-12-02 až 2026-12-08)
 [kaufland] kontrolujem: kontrola dát na stránke
-[kaufland] uložené: kaufland/2026-11-26.json (675 zliav, 2026-11-26 až 2026-12-02)
+[kaufland] uložené: kaufland/2026-11-26.json (660 zliav, 2026-11-26 až 2026-12-02)
 [lidl] kontrolujem: kontrola dát na stránke
+  [lidl] sťahujem online-letak-platny-od-30-11-2026
+  [ai] 122 strán z cache (neplatí sa znova)
+  [ai] strana 26/124: 9 zliav
+  [ai] strana 32/124: 9 zliav
+[lidl] AI: 677 zliav (pôvodný parser 76), strán 124, model claude-sonnet-5-5, tokeny 3864/932 (z cache 122 strán, batch 0), zahodených 7, opravených percent 8
+[lidl] uložené: lidl/2026-11-30.json (676 zliav, 2026-11-30 až 2026-12-06)
 [tesco] kontrolujem: kontrola dát na stránke
+  [tesco] sťahujem tesco-letak-2026-12-02
+  [tesco] záložný parser: 482 ponúk z 494 cien na letáku
+WARN:   [tesco] nespárované: strana 6: cena 0.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 9.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 14.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 17.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 17.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 19.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 23.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 34.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 16.99 bez názvu
+WARN:   [tesco] nespárované: strana 23: cena 32.99 bez názvu
+WARN:   [tesco] nespárované: strana 30: cena 0.55, názov "7 Days croissant s arašidovou príchuťou a kakaovou náplňou" nevyzerá správne
+WARN:   [tesco] nespárované: strana 36: cena 35.99 bez názvu
+  [ai] batch msgbatch_01AH8E6g6HebVmCZUhUEkr3R: 53 strán odoslaných
+  [ai] strana 1/53: 13 zliav (batch)
+  [ai] strana 2/53: 14 zliav (batch)
+  [ai] strana 3/53: 7 zliav (batch)
+  [ai] strana 4/53: 10 zliav (batch)
+  [ai] strana 5/53: 10 zliav (batch)
+  [ai] strana 6/53: 12 zliav (batch)
+  [ai] strana 7/53: 11 zliav (batch)
+  [ai] strana 8/53: 10 zliav (batch)
+  [ai] strana 9/53: 4 zliav (batch)
+  [ai] strana 10/53: 6 zliav (batch)
+  [ai] strana 11/53: 7 zliav (batch)
+  [ai] strana 12/53: 0 zliav (batch)
+  [ai] strana 13/53: 15 zliav (batch)
+  [ai] strana 14/53: 12 zliav (batch)
+  [ai] strana 15/53: 15 zliav (batch)
+  [ai] strana 16/53: 12 zliav (batch)
+  [ai] strana 17/53: 15 zliav (batch)
+  [ai] strana 18/53: 12 zliav (batch)
+  [ai] strana 19/53: 12 zliav (batch)
+  [ai] strana 20/53: 5 zliav (batch)
+  [ai] strana 21/53: 4 zliav (batch)
+  [ai] strana 22/53: 4 zliav (batch)
+  [ai] strana 23/53: 10 zliav (batch)
+  [ai] strana 24/53: 7 zliav (batch)
+  [ai] strana 25/53: 6 zliav (batch)
+  [ai] strana 26/53: 10 zliav (batch)
+  [ai] strana 27/53: 9 zliav (batch)
+  [ai] strana 28/53: 6 zliav (batch)
+  [ai] strana 29/53: 9 zliav (batch)
+  [ai] strana 30/53: 12 zliav (batch)
+  [ai] strana 31/53: 16 zliav (batch)
+  [ai] strana 32/53: 15 zliav (batch)
+  [ai] strana 33/53: 15 zliav (batch)
+  [ai] strana 34/53: 15 zliav (batch)
+  [ai] strana 35/53: 14 zliav (batch)
+  [ai] strana 36/53: 12 zliav (batch)
+  [ai] strana 37/53: 12 zliav (batch)
+  [ai] strana 38/53: 15 zliav (batch)
+  [ai] strana 39/53: 11 zliav (batch)
+  [ai] strana 40/53: 12 zliav (batch)
+  [ai] strana 41/53: 14 zliav (batch)
+  [ai] strana 42/53: 13 zliav (batch)
+  [ai] strana 43/53: 12 zliav (batch)
+  [ai] strana 44/53: 13 zliav (batch)
+  [ai] strana 45/53: 12 zliav (batch)
+  [ai] strana 46/53: 16 zliav (batch)
+  [ai] strana 47/53: 15 zliav (batch)
+  [ai] strana 48/53: 1 zliav (batch)
+  [ai] strana 49/53: 5 zliav (batch)
+  [ai] strana 50/53: 5 zliav (batch)
+  [ai] strana 51/53: 9 zliav (batch)
+  [ai] strana 52/53: 1 zliav (batch)
+  [ai] strana 53/53: 0 zliav (batch)
+[tesco] AI: 530 zliav (pôvodný parser 482), strán 53, model claude-sonnet-5-5, tokeny 99428/37093 (z cache 0 strán, batch 53), zahodených 2, opravených percent 1
+[tesco] uložené: tesco/2026-12-02.json (530 zliav, 2026-12-02 až 2026-12-06)
 [coop] kontrolujem: kontrola dát na stránke
+WARN: [coop] podozrivo málo zliav (0), leták neukladám
 [kraj] kontrolujem: kontrola dát na stránke
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:11:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:21:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:181:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:427:20)
 [drogerie101] kontrolujem: kontrola dát na stránke
 [yeme] kontrolujem: kontrola dát na stránke
-[yeme] zmeny od 2026-11-28: 769 → 769 produktov, pribudlo 0, ubudlo 0, zmenená cena 0
-[yeme] uložené: yeme/2026-11-29.json (769 zliav, 2026-11-29 až 2026-11-30)
+[yeme] zmeny od 2026-11-29: 769 → 762 produktov, pribudlo 2, ubudlo 9, zmenená cena 0
+[yeme] uložené: yeme/2026-11-30.json (762 zliav, 2026-11-30 až 2026-12-01)
 [teta] kontrolujem: kontrola dát na stránke
 [teta] strana 0: 57 produktov doteraz
 [teta] strana 1: 113 produktov doteraz
 [teta] strana 2: 170 produktov doteraz
 [teta] strana 3: 226 produktov doteraz
 [teta] strana 4: 286 produktov doteraz
-[teta] strana 5: 342 produktov doteraz
+[teta] strana 5: 341 produktov doteraz
 [teta] strana 6: 395 produktov doteraz
 [teta] strana 7: 447 produktov doteraz
 [teta] strana 8: 502 produktov doteraz
@@ -46,29 +147,38 @@ ERROR: [kraj] CHYBA: TypeError: fetch failed
 [teta] strana 20: 1167 produktov doteraz
 [teta] strana 21: 1227 produktov doteraz
 [teta] strana 22: 1287 produktov doteraz
-[teta] strana 23: 1341 produktov doteraz
-[teta] strana 24: 1396 produktov doteraz
-[teta] strana 25: 1454 produktov doteraz
-[teta] strana 26: 1512 produktov doteraz
-[teta] strana 27: 1570 produktov doteraz
-[teta] strana 28: 1628 produktov doteraz
-[teta] strana 29: 1680 produktov doteraz
-[teta] strana 30: 1736 produktov doteraz
-[teta] strana 31: 1795 produktov doteraz
-[teta] strana 32: 1855 produktov doteraz
-[teta] strana 33: 1915 produktov doteraz
-[teta] strana 34: 1974 produktov doteraz
+[teta] strana 23: 1346 produktov doteraz
+[teta] strana 24: 1398 produktov doteraz
+[teta] strana 25: 1451 produktov doteraz
+[teta] strana 26: 1511 produktov doteraz
+[teta] strana 27: 1569 produktov doteraz
+[teta] strana 28: 1626 produktov doteraz
+[teta] strana 29: 1685 produktov doteraz
+[teta] strana 30: 1742 produktov doteraz
+[teta] strana 31: 1794 produktov doteraz
+[teta] strana 32: 1849 produktov doteraz
+[teta] strana 33: 1908 produktov doteraz
+[teta] strana 34: 1968 produktov doteraz
 [teta] strana 35: 2027 produktov doteraz
-[teta] strana 36: 2085 produktov doteraz
+[teta] strana 36: 2084 produktov doteraz
 [teta] strana 37: 2144 produktov doteraz
-[teta] strana 38: 2162 produktov doteraz
-[teta] strana 39: 2162 produktov doteraz
-[teta] zmeny od 2026-11-28: 2162 → 2162 produktov, pribudlo 0, ubudlo 0, zmenená cena 2
-[teta] uložené: teta/2026-11-29.json (2162 zliav, 2026-11-29 až 2026-11-30)
-odstránený starý leták teta/2026-11-20.json
-odstránený starý leták yeme/2026-11-20.json
-[kaufland] kaufland/2026-11-26.json: znova zaradených 176 produktov do kategórií
-[yeme] yeme/2026-11-29.json: znova zaradených 269 produktov do kategórií
-[teta] teta/2026-11-29.json: znova zaradených 798 produktov do kategórií
+[teta] strana 38: 2161 produktov doteraz
+[teta] strana 39: 2161 produktov doteraz
+[teta] zmeny od 2026-11-29: 2162 → 2161 produktov, pribudlo 0, ubudlo 1, zmenená cena 2
+[teta] uložené: teta/2026-11-30.json (2161 zliav, 2026-11-30 až 2026-12-01)
+odstránený starý leták lidl/2026-11-16.json
+odstránený starý leták teta/2026-11-21.json
+odstránený starý leták yeme/2026-11-21.json
+[billa] billa/2026-12-02.json: znova zaradených 17 produktov do kategórií
+[kaufland] kaufland/2026-11-26.json: znova zaradených 174 produktov do kategórií
+[lidl] lidl/2026-11-30.json: znova zaradených 192 produktov do kategórií
+[tesco] tesco/2026-12-02.json: znova zaradených 17 produktov do kategórií
+[yeme] yeme/2026-11-30.json: znova zaradených 268 produktov do kategórií
+[teta] teta/2026-11-30.json: znova zaradených 797 produktov do kategórií
+[classify] batch msgbatch_0128XPhXrcc9nggsMd35zxjf: 17 dávok
+[classify] batch hotový: 17 z 17 dávok, zvyšok dobehne bežne
+[classify] názvy na zaradenie: 671, typy od AI: 644, kategórie od AI: 671, slová od AI: 671
 index.json aktualizovaný
-[preklad] 8345 názvov, 2043 častí podrobností a podmienok; nových 4 (z 4), model claude-haiku-5-5, tokeny 825/56
+  [preklad] batch msgbatch_01QSFmK6xe5TCCMetcC2AJZT: 6 dávok
+ERROR:   [preklad] batch dávka 4: Unexpected end of JSON input
+[preklad] 8841 názvov, 2278 častí podrobností a podmienok; nových 853 (z 853), model claude-haiku-5-5, tokeny 16095/26226
