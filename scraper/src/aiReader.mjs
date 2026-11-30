@@ -17,7 +17,7 @@ import { guessCategory } from "./categorize.mjs";
 export const AI_READ_MODEL = process.env.AI_READ_MODEL || process.env.AI_TEST_MODEL || "claude-sonnet-5-5";
 
 /** Zmeň pri každej úprave promptu, aby sa staré výsledky z cache nepoužili. */
-const PROMPT_VERSION = "2-compact";
+const PROMPT_VERSION = "3-validity";
 const API = "https://api.anthropic.com/v1";
 const CACHE_KEEP_DAYS = 14;
 const BATCH_MIN_PAGES = 10;                       // pod tento počet strán sa batch nevypláca čakať
@@ -33,6 +33,7 @@ Pre každú zľavu uveď:
 - oldPrice: pôvodná (prečiarknutá) cena v eurách, alebo null, ak na letáku nie je
 - discountPercent: zľava v percentách ako celé číslo, ako je vytlačená na letáku, alebo null, ak na letáku nie je
 - condition: podmienka, za ktorej cena alebo zľava platí, krátko po slovensky a podľa letáku, napr. "pri kúpe 2 ks", "pri kúpe 4 ks", "s vernostnou kartou", "od 2 ks", "2+1 zdarma". Ak je cena bez podmienky, daj null.
+- from, to: dátum, od ktorého a do ktorého táto konkrétna zľava platí, ak ho leták uvádza pri nej alebo v záhlaví jej strany či sekcie (napr. pruh "od štvrtka 3. 12. do 6. 12." → from "3.12.", to "6.12."; "od piatka 4. 12." → from "4.12."; "od soboty 5. 12. do 6. 12." → from "5.12.", to "6.12."). Dátum píš ako "D.M." (deň.mesiac.). Platí aj pre dátum priamo pri produkte ("platí od 23. 11." → from "23.11."). Ak pruh uvádza len deň v týždni bez dátumu, nič neuvádzaj. Pozor: drobný text v pätičke strany ("Ponuka tovaru v letáku platí od … do …") je len všeobecná pätička, ten NEpoužívaj. Ak pri zľave žiadny vlastný dátum nie je, from ani to neuvádzaj.
 
 Dôležité:
 - Ak cena platí len pri kúpe viacerých kusov alebo len s kartou, VŽDY to uveď v condition. Nikdy takú cenu nevydávaj za bežnú.
@@ -41,7 +42,7 @@ Dôležité:
 - Cena "za 1 kg" alebo "za 100 g" je cena produktu; jednotku uveď v detail (napr. "cena za 1 kg").
 - Nič nehádaj ani nepočítaj. Čo na obrázku nevidíš, daj null. Nevynechávaj zľavy a nevymýšľaj nové.
 - Ak ide o titulnú stranu alebo stranu bez zliav, vráť prázdne pole.
-Výstup (kvôli úspore používaj tieto krátke kľúče): name→n, detail→d, price→p, oldPrice→o, discountPercent→x, condition→q.
+Výstup (kvôli úspore používaj tieto krátke kľúče): name→n, detail→d, price→p, oldPrice→o, discountPercent→x, condition→q, from→f, to→t.
 Kľúč, ktorého hodnota by bola null, úplne vynechaj (nepíš ho). Ceny a percentá píš ako čísla.
 Odpovedz IBA JSON poľom objektov napísaným na jeden riadok bez zbytočných medzier, žiadny ďalší text.`;
 
@@ -73,6 +74,8 @@ function expand(d) {
     oldPrice: d.oldPrice ?? d.o ?? null,
     discountPercent: d.discountPercent ?? d.x ?? null,
     condition: d.condition ?? d.q ?? null,
+    from: d.from ?? d.f ?? null,
+    to: d.to ?? d.t ?? null,
   };
 }
 
@@ -223,8 +226,8 @@ export async function readFlyerWithAI(pdfBuffer, { apiKey = process.env.ANTHROPI
       const finish = (it, out, how) => {
         pageDeals[it.i] = out.deals;
         addUsage(usage, out.usage);
-        cache.entries[it.key] = { d: out.deals.map(({ name, detail, price, oldPrice, discountPercent, condition }) => {
-          const o = { n: name, d: detail, p: price, o: oldPrice, x: discountPercent, q: condition };
+        cache.entries[it.key] = { d: out.deals.map(({ name, detail, price, oldPrice, discountPercent, condition, from, to }) => {
+          const o = { n: name, d: detail, p: price, o: oldPrice, x: discountPercent, q: condition, f: from, t: to };
           for (const k of Object.keys(o)) if (o[k] == null) delete o[k];
           return o;
         }), u: day };
@@ -271,13 +274,25 @@ export async function readFlyerWithAI(pdfBuffer, { apiKey = process.env.ANTHROPI
 }
 
 const num = (v) => (typeof v === "number" && Number.isFinite(v) && v > 0 ? Math.round(v * 100) / 100 : null);
+/** "3.12." alebo "3. 12. 2026" -> "2026-12-03" (rok podľa letáku; pri prelome rokov ten, ktorý je najbližšie platnosti). */
+export function isoFromSk(text, validFrom, validTo) {
+  const m = String(text ?? "").match(/^\s*(\d{1,2})\s*\.\s*(\d{1,2})\s*\.?\s*(\d{4})?/);
+  if (!m || !validFrom) return null;
+  const [d, mo] = [Number(m[1]), Number(m[2])];
+  const years = m[3] ? [Number(m[3])] : [Number(validFrom.slice(0, 4)), Number(validFrom.slice(0, 4)) + 1];
+  const cands = years.map((y) => `${y}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`)
+    .filter((iso) => !Number.isNaN(Date.parse(iso)) && new Date(iso).getUTCDate() === d);
+  if (!cands.length) return null;
+  const mid = Date.parse(validFrom);
+  return cands.sort((a, b) => Math.abs(Date.parse(a) - mid) - Math.abs(Date.parse(b) - mid))[0];
+}
 const clean = (s) => String(s ?? "").replace(/\s+/g, " ").trim();
 
 /**
  * Surové zľavy z AI -> zľavy v tvare pre appku (n, d, p, o, x, q, c).
  * Zahodí nezmysly a opraví percento, ak nesedí s cenami. Vráti aj počet nájdených problémov.
  */
-export function toAppDeals(raw) {
+export function toAppDeals(raw, { validFrom, validTo } = {}) {
   const seen = new Set();
   const deals = [];
   const issues = { dropped: 0, percentFixed: 0 };
@@ -307,7 +322,15 @@ export function toAppDeals(raw) {
     const category = guessCategory(`${name} ${detail}`);
     if (category) deal.c = category;
 
-    const key = `${deal.n}|${deal.p ?? ""}|${deal.o ?? ""}|${deal.q ?? ""}`.toLowerCase();
+    // Vlastná platnosť ponuky (vf/vt): len ak je v letáku a leží vnútri platnosti letáku a je užšia než leták.
+    if (validFrom && validTo) {
+      const f = isoFromSk(r.from, validFrom, validTo);
+      const t = isoFromSk(r.to, validFrom, validTo);
+      if (f && f > validFrom && f <= validTo) deal.vf = f;
+      if (t && t < validTo && t >= validFrom && (!deal.vf || t >= deal.vf)) deal.vt = t;
+    }
+
+    const key = `${deal.n}|${deal.p ?? ""}|${deal.o ?? ""}|${deal.q ?? ""}|${deal.vf ?? ""}|${deal.vt ?? ""}`.toLowerCase();
     if (seen.has(key)) continue;
     seen.add(key);
     deals.push(deal);

@@ -198,7 +198,7 @@ async function processStore(store, index) {
           console.log(`[${store.id}] leták ${lf.validFrom} až ${lf.validTo} už skončil, AI ho nečíta`);
           continue;
         }
-        const read = await readWithAI(store.id, lf.pdf, lf.deals);
+        const read = await readWithAI(store.id, lf.pdf, lf.deals, lf);
         lf.deals = dedupeDeals(read.deals);
         lf.ai = read.ai;
         if (!read.ai) {
@@ -287,7 +287,7 @@ async function processStore(store, index) {
     let deals = parseFlyer(pages);
     let aiRead;
     if (AI_STORES.has(store.id) && process.env.ANTHROPIC_API_KEY) {
-      const read = await readWithAI(store.id, pdf, deals);
+      const read = await readWithAI(store.id, pdf, deals, validity);
       deals = dedupeDeals(read.deals);
       aiRead = read.ai;
       if (!read.ai) {
@@ -319,11 +319,11 @@ async function processStore(store, index) {
  * AI prečíta leták ako obrázky. Jej výsledok sa použije len vtedy, keď prešiel kontrolami:
  * žiadna strana nezlyhala a AI našla aspoň 80 % toho, čo pôvodný parser. Inak ostáva pôvodný výsledok.
  */
-async function readWithAI(storeId, pdf, fallback) {
+async function readWithAI(storeId, pdf, fallback, validity) {
   try {
     const model = process.env[`AI_READ_MODEL_${storeId.toUpperCase()}`] || undefined;
     const read = await readFlyerWithAI(pdf, { ...(model ? { model } : {}), cachePath: path.join(DATA, "ai_page_cache.json") });
-    const { deals, issues } = toAppDeals(read.deals);
+    const { deals, issues } = toAppDeals(read.deals, validity);
     console.log(`[${storeId}] AI: ${deals.length} zliav (pôvodný parser ${fallback.length}), strán ${read.pages}, model ${read.model}, tokeny ${read.usage.input}/${read.usage.output} (z cache ${read.usage.cachedPages} strán, batch ${read.usage.batchPages}), zahodených ${issues.dropped}, opravených percent ${issues.percentFixed}`);
     if (read.failedPages > 0) {
       console.warn(`[${storeId}] AI neprečítala ${read.failedPages} strán, používam pôvodný parser`);
