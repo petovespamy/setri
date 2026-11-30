@@ -196,14 +196,14 @@ async function saveCache(cachePath, cache) {
  * Prečíta celé PDF. Vráti surové zľavy z AI (s číslom strany), spotrebu tokenov a počet zlyhaných strán.
  * cachePath: súbor s cache prečítaných strán (bez neho sa cache nepoužije, napr. pri skúške).
  */
-export async function readFlyerWithAI(pdfBuffer, { apiKey = process.env.ANTHROPIC_API_KEY, model = AI_READ_MODEL, maxPages = 200, cachePath = null, batch = process.env.AI_BATCH !== "0" } = {}) {
+export async function readFlyerWithAI(pdfBuffer, { apiKey = process.env.ANTHROPIC_API_KEY, model = AI_READ_MODEL, maxPages = 200, pages = null, cachePath = null, batch = process.env.AI_BATCH !== "0" } = {}) {
   if (!apiKey) throw new Error("Chýba ANTHROPIC_API_KEY.");
   const tmp = await fs.mkdtemp(path.join(os.tmpdir(), "ai-read-"));
   try {
     const pdfPath = path.join(tmp, "flyer.pdf");
     await fs.writeFile(pdfPath, pdfBuffer);
     execFileSync("pdftoppm", ["-jpeg", "-jpegopt", "quality=85", "-scale-to", "1568", pdfPath, path.join(tmp, "p")]);
-    const files = (await fs.readdir(tmp)).filter((f) => f.startsWith("p") && f.endsWith(".jpg")).sort().slice(0, maxPages);
+    const files = (await fs.readdir(tmp)).filter((f) => f.startsWith("p") && f.endsWith(".jpg")).sort().filter((f, i) => !pages || pages.includes(i + 1)).slice(0, maxPages);
 
     const cache = await loadCache(cachePath);
     const day = new Date().toISOString().slice(0, 10);

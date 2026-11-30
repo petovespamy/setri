@@ -13,6 +13,14 @@ on:
         description: "Model pre skúšku AI čítania (prázdne = predvolený claude-sonnet-5-5), napr. claude-haiku-5-5"
         type: string
         default: ""
+      pages_test_store:
+        description: "Lacná skúška platností na pár stranách (nič sa neukladá, výsledok v Summary): billa alebo lidl. Prázdne = nič."
+        type: string
+        default: ""
+      pages_test_pages:
+        description: "Čísla strán pre skúšku oddelené čiarkou (prázdne = vyberie sa automaticky strany s dátumami)"
+        type: string
+        default: ""
       reread_store:
         description: "Znova prečítať aktuálny leták jedného obchodu cez AI (prepíše ho): billa, tesco, lidl, kraj alebo drogerie101. Prázdne = nič."
         type: string
@@ -57,6 +65,14 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AI_TEST_MODEL: ${{ inputs.ai_test_model }}
+      - name: Skúška platností na pár stranách
+        if: ${{ always() && inputs.pages_test_store != '' }}
+        continue-on-error: true
+        run: node scraper/src/aiPagesTest.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AI_TEST_STORE: ${{ inputs.pages_test_store }}
+          AI_TEST_PAGES: ${{ inputs.pages_test_pages }}
       - name: Uloženie zmien
         if: always()
         run: |
