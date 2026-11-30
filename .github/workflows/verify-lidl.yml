@@ -1,0 +1,22 @@
+name: Kontrola Lidl
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scraper/tools/probe.mjs
+      - run: |
+          git config user.name "setri-bot"
+          git config user.email "setri-bot@users.noreply.github.com"
+          git checkout -q --orphan lidl-check
+          git rm -rfq . 
+          git add lidl-check
+          git commit -qm "obrázky letáku Lidl na kontrolu"
+          git push -f origin lidl-check
