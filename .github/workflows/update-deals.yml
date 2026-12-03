@@ -1,95 +1,19 @@
 name: Aktualizácia letákov
-
 on:
-  schedule:
-    - cron: "30 4 * * *"   # každý deň o 4:30 UTC (5:30 / 6:30 na Slovensku)
-  workflow_dispatch:         # dá sa spustiť aj ručne v záložke Actions
-    inputs:
-      ai_test:
-        description: "Skúška AI čítania letáku Billa (nič sa neukladá, výsledok je v Summary)"
-        type: boolean
-        default: false
-      ai_test_model:
-        description: "Model pre skúšku AI čítania (prázdne = predvolený claude-sonnet-5-5), napr. claude-haiku-5-5"
-        type: string
-        default: ""
-      pages_test_store:
-        description: "Lacná skúška platností na pár stranách (nič sa neukladá, výsledok v Summary): billa alebo lidl. Prázdne = nič."
-        type: string
-        default: ""
-      pages_test_pages:
-        description: "Čísla strán pre skúšku oddelené čiarkou (prázdne = vyberie sa automaticky strany s dátumami)"
-        type: string
-        default: ""
-      reread_store:
-        description: "Znova prečítať aktuálny leták jedného obchodu cez AI (prepíše ho): billa, tesco, lidl, kraj alebo drogerie101. Prázdne = nič."
-        type: string
-        default: ""
-
-# Dva behy naraz by si prepisovali dáta – ďalší počká, kým predošlý skončí.
-concurrency:
-  group: aktualizacia-letakov
-
+  workflow_dispatch:
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  update:
+  diag:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Inštalácia
-        run: npm install --prefix scraper
-      - name: Nástroj na čítanie PDF
-        # Ak server s balíčkami nie je dostupný, skúsi to znova a nakoniec pokračuje ďalej (appka dostane aspoň čo vie bez AI čítania PDF).
-        continue-on-error: true
-        run: |
-          command -v pdftoppm >/dev/null && exit 0
-          for i in 1 2 3; do
-            timeout 90 sudo apt-get -o Acquire::Retries=0 update -qq \
-              && timeout 120 sudo apt-get -o Acquire::Retries=0 install -y -qq poppler-utils \
-              && exit 0
-            echo "Pokus $i zlyhal, skúšam znova"
-            sleep 10
-          done
-          exit 1
-      - name: Stiahnutie nových letákov
-        timeout-minutes: 120
-        id: hlavny
-        # Chybu vyhodnotí až posledný krok – najprv sa dáta uložia a zlyhané obchody sa skúsia znova.
-        continue-on-error: true
-        run: node scraper/src/run.mjs ${{ inputs.reread_store != '' && format('--force {0}', inputs.reread_store) || '' }}
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
-      - name: Uloženie úspešných obchodov
-        run: bash scraper/save.sh
-      - name: Opakovanie zlyhaných obchodov
-        if: steps.hlavny.outcome == 'failure'
-        timeout-minutes: 180
-        run: bash scraper/retry.sh
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
-      - name: Skúška AI čítania letáku (Billa)
-        if: ${{ always() && inputs.ai_test == true }}
-        continue-on-error: true
-        run: |
-          node scraper/src/aiTest.mjs
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          AI_TEST_MODEL: ${{ inputs.ai_test_model }}
-      - name: Skúška platností na pár stranách
-        if: ${{ always() && inputs.pages_test_store != '' }}
-        continue-on-error: true
-        run: node scraper/src/aiPagesTest.mjs
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          AI_TEST_STORE: ${{ inputs.pages_test_store }}
-          AI_TEST_PAGES: ${{ inputs.pages_test_pages }}
-      - name: Uloženie zmien
-        if: always()
-        run: bash scraper/save.sh
+      - run: npm install --prefix scraper && node scraper/src/diag.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coop
+          path: content.json
+          retention-days: 1
