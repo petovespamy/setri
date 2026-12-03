@@ -1,18 +1,13 @@
 import fs from "node:fs";
-import coop from "./stores/coop.mjs";
-const real = globalThis.fetch;
-globalThis.fetch = async (u, i) => {
-  const r = await real(u, i);
-  if (String(u).endsWith("content.json")) fs.writeFileSync("content.json", await r.clone().text());
-  return r;
-};
-console.log((await coop.fetchLeaflets()).map((l) => [l.source, l.validFrom, l.deals.length]));
-const d = JSON.parse(fs.readFileSync("content.json", "utf8"));
-const lines = [`kluce: ${Object.keys(d)} skupiny: ${d.framesData?.length}`];
-for (const g of (d.framesData ?? []).slice(0, 4))
-  for (const f of g.frameData) {
-    const t = (f.textBoundary || []).flat().map((x) => x[0]).join("");
-    if (t.trim()) lines.push(JSON.stringify(t.slice(0, 120)));
-  }
-lines.push("VZORKA " + JSON.stringify(d.framesData?.[1] ?? d).slice(0, 2500));
-fs.writeFileSync("diag.txt", lines.join("\n"));
+const H = { "user-agent": "Mozilla/5.0 (Macintosh) Safari/605.1.15" };
+const get = async (u) => (await fetch(u, { headers: H })).text();
+const page = await get("https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-48-2026");
+const out = ["PAGE " + [...new Set(page.match(/[^"'\s<>]*(\.pdf|indd\.adobe\.com)[^"'\s<>]*/gi))].join(" | ")];
+const id = page.match(/indd\.adobe\.com\/view\/([0-9a-f-]{36})/)?.[1];
+const view = await get(`https://indd.adobe.com/view/${id}`);
+out.push("ID " + id, "VIEW " + [...new Set(view.match(/[^"'\s<>\\]*(\.pdf|publication|VERSION_PREFIX|pdfUrl|downloadUrl)[^"'\s<>]{0,150}/gi))].slice(0, 30).join(" | "));
+const prefix = view.match(/VERSION_PREFIX\\?":\\?"?([a-z0-9]+)/)?.[1];
+const base = `https://indd.adobe.com/view/publication/${id}/${prefix}`;
+const idx = await get(`${base}/publication.html`);
+out.push("PUB " + base, "PUBHTML " + idx.length + " " + [...new Set(idx.match(/(src|href)="[^"]+"/g))].slice(0, 40).join(" "));
+fs.writeFileSync("diag.txt", out.join("\n"));
