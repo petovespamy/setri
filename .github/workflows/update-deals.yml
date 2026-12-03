@@ -26,6 +26,10 @@ on:
         type: string
         default: ""
 
+# Dva behy naraz by si prepisovali dáta – ďalší počká, kým predošlý skončí.
+concurrency:
+  group: aktualizacia-letakov
+
 permissions:
   contents: write
 
@@ -54,9 +58,22 @@ jobs:
           exit 1
       - name: Stiahnutie nových letákov
         timeout-minutes: 120
+        id: hlavny
+        # Chybu vyhodnotí až posledný krok – najprv sa dáta uložia a zlyhané obchody sa skúsia znova.
+        continue-on-error: true
         run: node scraper/src/run.mjs ${{ inputs.reread_store != '' && format('--force {0}', inputs.reread_store) || '' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
+      - name: Uloženie úspešných obchodov
+        run: bash scraper/save.sh
+      - name: Opakovanie zlyhaných obchodov
+        if: steps.hlavny.outcome == 'failure'
+        timeout-minutes: 180
+        run: bash scraper/retry.sh
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
       - name: Skúška AI čítania letáku (Billa)
         if: ${{ always() && inputs.ai_test == true }}
         continue-on-error: true
@@ -75,9 +92,4 @@ jobs:
           AI_TEST_PAGES: ${{ inputs.pages_test_pages }}
       - name: Uloženie zmien
         if: always()
-        run: |
-          git config user.name "setri-bot"
-          git config user.email "setri-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || git commit -m "Aktualizácia letákov"
-          git push
+        run: bash scraper/save.sh

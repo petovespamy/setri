@@ -2,6 +2,8 @@
 //   node src/run.mjs            normálna kontrola (preskočí obchody, ktoré netreba kontrolovať)
 //   node src/run.mjs --force    skontroluje všetky obchody hneď
 //   node src/run.mjs billa      len jeden obchod
+//   node src/run.mjs --retry coop   opakovaný pokus len pre zlyhaný obchod
+// FAILED_FILE = súbor, kam sa zapíšu zlyhané obchody.
 import fs from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
@@ -48,6 +50,7 @@ const AI_STORES = new Set(["billa", "tesco", "lidl", "kraj", "drogerie101"]);
 
 const args = process.argv.slice(2);
 const force = args.includes("--force");
+const retry = args.includes("--retry");
 const only = args.find((a) => !a.startsWith("--"));
 
 /** Kontrolu pred koncom platnosti letáku začíname toľko dní vopred. */
@@ -164,7 +167,9 @@ async function processStore(store, index) {
   const rereads = [];
   for (const l of mine) if (await needsAiReread(store, l)) rereads.push(l);
   // Obchody s hotovými dátami na stránke (bez PDF a AI) kontrolujeme vždy – je to lacné a ponuky sa tam môžu meniť.
-  const reason = store.fetchLeaflets
+  const reason = retry
+    ? "opakovaný pokus po zlyhaní"
+    : store.fetchLeaflets
     ? "kontrola dát na stránke"
     : needsCheck(mine) || (rereads.length ? "leták nebol prečítaný AI, skúšam znova" : null);
   if (!reason) {
@@ -439,9 +444,13 @@ async function main() {
   const index = await readIndex();
   let failures = 0;
   let changed = false;
+  const failedStores = [];
 
   for (const store of stores) {
     if (only && store.id !== only) continue;
+    const problemsBefore = problems;
+    const leafletsBefore = JSON.stringify(index.leaflets);
+    let threw = false;
     try {
       // Žiadny obchod nesmie blokovať celý beh dlhšie ako 8 minút (AI čítanie letákov je vo výnimke – 40 min).
       const limitMs = AI_STORES.has(store.id) ? 40 * 60_000 : 8 * 60_000;
@@ -452,8 +461,12 @@ async function main() {
       } finally { clearTimeout(timer); }
     } catch (err) {
       failures++;
+      threw = true;
       console.error(`[${store.id}] CHYBA: ${err.stack || err}`);
     }
+    // Aj keď obchod spadol v polovici, to, čo stihol uložiť, musí ísť do indexu.
+    if (JSON.stringify(index.leaflets) !== leafletsBefore) changed = true;
+    if (threw || problems > problemsBefore) failedStores.push(store.id);
   }
 
   const before = index.leaflets.length;
@@ -493,7 +506,11 @@ async function main() {
   }
   // Anglické názvy produktov (samostatný súbor, nikdy nezhodí beh).
   await translateAll(index, DATA);
-  await fs.writeFile(path.join(DATA, "status.txt"), `${new Date().toISOString()}\n${logLines.join("\n")}\n`, "utf8");
+  if (failedStores.length) console.error(`Zlyhali obchody: ${failedStores.join(", ")}`);
+  // Opakovaný pokus záznam len dopĺňa, aby ostalo vidieť aj priebeh hlavného behu.
+  const write = retry ? fs.appendFile : fs.writeFile;
+  await write(path.join(DATA, "status.txt"), `${new Date().toISOString()}\n${logLines.join("\n")}\n`, "utf8");
+  if (process.env.FAILED_FILE) await fs.writeFile(process.env.FAILED_FILE, failedStores.join(" "), "utf8");
   if (failures) process.exitCode = 1;
 }
 
