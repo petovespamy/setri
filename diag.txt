@@ -1,2 +1,5 @@
-kluce: fileVersion,framesData,schemaVersion skupiny: 0
-VZORKA {"fileVersion":"1.0.0","framesData":[],"schemaVersion":"2.0.0"}
+PAGE https://indd.adobe.com/view/fadc505f-b69b-4dbc-adcc-af29af46b6c4
+ID fadc505f-b69b-4dbc-adcc-af29af46b6c4
+VIEW publication-web-resources/pdf/Untitled-2.pdf\ | publication.html\ | Thumbnails/publication.jpg\ | publication-1.html\ | Thumbnails/publication-1.jpg\ | publication-2.html\ | Thumbnails/publication-2.jpg\ | publication-3.html\ | Thumbnails/publication-3.jpg\ | publication-4.html\ | Thumbnails/publication-4.jpg\ | publication-5.html\ | Thumbnails/publication-5.jpg\ | publication-6.html\ | Thumbnails/publication-6.jpg\ | publication-7.html\ | Thumbnails/publication-7.jpg\ | publication-8.html\ | Thumbnails/publication-8.jpg\ | publication-9.html\ | Thumbnails/publication-9.jpg\ | publication-10.html\ | Thumbnails/publication-10.jpg\ | publication-11.html\ | Thumbnails/publication-11.jpg\ | publication-12.html\ | Thumbnails/publication-12.jpg\ | publication-13.html\ | Thumbnails/publication-13.jpg\ | publication-14.html\
+PUB https://indd.adobe.com/view/publication/fadc505f-b69b-4dbc-adcc-af29af46b6c4/1
+PUBHTML 746 href="publication-web-resources/css/idGeneratedStyles.css" src="publication-web-resources/image/IN4826.png"
