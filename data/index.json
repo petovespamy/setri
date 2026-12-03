@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T04:12:55.602Z",
+  "updatedAt": "2026-12-03T08:11:38.491Z",
   "leaflets": [
     {
       "store": "billa",
@@ -27,6 +27,16 @@
       "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-47-2026",
       "count": 286,
       "rev": "7cf0c77115"
+    },
+    {
+      "store": "coop",
+      "file": "coop/2026-12-03.json",
+      "validFrom": "2026-12-03",
+      "validTo": "2026-12-09",
+      "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-48-2026",
+      "count": 362,
+      "ai": true,
+      "rev": "009aef0a02"
     },
     {
       "store": "drogerie101",

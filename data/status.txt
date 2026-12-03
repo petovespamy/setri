@@ -1,7 +1,47 @@
-2026-12-03T07:58:49.021Z
+2026-12-03T08:14:00.741Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [coop] kontrolujem: kontrola dát na stránke
-WARN: [coop] podozrivo málo zliav (0), leták neukladám
-bez zmien
-[preklad] 7754 názvov, 1871 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
+  [ai] batch msgbatch_01XPQ58BZ9CMAkcUSkKESzkX: 32 strán odoslaných
+  [ai] strana 1/32: 8 zliav (batch)
+  [ai] strana 2/32: 9 zliav (batch)
+  [ai] strana 3/32: 12 zliav (batch)
+  [ai] strana 4/32: 7 zliav (batch)
+  [ai] strana 5/32: 15 zliav (batch)
+  [ai] strana 6/32: 13 zliav (batch)
+  [ai] strana 7/32: 14 zliav (batch)
+  [ai] strana 8/32: 10 zliav (batch)
+  [ai] strana 9/32: 14 zliav (batch)
+  [ai] strana 10/32: 11 zliav (batch)
+  [ai] strana 11/32: 15 zliav (batch)
+  [ai] strana 12/32: 15 zliav (batch)
+  [ai] strana 13/32: 15 zliav (batch)
+  [ai] strana 14/32: 13 zliav (batch)
+  [ai] strana 15/32: 8 zliav (batch)
+  [ai] strana 16/32: 13 zliav (batch)
+  [ai] strana 17/32: 14 zliav (batch)
+  [ai] strana 18/32: 12 zliav (batch)
+  [ai] strana 19/32: 9 zliav (batch)
+  [ai] strana 20/32: 10 zliav (batch)
+  [ai] strana 21/32: 11 zliav (batch)
+  [ai] strana 22/32: 7 zliav (batch)
+  [ai] strana 23/32: 10 zliav (batch)
+  [ai] strana 24/32: 5 zliav (batch)
+  [ai] strana 25/32: 11 zliav (batch)
+  [ai] strana 26/32: 11 zliav (batch)
+  [ai] strana 27/32: 14 zliav (batch)
+  [ai] strana 28/32: 5 zliav (batch)
+  [ai] strana 29/32: 7 zliav (batch)
+  [ai] strana 30/32: 16 zliav (batch)
+  [ai] strana 31/32: 17 zliav (batch)
+  [ai] strana 32/32: 14 zliav (batch)
+[coop] AI: 362 zliav (pôvodný parser 0), strán 32, model claude-sonnet-5-5, tokeny 76160/19266 (z cache 0 strán, batch 32), zahodených 0, opravených percent 4
+[coop] uložené: coop/2026-12-03.json (362 zliav, 2026-12-03 až 2026-12-09)
+[coop] coop/2026-12-03.json: znova zaradených 4 produktov do kategórií
+[classify] batch msgbatch_01WmLXX4vkgKP5GbbzeTQXLt: 9 dávok
+[classify] batch hotový: 9 z 9 dávok, zvyšok dobehne bežne
+[classify] názvy na zaradenie: 339, typy od AI: 333, kategórie od AI: 339, slová od AI: 339
+index.json aktualizovaný
+  [preklad] batch msgbatch_01M6CtKQYZYs2DgTvhJaZvZB: 4 dávok
+ERROR:   [preklad] batch dávka 0: Unexpected end of JSON input
+[preklad] 8056 názvov, 1902 častí podrobností a podmienok; nových 333 (z 333), model claude-haiku-5-5, tokeny 6837/17615
