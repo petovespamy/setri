@@ -1,0 +1,2 @@
+kluce: fileVersion,framesData,schemaVersion skupiny: 0
+VZORKA {"fileVersion":"1.0.0","framesData":[],"schemaVersion":"2.0.0"}
