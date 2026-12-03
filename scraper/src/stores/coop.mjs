@@ -39,7 +39,16 @@ export default {
       const prefix = view.match(/VERSION_PREFIX\\?":\\?"?([a-z0-9]+)/)?.[1];
       if (!prefix) throw new Error("COOP: v dokumente sa nenašla verzia publikácie");
       const content = JSON.parse(await text(`https://indd.adobe.com/view/publication/${id}/${prefix}/content.json`));
-      out.push({ source: pageUrl, validFrom, validTo, deals: parseCoop(content) });
+      const leaflet = { source: pageUrl, validFrom, validTo, deals: parseCoop(content) };
+      // Niektoré týždne je leták bez textovej vrstvy (content.json je prázdny). Vtedy stiahneme jeho PDF a prečíta ho AI.
+      if (leaflet.deals.length < 10) {
+        const file = view.match(/publication-web-resources\/pdf\/([^"'\\<>]+?\.pdf)/i)?.[1];
+        if (!file) throw new Error("COOP: leták nemá text ani PDF");
+        const res = await fetch(`https://indd.adobe.com/view/publication/${id}/${prefix}/publication-web-resources/pdf/${encodeURI(file)}`, { headers: { "user-agent": UA } });
+        if (!res.ok) throw new Error(`COOP PDF: HTTP ${res.status}`);
+        leaflet.pdf = Buffer.from(await res.arrayBuffer());
+      }
+      out.push(leaflet);
     }
     return out;
   },

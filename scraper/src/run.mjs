@@ -46,7 +46,7 @@ for (const level of ["log", "warn", "error"]) {
  * Obchody, ktorých PDF leták číta AI (Claude). Ostatné (dáta priamo zo stránky: Kaufland, COOP, Teta, YEME)
  * čítajú pôvodné parsery. Model sa dá zmeniť premennou AI_READ_MODEL (pre všetky) alebo AI_READ_MODEL_<OBCHOD>.
  */
-const AI_STORES = new Set(["billa", "tesco", "lidl", "kraj", "drogerie101"]);
+const AI_STORES = new Set(["billa", "tesco", "lidl", "kraj", "drogerie101", "coop"]);
 
 const args = process.argv.slice(2);
 const force = args.includes("--force");
@@ -251,7 +251,8 @@ async function processStore(store, index) {
       const conditionsCount = (txt) => (txt.match(/"q":/g) ?? []).length;
       if (!force && sameCount && existing && conditionsCount(existing) >= conditionsCount(content) && !(prev && prev.ai === false && lf.ai)) continue;
       if (lf.deals.length < 10) {
-        console.warn(`[${store.id}] podozrivo málo zliav (${lf.deals.length}), leták neukladám`);
+        console.error(`[${store.id}] podozrivo málo zliav (${lf.deals.length}), leták neukladám`);
+        problems++;
         continue;
       }
       await fs.mkdir(path.join(DATA, store.id), { recursive: true });
