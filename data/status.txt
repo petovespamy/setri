@@ -1,47 +1,43 @@
-2026-12-03T08:14:00.741Z
+2026-12-04T05:30:28.390Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
+[billa] preskakujem (aktuálny leták platí do 2026-12-08)
+[kaufland] kontrolujem: kontrola dát na stránke
+[kaufland] uložené: kaufland/2026-12-03.json (840 zliav, 2026-12-03 až 2026-12-09)
+[lidl] kontrolujem: kontrola dát na stránke
+[tesco] kontrolujem: kontrola dát na stránke
 [coop] kontrolujem: kontrola dát na stránke
-  [ai] batch msgbatch_01XPQ58BZ9CMAkcUSkKESzkX: 32 strán odoslaných
-  [ai] strana 1/32: 8 zliav (batch)
-  [ai] strana 2/32: 9 zliav (batch)
-  [ai] strana 3/32: 12 zliav (batch)
-  [ai] strana 4/32: 7 zliav (batch)
-  [ai] strana 5/32: 15 zliav (batch)
-  [ai] strana 6/32: 13 zliav (batch)
-  [ai] strana 7/32: 14 zliav (batch)
-  [ai] strana 8/32: 10 zliav (batch)
-  [ai] strana 9/32: 14 zliav (batch)
-  [ai] strana 10/32: 11 zliav (batch)
-  [ai] strana 11/32: 15 zliav (batch)
-  [ai] strana 12/32: 15 zliav (batch)
-  [ai] strana 13/32: 15 zliav (batch)
-  [ai] strana 14/32: 13 zliav (batch)
-  [ai] strana 15/32: 8 zliav (batch)
-  [ai] strana 16/32: 13 zliav (batch)
-  [ai] strana 17/32: 14 zliav (batch)
-  [ai] strana 18/32: 12 zliav (batch)
-  [ai] strana 19/32: 9 zliav (batch)
-  [ai] strana 20/32: 10 zliav (batch)
-  [ai] strana 21/32: 11 zliav (batch)
-  [ai] strana 22/32: 7 zliav (batch)
-  [ai] strana 23/32: 10 zliav (batch)
-  [ai] strana 24/32: 5 zliav (batch)
-  [ai] strana 25/32: 11 zliav (batch)
-  [ai] strana 26/32: 11 zliav (batch)
-  [ai] strana 27/32: 14 zliav (batch)
-  [ai] strana 28/32: 5 zliav (batch)
-  [ai] strana 29/32: 7 zliav (batch)
-  [ai] strana 30/32: 16 zliav (batch)
-  [ai] strana 31/32: 17 zliav (batch)
-  [ai] strana 32/32: 14 zliav (batch)
-[coop] AI: 362 zliav (pôvodný parser 0), strán 32, model claude-sonnet-5-5, tokeny 76160/19266 (z cache 0 strán, batch 32), zahodených 0, opravených percent 4
-[coop] uložené: coop/2026-12-03.json (362 zliav, 2026-12-03 až 2026-12-09)
-[coop] coop/2026-12-03.json: znova zaradených 4 produktov do kategórií
-[classify] batch msgbatch_01WmLXX4vkgKP5GbbzeTQXLt: 9 dávok
-[classify] batch hotový: 9 z 9 dávok, zvyšok dobehne bežne
-[classify] názvy na zaradenie: 339, typy od AI: 333, kategórie od AI: 339, slová od AI: 339
+[kraj] kontrolujem: kontrola dát na stránke
+[drogerie101] kontrolujem: kontrola dát na stránke
+WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/101_DROGERIA_vianocny_online_letak_od_2._12._FINAL_20MB.pdf: nenašla sa platnosť
+[yeme] kontrolujem: kontrola dát na stránke
+[yeme] zmeny od 2026-12-03: 785 → 785 produktov, pribudlo 1, ubudlo 1, zmenená cena 0
+[yeme] uložené: yeme/2026-12-04.json (785 zliav, 2026-12-04 až 2026-12-05)
+[teta] kontrolujem: kontrola dát na stránke
+[teta] strana 0: 55 produktov doteraz
+[teta] strana 1: 109 produktov doteraz
+[teta] strana 2: 162 produktov doteraz
+[teta] strana 3: 206 produktov doteraz
+[teta] strana 4: 245 produktov doteraz
+[teta] strana 5: 292 produktov doteraz
+[teta] strana 6: 336 produktov doteraz
+[teta] strana 7: 395 produktov doteraz
+[teta] strana 8: 449 produktov doteraz
+[teta] strana 9: 490 produktov doteraz
+[teta] strana 10: 548 produktov doteraz
+[teta] strana 11: 608 produktov doteraz
+[teta] strana 12: 667 produktov doteraz
+[teta] strana 13: 727 produktov doteraz
+[teta] strana 14: 773 produktov doteraz
+[teta] strana 15: 775 produktov doteraz
+[teta] strana 16: 775 produktov doteraz
+[teta] zmeny od 2026-12-03: 772 → 775 produktov, pribudlo 3, ubudlo 0, zmenená cena 0
+[teta] uložené: teta/2026-12-04.json (775 zliav, 2026-12-04 až 2026-12-05)
+odstránený starý leták teta/2026-11-25.json
+odstránený starý leták yeme/2026-11-25.json
+[kaufland] kaufland/2026-12-03.json: znova zaradených 140 produktov do kategórií
+[yeme] yeme/2026-12-04.json: znova zaradených 267 produktov do kategórií
+[teta] teta/2026-12-04.json: znova zaradených 294 produktov do kategórií
+[classify] názvy na zaradenie: 1, typy od AI: 1, kategórie od AI: 1, slová od AI: 1
 index.json aktualizovaný
-  [preklad] batch msgbatch_01M6CtKQYZYs2DgTvhJaZvZB: 4 dávok
-ERROR:   [preklad] batch dávka 0: Unexpected end of JSON input
-[preklad] 8056 názvov, 1902 častí podrobností a podmienok; nových 333 (z 333), model claude-haiku-5-5, tokeny 6837/17615
+[preklad] 8050 názvov, 1902 častí podrobností a podmienok; nových 1 (z 1), model claude-haiku-5-5, tokeny 392/16
