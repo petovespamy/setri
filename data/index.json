@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:30:27.557Z",
+  "updatedAt": "2026-12-04T10:56:05.767Z",
   "leaflets": [
     {
       "store": "billa",
@@ -266,8 +266,8 @@
       "validFrom": "2026-12-04",
       "validTo": "2026-12-05",
       "source": "https://www.yeme.sk/hrdinovia#2026-12-04",
-      "count": 785,
-      "rev": "f27d07aab8"
+      "count": 784,
+      "rev": "3e33dee944"
     }
   ]
 }
