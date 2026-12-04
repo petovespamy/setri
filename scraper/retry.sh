@@ -26,6 +26,7 @@ for attempt in $(seq 1 "$MAX_ATTEMPTS"); do
     fi
   done
   $SAVE || echo "Uloženie zlyhalo, skúsi sa po ďalšom pokuse."
+  ${PUBLISH:-bash scraper/publish.sh} || echo "::warning::Nahratie na Cloudflare zlyhalo."
   failed="$(echo $still)"
   if [ -z "$failed" ]; then
     echo "Všetky zlyhané obchody sa podarilo načítať."

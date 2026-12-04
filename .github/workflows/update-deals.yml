@@ -67,11 +67,20 @@ jobs:
           FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
       - name: Uloženie úspešných obchodov
         run: bash scraper/save.sh
+      - name: Nahratie úspešných obchodov na Cloudflare
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: bash scraper/publish.sh
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ff6e164099dc095317b57366b0e45bd1
       - name: Opakovanie zlyhaných obchodov
         if: steps.hlavny.outcome == 'failure'
         timeout-minutes: 180
         run: bash scraper/retry.sh
         env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ff6e164099dc095317b57366b0e45bd1
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
       - name: Skúška AI čítania letáku (Billa)
@@ -93,3 +102,9 @@ jobs:
       - name: Uloženie zmien
         if: always()
         run: bash scraper/save.sh
+      - name: Nahratie na Cloudflare
+        if: ${{ always() && github.ref == 'refs/heads/main' }}
+        run: bash scraper/publish.sh
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ff6e164099dc095317b57366b0e45bd1
