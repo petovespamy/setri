@@ -160,3 +160,28 @@ ERROR: [tesco] leták neukladám, zlá platnosť: platnosť 2026-12-07 – 2026-
 bez zmien
 [preklad] 8259 názvov, 2165 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
 ERROR: Zlyhali obchody: tesco
+2026-12-06T14:18:55.991Z
+Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
+Warning: Cannot polyfill `Path2D`, rendering may be broken.
+[tesco] kontrolujem: opakovaný pokus po zlyhaní
+  [tesco] sťahujem tesco-letak-2026-12-07
+  [tesco] záložný parser: 447 ponúk z 463 cien na letáku
+WARN:   [tesco] nespárované: strana 2: cena 1.29, názov "− 35 %" nevyzerá správne
+WARN:   [tesco] nespárované: strana 2: cena 1.29, názov "− 34 %" nevyzerá správne
+WARN:   [tesco] nespárované: strana 3: cena 19.79, názov "1 dávka = 0,18 - 0,16" nevyzerá správne
+WARN:   [tesco] nespárované: strana 21: cena 9.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 14.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 17.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 17.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 19.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 23.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 34.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 16.99 bez názvu
+WARN:   [tesco] nespárované: strana 21: cena 32.99 bez názvu
+WARN:   [tesco] nespárované: strana 30: cena 4.49, názov "825 ml" nevyzerá správne
+  [ai] 50 strán z cache (neplatí sa znova)
+[tesco] AI: 497 zliav (pôvodný parser 447), strán 50, model claude-sonnet-5-5, tokeny 0/0 (z cache 50 strán, batch 0), zahodených 3, opravených percent 0
+ERROR: [tesco] leták neukladám, zlá platnosť: platnosť 2026-12-07 – 2026-12-15 je 9 dní (maximum 8)
+bez zmien
+[preklad] 8259 názvov, 2165 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
+ERROR: Zlyhali obchody: tesco
