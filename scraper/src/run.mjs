@@ -67,8 +67,9 @@ const dayNumber = (iso) => {
 };
 const daysBetween = (a, b) => dayNumber(b) - dayNumber(a);
 
-/** Najdlhšia možná platnosť jedného letáku (dni vrátane oboch krajných). Dlhšia platnosť = chyba pri čítaní dátumov. */
-const MAX_DAYS = { kaufland: 14, billa: 8, tesco: 8, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
+/** Najdlhšia možná platnosť jedného letáku (dni vrátane oboch krajných). Dlhšia platnosť = chyba pri čítaní dátumov.
+ *  Tesco má 10: dátumy dáva jeho vlastné rozhranie a leták býva aj dlhší (7.12. – 15.12.2026 = 9 dní). */
+const MAX_DAYS = { kaufland: 14, billa: 8, tesco: 10, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
 /** Obchody, ktoré nemajú pevné letákové obdobie (dáta zo stránky e-shopu, každý deň nové) – tam sa prekrývanie nekontroluje. */
 const DAILY_SNAPSHOT = new Set(["teta", "yeme"]);
 const isRealDate = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0, 10) === v;
