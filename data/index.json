@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:28:02.278Z",
+  "updatedAt": "2026-12-07T18:34:01.136Z",
   "leaflets": [
     {
       "store": "billa",
@@ -82,8 +82,8 @@
       "validFrom": "2026-12-03",
       "validTo": "2026-12-09",
       "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-03",
-      "count": 833,
-      "rev": "fdfeeaba2a"
+      "count": 830,
+      "rev": "53a22c80e4"
     },
     {
       "store": "kraj",
@@ -113,7 +113,7 @@
       "source": "https://view.publitas.com/75539/3595093/pdfs/3f1dc842-06dc-4c08-ba05-6d3fdbc381e6.pdf",
       "count": 109,
       "ai": true,
-      "rev": "9c9d0ae23b"
+      "rev": "7abb2c60ea"
     },
     {
       "store": "lidl",
@@ -154,6 +154,16 @@
       "count": 542,
       "ai": true,
       "rev": "175a8967c7"
+    },
+    {
+      "store": "tesco",
+      "file": "tesco/2026-12-07.json",
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-15",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/5e07686e-214a-410d-8317-13513992ce02/20261203163324800_2026_P41_SK_HM-CHM.pdf",
+      "count": 759,
+      "ai": true,
+      "rev": "8a460dce9c"
     },
     {
       "store": "teta",
