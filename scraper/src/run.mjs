@@ -67,9 +67,9 @@ const dayNumber = (iso) => {
 };
 const daysBetween = (a, b) => dayNumber(b) - dayNumber(a);
 
-/** Najdlhšia možná platnosť jedného letáku (dni vrátane oboch krajných). Dlhšia platnosť = chyba pri čítaní dátumov.
- *  Tesco má 10: dátumy dáva jeho vlastné rozhranie a leták býva aj dlhší (7.12. – 15.12.2026 = 9 dní). */
-const MAX_DAYS = { kaufland: 14, billa: 8, tesco: 10, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
+/** Najdlhšia možná platnosť jedného letáku (dni vrátane oboch krajných). Dlhšia platnosť = asi chyba pri čítaní dátumov.
+ *  Tesco je bez limitu: dátumy dáva priamo jeho rozhranie, leták platí tak, ako uvádza. */
+const MAX_DAYS = { kaufland: 14, billa: 8, tesco: Infinity, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
 /** Obchody, ktoré nemajú pevné letákové obdobie (dáta zo stránky e-shopu, každý deň nové) – tam sa prekrývanie nekontroluje. */
 const DAILY_SNAPSHOT = new Set(["teta", "yeme"]);
 const isRealDate = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0, 10) === v;
@@ -82,6 +82,27 @@ function validityProblem(storeId, validFrom, validTo) {
   const max = MAX_DAYS[storeId] ?? 15;
   if (days > max) return `platnosť ${validFrom} – ${validTo} je ${days} dní (maximum ${max})`;
   return null;
+}
+
+/** Odmietnutý leták nesmie zmiznúť potichu: založí na GitHube úlohu (príde e-mail), ku každému letáku len raz. */
+async function notifyRejected(storeId, validFrom, validTo, problem, source) {
+  const { GITHUB_TOKEN: token, GITHUB_REPOSITORY: repo } = process.env;
+  if (!token || !repo) return;
+  const title = `Over leták: ${storeId} ${validFrom} – ${validTo}`;
+  const api = (url, options = {}) => fetch(`https://api.github.com/repos/${repo}/${url}`, {
+    ...options,
+    headers: { authorization: `Bearer ${token}`, accept: "application/vnd.github+json" },
+  });
+  try {
+    const list = await api("issues?state=all&per_page=100");
+    if (!list.ok) throw new Error(`zoznam úloh: HTTP ${list.status}`);
+    if ((await list.json()).some((i) => i.title === title)) return;
+    const body = `@${repo.split("/")[0]} leták sa neuložil, treba overiť platnosť.\n\nDôvod: ${problem}\nZdroj: ${source ?? "neznámy"}`;
+    const res = await api("issues", { method: "POST", body: JSON.stringify({ title, body }) });
+    if (!res.ok) throw new Error(`nová úloha: HTTP ${res.status}`);
+  } catch (err) {
+    console.warn(`[${storeId}] upozornenie sa nepodarilo poslať: ${err.message}`);
+  }
 }
 
 /** Overí celý index: platnosť každého letáku, zhodu so súborom a že sa letáky jedného obchodu neprekrývajú. */
@@ -216,6 +237,7 @@ async function processStore(store, index) {
       if (problem) {
         console.error(`[${store.id}] leták neukladám, zlá platnosť: ${problem}`);
         problems++;
+        await notifyRejected(store.id, lf.validFrom, lf.validTo, problem, lf.source);
         continue;
       }
       const prev = mine.find((l) => l.validFrom === lf.validFrom);
@@ -289,6 +311,7 @@ async function processStore(store, index) {
     if (problem) {
       console.error(`[${store.id}] leták neukladám, zlá platnosť: ${problem}`);
       problems++;
+      await notifyRejected(store.id, validity.validFrom, validity.validTo, problem, source);
       continue;
     }
     let deals = parseFlyer(pages);

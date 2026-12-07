@@ -32,6 +32,7 @@ concurrency:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   update:
@@ -64,6 +65,7 @@ jobs:
         run: node scraper/src/run.mjs ${{ inputs.reread_store != '' && format('--force {0}', inputs.reread_store) || '' }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
           FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
       - name: Uloženie úspešných obchodov
         run: bash scraper/save.sh
@@ -82,6 +84,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ff6e164099dc095317b57366b0e45bd1
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
           FAILED_FILE: ${{ runner.temp }}/zlyhane.txt
       - name: Skúška AI čítania letáku (Billa)
         if: ${{ always() && inputs.ai_test == true }}
