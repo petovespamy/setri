@@ -94,8 +94,8 @@ Pri každej najprv nájdi produkt na obrázku, sám prečítaj, čo je tam vytla
 
 ${rows}
 
-Chyba je len toto: iná cena alebo pôvodná cena; iný produkt alebo balenie; chýbajúca alebo vymyslená podmienka (karta, kupón, počet kusov); iný dátum platnosti, ale IBA ak je na strane pri ponuke jasne vytlačený; produkt na strane vôbec nie je.
-Chyba NIE je: skrátený alebo inak usporiadaný text; chýbajúci nepodstatný detail; percento líšiace sa najviac o 2 body alebo dopočítané z cien; pri podmienke s počtom kusov nespomenutá karta či kupón; dátum, ktorý na strane nevidno. Ak si nie si istý, daj ok=true.
+Chyba je len toto: iná cena alebo pôvodná cena; iný produkt alebo balenie; chýbajúca alebo vymyslená podmienka (karta, kupón, počet kusov); appka by ponuku ukazovala v deň, keď podľa jasne vytlačeného dátumu neplatí (v letáku začína NESKÔR než platiOd alebo končí SKÔR než platiDo); produkt na strane vôbec nie je.
+Chyba NIE je: skrátený alebo inak usporiadaný text; chýbajúci nepodstatný detail; percento líšiace sa najviac o 2 body alebo dopočítané z cien; pri podmienke s počtom kusov nespomenutá karta či kupón; dátum, ktorý na strane nevidno; skorší začiatok alebo neskorší koniec v letáku než v appke. Ak si nie si istý, daj ok=true.
 Odpovedz IBA JSON poľom, pre každé id jeden objekt: {"id":1,"ok":true} alebo {"id":2,"ok":false,"letak":"čo je naozaj v letáku","chyba":"čo nesedí"}.`;
 }
 
