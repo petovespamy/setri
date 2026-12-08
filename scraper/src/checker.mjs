@@ -21,7 +21,7 @@ const SECOND = { model: "claude-sonnet-5-5", in: 2, out: 10 };
 const CAP = Number(process.env.CHECK_CAP_USD) || 0.9;
 const PAGES_PER_RUN = 10;
 const OFFERS_PER_PAGE = 3;
-const MAX_TOKENS = 4000;
+const MAX_TOKENS = 8000;
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15";
 
 const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Bratislava" }).format(new Date());
@@ -58,7 +58,17 @@ const worstCost = (m) => (8000 * m.in + MAX_TOKENS * m.out) / 1e6;
 
 class OverBudget extends Error {}
 
+/** Jeden opakovaný pokus, keď model vráti nedokončenú odpoveď. */
 async function ask(state, m, jpeg, prompt) {
+  try {
+    return await askOnce(state, m, jpeg, prompt);
+  } catch (err) {
+    if (err instanceof OverBudget) throw err;
+    return askOnce(state, m, jpeg, prompt);
+  }
+}
+
+async function askOnce(state, m, jpeg, prompt) {
   if (state.spent + worstCost(m) > CAP) throw new OverBudget();
   const res = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
@@ -79,7 +89,9 @@ async function ask(state, m, jpeg, prompt) {
   state.spent += (((u.input_tokens ?? 0) + (u.cache_creation_input_tokens ?? 0) + (u.cache_read_input_tokens ?? 0)) * m.in + (u.output_tokens ?? 0) * m.out) / 1e6;
   await saveState(state);
   const text = body.content?.map((c) => c.text ?? "").join("") ?? "";
-  const list = JSON.parse(text.slice(text.indexOf("["), text.lastIndexOf("]") + 1));
+  const json = text.slice(text.indexOf("["), text.lastIndexOf("]") + 1);
+  if (!json.startsWith("[")) throw new Error(`neúplná odpoveď (${body.stop_reason})`);
+  const list = JSON.parse(json);
   if (!Array.isArray(list)) throw new Error("odpoveď nie je pole");
   return list;
 }
