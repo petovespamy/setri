@@ -17,7 +17,7 @@ import { guessCategory } from "./categorize.mjs";
 export const AI_READ_MODEL = process.env.AI_READ_MODEL || process.env.AI_TEST_MODEL || "claude-sonnet-5-5";
 
 /** Zmeň pri každej úprave promptu, aby sa staré výsledky z cache nepoužili. */
-const PROMPT_VERSION = "4-validity";
+export const PROMPT_VERSION = "4-validity";
 const API = "https://api.anthropic.com/v1";
 const CACHE_KEEP_DAYS = 14;
 const BATCH_MIN_PAGES = 10;                       // pod tento počet strán sa batch nevypláca čakať

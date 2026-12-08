@@ -1,0 +1,49 @@
+name: Kontrola ponúk
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # každý deň po aktualizácii letákov
+  workflow_dispatch:
+    inputs:
+      test_mail:
+        description: "Len poslať skúšobný e-mail"
+        type: boolean
+        default: false
+
+# Rovnaká skupina ako aktualizácia letákov: nikdy nebežia naraz.
+concurrency:
+  group: aktualizacia-letakov
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Inštalácia
+        run: |
+          npm install --prefix scraper
+          command -v pdftoppm >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - name: Kontrola
+        run: node scraper/src/checker.mjs ${{ inputs.test_mail == true && '--test-mail' || '' }}
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Uloženie útraty
+        if: always()
+        run: |
+          [ -f scraper/checker_state.json ] || exit 0
+          git config user.name "setri-bot"
+          git config user.email "setri-bot@users.noreply.github.com"
+          git add scraper/checker_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Kontrola ponúk: útrata"
+          git pull --rebase --autostash
+          git push
