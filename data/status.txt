@@ -1,10 +1,9 @@
-2026-12-08T15:52:48.837Z
+2026-12-09T18:17:51.086Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[billa] preskakujem (aktuálny leták platí do 2026-12-08)
+[billa] preskakujem (aktuálny leták platí do 2026-12-15)
 [kaufland] kontrolujem: kontrola dát na stránke
-[kaufland] uložené: kaufland/2026-12-03.json (822 zliav, 2026-12-03 až 2026-12-09)
-[kaufland] uložené: kaufland/2026-12-10.json (763 zliav, 2026-12-10 až 2026-12-16)
+[kaufland] uložené: kaufland/2026-12-03.json (821 zliav, 2026-12-03 až 2026-12-09)
 [lidl] kontrolujem: kontrola dát na stránke
 [tesco] kontrolujem: kontrola dát na stránke
 [coop] kontrolujem: kontrola dát na stránke
@@ -12,16 +11,16 @@ Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [drogerie101] kontrolujem: kontrola dát na stránke
 WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/101_DROGERIA_vianocny_online_letak_od_2._12._FINAL_20MB.pdf: nenašla sa platnosť
 [yeme] kontrolujem: kontrola dát na stránke
-[yeme] zmeny od 2026-12-07: 690 → 699 produktov, pribudlo 14, ubudlo 5, zmenená cena 5
-[yeme] uložené: yeme/2026-12-08.json (699 zliav, 2026-12-08 až 2026-12-09)
+[yeme] zmeny od 2026-12-08: 699 → 698 produktov, pribudlo 1, ubudlo 2, zmenená cena 1
+[yeme] uložené: yeme/2026-12-09.json (698 zliav, 2026-12-09 až 2026-12-10)
 [teta] kontrolujem: kontrola dát na stránke
 [teta] strana 0: 48 produktov doteraz
 [teta] strana 1: 104 produktov doteraz
 [teta] strana 2: 158 produktov doteraz
 [teta] strana 3: 213 produktov doteraz
-[teta] strana 4: 270 produktov doteraz
+[teta] strana 4: 271 produktov doteraz
 [teta] strana 5: 327 produktov doteraz
-[teta] strana 6: 382 produktov doteraz
+[teta] strana 6: 383 produktov doteraz
 [teta] strana 7: 439 produktov doteraz
 [teta] strana 8: 496 produktov doteraz
 [teta] strana 9: 552 produktov doteraz
@@ -36,48 +35,47 @@ WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/
 [teta] strana 18: 1077 produktov doteraz
 [teta] strana 19: 1136 produktov doteraz
 [teta] strana 20: 1196 produktov doteraz
-[teta] strana 21: 1255 produktov doteraz
-[teta] strana 22: 1313 produktov doteraz
+[teta] strana 21: 1256 produktov doteraz
+[teta] strana 22: 1310 produktov doteraz
 [teta] strana 23: 1364 produktov doteraz
-[teta] strana 24: 1415 produktov doteraz
-[teta] strana 25: 1463 produktov doteraz
-[teta] strana 26: 1516 produktov doteraz
-[teta] strana 27: 1576 produktov doteraz
-[teta] strana 28: 1636 produktov doteraz
-[teta] strana 29: 1696 produktov doteraz
-[teta] strana 30: 1756 produktov doteraz
-[teta] strana 31: 1816 produktov doteraz
-[teta] strana 32: 1876 produktov doteraz
-[teta] strana 33: 1936 produktov doteraz
-[teta] strana 34: 1995 produktov doteraz
-[teta] strana 35: 2048 produktov doteraz
-[teta] strana 36: 2087 produktov doteraz
-[teta] strana 37: 2119 produktov doteraz
-[teta] strana 38: 2142 produktov doteraz
-[teta] strana 39: 2175 produktov doteraz
-[teta] strana 40: 2232 produktov doteraz
-[teta] strana 41: 2264 produktov doteraz
-[teta] strana 42: 2304 produktov doteraz
-[teta] strana 43: 2357 produktov doteraz
-[teta] strana 44: 2408 produktov doteraz
-[teta] strana 45: 2468 produktov doteraz
-[teta] strana 46: 2526 produktov doteraz
-[teta] strana 47: 2586 produktov doteraz
-[teta] strana 48: 2641 produktov doteraz
-[teta] strana 49: 2693 produktov doteraz
-[teta] strana 50: 2729 produktov doteraz
-[teta] strana 51: 2729 produktov doteraz
-[teta] zmeny od 2026-12-07: 2730 → 2729 produktov, pribudlo 1, ubudlo 2, zmenená cena 17
-[teta] uložené: teta/2026-12-08.json (2729 zliav, 2026-12-08 až 2026-12-09)
-odstránený starý leták teta/2026-11-29.json
-odstránený starý leták yeme/2026-11-29.json
+[teta] strana 24: 1414 produktov doteraz
+[teta] strana 25: 1456 produktov doteraz
+[teta] strana 26: 1492 produktov doteraz
+[teta] strana 27: 1540 produktov doteraz
+[teta] strana 28: 1578 produktov doteraz
+[teta] strana 29: 1602 produktov doteraz
+[teta] strana 30: 1637 produktov doteraz
+[teta] strana 31: 1676 produktov doteraz
+[teta] strana 32: 1730 produktov doteraz
+[teta] strana 33: 1788 produktov doteraz
+[teta] strana 34: 1848 produktov doteraz
+[teta] strana 35: 1908 produktov doteraz
+[teta] strana 36: 1968 produktov doteraz
+[teta] strana 37: 2028 produktov doteraz
+[teta] strana 38: 2088 produktov doteraz
+[teta] strana 39: 2148 produktov doteraz
+[teta] strana 40: 2208 produktov doteraz
+[teta] strana 41: 2253 produktov doteraz
+[teta] strana 42: 2309 produktov doteraz
+[teta] strana 43: 2352 produktov doteraz
+[teta] strana 44: 2411 produktov doteraz
+[teta] strana 45: 2467 produktov doteraz
+[teta] strana 46: 2527 produktov doteraz
+[teta] strana 47: 2587 produktov doteraz
+[teta] strana 48: 2645 produktov doteraz
+[teta] strana 49: 2694 produktov doteraz
+[teta] strana 50: 2719 produktov doteraz
+[teta] strana 51: 2719 produktov doteraz
+[teta] zmeny od 2026-12-08: 2729 → 2719 produktov, pribudlo 0, ubudlo 9, zmenená cena 20
+[teta] uložené: teta/2026-12-09.json (2719 zliav, 2026-12-09 až 2026-12-10)
+odstránený starý leták billa/2026-11-25.json
+odstránený starý leták drogerie101/2026-11-18.json
+odstránený starý leták tesco/2026-11-25.json
+odstránený starý leták teta/2026-11-30.json
+odstránený starý leták yeme/2026-11-30.json
 [kaufland] kaufland/2026-12-03.json: znova zaradených 136 produktov do kategórií
-[kaufland] kaufland/2026-12-10.json: znova zaradených 78 produktov do kategórií
-[yeme] yeme/2026-12-08.json: znova zaradených 213 produktov do kategórií
-[teta] teta/2026-12-08.json: znova zaradených 1035 produktov do kategórií
-[classify] batch msgbatch_01TvXGigWVtagVHM9VqbpXnp: 11 dávok
-[classify] batch hotový: 11 z 11 dávok, zvyšok dobehne bežne
-[classify] názvy na zaradenie: 433, typy od AI: 421, kategórie od AI: 433, slová od AI: 433
+[yeme] yeme/2026-12-09.json: znova zaradených 215 produktov do kategórií
+[teta] teta/2026-12-09.json: znova zaradených 1034 produktov do kategórií
+[classify] názvy na zaradenie: 2, typy od AI: 2, kategórie od AI: 2, slová od AI: 2
 index.json aktualizovaný
-  [preklad] batch msgbatch_01JUAxsbsg6HZ6X5w3T4KL61: 6 dávok
-[preklad] 11086 názvov, 2295 častí podrobností a podmienok; nových 540 (z 540), model claude-haiku-5-5, tokeny 10405/17823
+[preklad] 10061 názvov, 1957 častí podrobností a podmienok; nových 1 (z 1), model claude-haiku-5-5, tokeny 386/10
