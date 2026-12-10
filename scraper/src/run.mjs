@@ -46,7 +46,7 @@ for (const level of ["log", "warn", "error"]) {
  * Obchody, ktorých PDF leták číta AI (Claude). Ostatné (dáta priamo zo stránky: Kaufland, COOP, Teta, YEME)
  * čítajú pôvodné parsery. Model sa dá zmeniť premennou AI_READ_MODEL (pre všetky) alebo AI_READ_MODEL_<OBCHOD>.
  */
-const AI_STORES = new Set(["billa", "tesco", "lidl", "kraj", "drogerie101", "coop"]);
+const AI_STORES = new Set(["billa", "billa-katalog", "tesco", "lidl", "kraj", "drogerie101", "coop"]);
 
 const args = process.argv.slice(2);
 const force = args.includes("--force");
@@ -69,9 +69,11 @@ const daysBetween = (a, b) => dayNumber(b) - dayNumber(a);
 
 /** Najdlhšia možná platnosť jedného letáku (dni vrátane oboch krajných). Dlhšia platnosť = asi chyba pri čítaní dátumov.
  *  Tesco je bez limitu: dátumy dáva priamo jeho rozhranie, leták platí tak, ako uvádza. */
-const MAX_DAYS = { kaufland: 14, billa: 8, tesco: Infinity, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
+const MAX_DAYS = { kaufland: 14, billa: 8, "billa-katalog": 120, tesco: Infinity, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
 /** Obchody, ktoré nemajú pevné letákové obdobie (dáta zo stránky e-shopu, každý deň nové) – tam sa prekrývanie nekontroluje. */
 const DAILY_SNAPSHOT = new Set(["teta", "yeme"]);
+/** Obchody, ktoré majú naraz viac platných letákov (katalógy): prekrývanie sa nekontroluje a leták sa rozlišuje podľa zdroja, nie podľa začiatku platnosti. */
+const MULTI = new Set(["billa-katalog"]);
 const isRealDate = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && !Number.isNaN(Date.parse(v)) && new Date(v).toISOString().slice(0, 10) === v;
 
 /** Vráti text chyby, ak je platnosť letáku nezmyselná, inak null. Zlá platnosť sa NIKDY neuloží. */
@@ -122,7 +124,7 @@ async function auditIndex(index) {
     }
   }
   for (const store of new Set(index.leaflets.map((l) => l.store))) {
-    if (DAILY_SNAPSHOT.has(store)) continue;
+    if (DAILY_SNAPSHOT.has(store) || MULTI.has(store)) continue;
     const mine = index.leaflets.filter((l) => l.store === store).sort((a, b) => a.validFrom.localeCompare(b.validFrom));
     for (let i = 1; i < mine.length; i++) {
       if (mine[i].validFrom <= mine[i - 1].validTo) problems.push(`[${store}] letáky sa prekrývajú: ${mine[i - 1].validFrom}–${mine[i - 1].validTo} a ${mine[i].validFrom}–${mine[i].validTo}`);
@@ -299,9 +301,12 @@ async function processStore(store, index) {
     console.log(`[${store.id}] sťahujem ${source}`);
     const pdf = await download(item.pdfUrl);
     const pages = await readPdfPages(pdf);
-    const validity = extractValidity(pageText(pages[0])) ??
+    const hinted = item.validFrom && item.validTo ? { validFrom: item.validFrom, validTo: item.validTo } : null;
+    // Katalógy majú platnosť priamo na stránke obchodu (text v PDF býva o niečom inom), preto má hint prednosť.
+    const validity = (item.preferHint ? hinted : null) ??
+      extractValidity(pageText(pages[0])) ??
       extractValidity(pages.slice(0, 3).map(pageText).join(" ")) ??
-      (item.validFrom && item.validTo ? { validFrom: item.validFrom, validTo: item.validTo } : null);
+      hinted;
     if (!validity) {
       console.warn(`[${store.id}] nepodarilo sa zistiť platnosť letáku, preskakujem`);
       continue;
@@ -330,14 +335,14 @@ async function processStore(store, index) {
       continue;
     }
 
-    const file = `${store.id}/${validity.validFrom}.json`;
+    const file = MULTI.has(store.id) ? `${store.id}/${validity.validFrom}-${item.slug ?? "katalog"}.json` : `${store.id}/${validity.validFrom}.json`;
     await fs.mkdir(path.join(DATA, store.id), { recursive: true });
     await fs.writeFile(
       path.join(DATA, file),
       JSON.stringify({ store: store.id, validFrom: validity.validFrom, validTo: validity.validTo, deals }),
       "utf8"
     );
-    index.leaflets = index.leaflets.filter((l) => !(l.store === store.id && l.validFrom === validity.validFrom));
+    index.leaflets = index.leaflets.filter((l) => !(l.store === store.id && (MULTI.has(store.id) ? l.source === source : l.validFrom === validity.validFrom)));
     index.leaflets.push({ store: store.id, file, validFrom: validity.validFrom, validTo: validity.validTo, source, ...(aiRead === undefined ? {} : { ai: aiRead }) });
     console.log(`[${store.id}] uložené: ${file} (${deals.length} zliav, ${validity.validFrom} až ${validity.validTo})`);
     changed = true;
