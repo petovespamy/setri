@@ -53,8 +53,28 @@ async function fetchCategory(slug) {
   return result;
 }
 
+// ---------- zoznam kategórií (z ich sitemapy) ----------
+const known = new Set();
+try {
+  const res = await fetch("https://kdejeakcia.sk/sitemap.xml", { headers: { "user-agent": UA }, signal: AbortSignal.timeout(30_000) });
+  const xml = res.ok ? await res.text() : "";
+  for (const m of xml.matchAll(/kdejeakcia\.sk\/kde-(?:je|su)-([a-z0-9-]+)-v-akcii/g)) known.add(m[1]);
+} catch (err) { console.log(`sitemap: ${err.message}`); }
+console.log(`Kategórií v sitemape: ${known.size}`);
+await sleep(PAUSE_MS);
+
 // ---------- vzorka a porovnanie ----------
-const slugCandidates = (d) => [...new Set((d.k ?? []).slice(0, 3).map(slugOf).filter((s) => s.length >= 3))];
+const slugCandidates = (d) => {
+  const words = [...tokens(d.n), ...(d.k ?? []).flatMap(tokens)];
+  const out = [];
+  for (const w of words) {
+    for (const slug of known) {
+      const base = slug.split("-")[0];
+      if (slug === w || (w.length >= 5 && base.length >= 5 && (base.startsWith(w.slice(0, -1)) || w.startsWith(base.slice(0, -1))))) { if (!out.includes(slug)) out.push(slug); }
+    }
+  }
+  return out.slice(0, 2);
+};
 const sample = pick(ours.filter((d) => slugCandidates(d).length), SAMPLE);
 const slugs = [];
 for (const d of sample) for (const s of slugCandidates(d)) if (!slugs.includes(s) && slugs.length < MAX_SLUGS) slugs.push(s);
