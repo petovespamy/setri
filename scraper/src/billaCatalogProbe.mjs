@@ -9,21 +9,18 @@ const dec = (raw) => raw.replace(/\\u002F/gi, "/").replace(/\\u003C/gi, "<").rep
 const get = async (url) => { const r = await fetch(url, { headers: { "user-agent": UA, "accept-language": "sk-SK,sk;q=0.9" }, signal: AbortSignal.timeout(60_000) }); return { status: r.status, text: dec(await r.text()) }; };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-const main = await get("https://www.billa.sk/letaky-a-akcie");
-const slugs = [...new Set([...main.text.matchAll(/katalog-[a-z0-9-]+/g)].map((m) => m[0]))];
-console.log("sluhy katalógov na stránke:", slugs.join(", "));
-const urls = [
-  "https://www.billa.sk/letaky-a-akcie/katalog",
-  ...slugs.map((s) => `https://www.billa.sk/letaky-a-akcie/katalog?tab=${s}`),
-  ...slugs.map((s) => `https://www.billa.sk/letaky-a-akcie/${s}`),
-];
+const group = await get("https://view.publitas.com/billa-sk");
+console.log(`skupina billa-sk: HTTP ${group.status}, ${group.text.length} znakov`);
+const pubLinks = [...new Set([...group.text.matchAll(/https:\/\/(?:view\.publitas\.com|letak\.billa\.sk)\/[A-Za-z0-9_\-\/]+/g)].map((m) => m[0]))].filter((u) => !/\.(css|js|png|jpg|svg)/.test(u));
+console.log("odkazy:", pubLinks.slice(0, 40).join("\n  "));
+const titles = [...group.text.matchAll(/(?:BILLA[^<"]{0,100}(?:Katal[^<"]{0,80}|W\d\d[^<"]{0,40}))/g)].map((m) => m[0]).slice(0, 30);
+console.log("názvy:", titles.join(" | "));
 const pdfs = new Map();
-for (const u of urls) {
+for (const u of pubLinks.filter((x) => /katalog|christmas|premium|vianoc|darcek/i.test(x)).slice(0, 8)) {
   try {
     const { status, text } = await get(u);
     const found = [...new Set([...text.matchAll(/https:\/\/view\.publitas\.com\/[^"'\s<>\\]+?\.pdf/g)].map((m) => m[0]))];
-    const validity = [...text.matchAll(/Akciov[^<"]{0,20}ponuka plat[^<"]{0,60}/gi)].map((m) => m[0]).slice(0, 3);
-    console.log(`${u} -> HTTP ${status}, PDF: ${found.length}, ${validity.join(" | ")}`);
+    console.log(`${u} -> HTTP ${status}, PDF: ${found.length}`);
     for (const f of found) if (!pdfs.has(f)) pdfs.set(f, u);
   } catch (err) { console.log(`${u} -> chyba: ${err.message}`); }
   await sleep(1500);
