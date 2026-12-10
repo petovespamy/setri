@@ -1,0 +1,31 @@
+name: Krížová kontrola
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Len vypísať výsledok, neposielať upozornenie"
+        type: boolean
+        default: true
+
+# Rovnaká skupina ako aktualizácia letákov: nikdy nebežia naraz.
+concurrency:
+  group: aktualizacia-letakov
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Krížová kontrola
+        run: node scraper/src/crossCheck.mjs ${{ inputs.dry == true && '--dry' || '' }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
