@@ -9,5 +9,5 @@ for (const u of ["https://cenyslovensko.sk/robots.txt","https://cenyslovensko.sk
     if (scripts.length) console.log("scripts", scripts.slice(0, 10));
     const api = [...new Set([...t.matchAll(/["'(](\/?api\/[^"'\s)]+)/g)].map((m) => m[1]))];
     if (api.length) console.log("api", api.slice(0, 20));
-  } catch (e) { console.log("ERR", u, e.message); }
+  } catch (e) { console.log("ERR", u, e.message, String(e.cause?.code ?? e.cause)); }
 }
