@@ -136,3 +136,21 @@ ERROR: [kraj] CHYBA: TypeError: fetch failed
 bez zmien
 [preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
 ERROR: Zlyhali obchody: kraj
+2026-12-10T20:27:58.458Z
+Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
+Warning: Cannot polyfill `Path2D`, rendering may be broken.
+[kraj] kontrolujem: opakovaný pokus po zlyhaní
+WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
+WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
+WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
+ERROR: [kraj] CHYBA: TypeError: fetch failed
+    at node:internal/deps/undici/undici:15456:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
+    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
+    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
+    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
+    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
+bez zmien
+[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
+ERROR: Zlyhali obchody: kraj
