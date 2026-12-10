@@ -1,13 +1,21 @@
-const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15";
-const r = await fetch("https://predajne.kaufland.sk/letak.html", { headers: { "user-agent": UA, "accept-language": "sk-SK" } });
-const html = await r.text();
-for (const m of html.matchAll(/leaflets\.kaufland\.com\/[^"'\s<>]+/g)) {
-  const i = m.index;
-  console.log("---", m[0]);
-  console.log(html.slice(Math.max(0, i - 700), i + 900).replace(/\s+/g, " "));
-}
-for (const u of ["https://leaflets.kaufland.com/sk-SK/SK_sk_Hyper1_1020_SK48-CL1/ar/1020","https://leaflets.kaufland.com/sk-SK/SK_sk_Hyper2_1020_SK50-CL2/ar/1020","https://leaflets.kaufland.com/sk-SK/SK_sk_leaflet2_1020_SK46-OC1/ar/1020"]) {
-  const x = await fetch(u, { headers: { "user-agent": UA } });
-  const t = await x.text();
-  console.log("==", u, x.status, t.length, (t.match(/<title>[^<]*/)||[])[0], [...new Set(t.match(/[^"'\s]+\.pdf[^"'\s]*/g)||[])].slice(0,3), (t.match(/\d{4}-\d{2}-\d{2}/g)||[]).slice(0,6));
+import { execSync } from "node:child_process";
+import fs from "node:fs";
+const deals = JSON.parse(fs.readFileSync("data/kaufland/2026-12-10.json", "utf8")).deals;
+const pdfs = {
+  tyzdenny: "https://assets.leaflets.schwarz/leaflets/pdfs/01a23c83-01b0-70d6-92c8-d6b65598016e/Kaufland-10-12-2026-16-12-2026-00.pdf",
+  pecenie: "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b02d-7625-7c07-b103-71614e8aaf0a/Kaufland-12-11-2026-16-12-2026-00.pdf",
+  vianoce_hyper1: "https://assets.leaflets.schwarz/leaflets/pdfs/01a1ca23-d0cf-7f07-861d-5eacfba99dec/Kaufland-26-11-2026-24-12-2026-00.pdf",
+  nonfood_hyper2: "https://assets.leaflets.schwarz/leaflets/pdfs/01a23ba7-217a-7279-b3c5-88801977c769/Kaufland-10-12-2026-16-12-2026-00.pdf",
+};
+for (const [k, u] of Object.entries(pdfs)) {
+  try {
+    execSync(`curl -sSL -o /tmp/${k}.pdf '${u}'`);
+    const info = execSync(`pdfinfo /tmp/${k}.pdf | grep Pages`).toString().trim();
+    const txt = execSync(`pdftotext -layout /tmp/${k}.pdf -`, { maxBuffer: 1 << 28 }).toString().toLowerCase().replace(/\s+/g, " ");
+    const prices = new Set((txt.match(/\d+[.,]\d{2}/g) || []));
+    let hit = 0;
+    for (const d of deals) if (d.n && txt.includes(d.n.toLowerCase().slice(0, 14))) hit++;
+    const priceHit = deals.filter((d) => prices.has(String(d.p.toFixed(2)).replace(".", ",")) || prices.has(d.p.toFixed(2))).length;
+    console.log(k, info, "textLen", txt.length, "našich názvov v PDF:", hit, "/", deals.length, "cien v PDF:", priceHit, "unik. cien v PDF:", prices.size);
+  } catch (e) { console.log(k, "ERR", e.message.slice(0, 200)); }
 }
