@@ -58,6 +58,7 @@ const known = new Set();
 try {
   const res = await fetch("https://kdejeakcia.sk/sitemap.xml", { headers: { "user-agent": UA }, signal: AbortSignal.timeout(30_000) });
   const xml = res.ok ? await res.text() : "";
+  if (!res.ok) console.log(`sitemap: HTTP ${res.status}`);
   for (const m of xml.matchAll(/kdejeakcia\.sk\/kde-(?:je|su)-([a-z0-9-]+)-v-akcii/g)) known.add(m[1]);
 } catch (err) { console.log(`sitemap: ${err.message}`); }
 console.log(`Kategórií v sitemape: ${known.size}`);
@@ -65,6 +66,8 @@ await sleep(PAUSE_MS);
 
 // ---------- vzorka a porovnanie ----------
 const slugCandidates = (d) => {
+  // Bez sitemapy (napr. Cloudflare výzva) sa skúšajú prvé kľúčové slová ponuky ako názvy kategórií.
+  if (!known.size) return [...new Set((d.k ?? []).slice(0, 3).map(slugOf).filter((x) => x.length >= 3))];
   const words = [...tokens(d.n), ...(d.k ?? []).flatMap(tokens)];
   const out = [];
   for (const w of words) {
