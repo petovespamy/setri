@@ -1,29 +1,136 @@
-2026-12-10T20:03:23.217Z
+2026-12-11T21:22:32.133Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [billa] preskakujem (aktuálny leták platí do 2026-12-15)
 [billa-katalog] preskakujem (aktuálny leták platí do 2026-12-31)
 [kaufland] kontrolujem: kontrola dát na stránke
+[kaufland] uložené: kaufland/2026-12-10.json (758 zliav, 2026-12-10 až 2026-12-16)
 [lidl] kontrolujem: kontrola dát na stránke
+  [lidl] sťahujem online-letak-platny-od-14-12-2026
+  [ai] 3 strán z cache (neplatí sa znova)
+  [ai] batch msgbatch_013LSq9Lujky1MiHvxWi4TzV: 112 strán odoslaných
+  [ai] strana 1/115: 13 zliav (batch)
+  [ai] strana 2/115: 0 zliav (batch)
+  [ai] strana 3/115: 9 zliav (batch)
+  [ai] strana 4/115: 9 zliav (batch)
+  [ai] strana 5/115: 10 zliav (batch)
+  [ai] strana 6/115: 9 zliav (batch)
+  [ai] strana 7/115: 9 zliav (batch)
+  [ai] strana 8/115: 4 zliav (batch)
+  [ai] strana 9/115: 6 zliav (batch)
+  [ai] strana 10/115: 6 zliav (batch)
+  [ai] strana 11/115: 6 zliav (batch)
+  [ai] strana 13/115: 6 zliav (batch)
+  [ai] strana 14/115: 8 zliav (batch)
+  [ai] strana 15/115: 6 zliav (batch)
+  [ai] strana 16/115: 13 zliav (batch)
+  [ai] strana 17/115: 7 zliav (batch)
+  [ai] strana 18/115: 7 zliav (batch)
+  [ai] strana 19/115: 6 zliav (batch)
+  [ai] strana 20/115: 7 zliav (batch)
+  [ai] strana 21/115: 3 zliav (batch)
+  [ai] strana 22/115: 6 zliav (batch)
+  [ai] strana 23/115: 6 zliav (batch)
+  [ai] strana 24/115: 5 zliav (batch)
+  [ai] strana 25/115: 5 zliav (batch)
+  [ai] strana 26/115: 6 zliav (batch)
+  [ai] strana 27/115: 6 zliav (batch)
+  [ai] strana 28/115: 6 zliav (batch)
+  [ai] strana 29/115: 11 zliav (batch)
+  [ai] strana 30/115: 8 zliav (batch)
+  [ai] strana 31/115: 7 zliav (batch)
+  [ai] strana 32/115: 9 zliav (batch)
+  [ai] strana 33/115: 10 zliav (batch)
+  [ai] strana 34/115: 7 zliav (batch)
+  [ai] strana 35/115: 6 zliav (batch)
+  [ai] strana 36/115: 3 zliav (batch)
+  [ai] strana 37/115: 11 zliav (batch)
+  [ai] strana 38/115: 10 zliav (batch)
+  [ai] strana 39/115: 6 zliav (batch)
+  [ai] strana 40/115: 10 zliav (batch)
+  [ai] strana 41/115: 8 zliav (batch)
+  [ai] strana 42/115: 11 zliav (batch)
+  [ai] strana 43/115: 11 zliav (batch)
+  [ai] strana 44/115: 10 zliav (batch)
+  [ai] strana 45/115: 3 zliav (batch)
+  [ai] strana 46/115: 6 zliav (batch)
+  [ai] strana 47/115: 8 zliav (batch)
+  [ai] strana 48/115: 8 zliav (batch)
+  [ai] strana 49/115: 9 zliav (batch)
+  [ai] strana 51/115: 9 zliav (batch)
+  [ai] strana 52/115: 8 zliav (batch)
+  [ai] strana 53/115: 10 zliav (batch)
+  [ai] strana 54/115: 8 zliav (batch)
+  [ai] strana 56/115: 7 zliav (batch)
+  [ai] strana 57/115: 8 zliav (batch)
+  [ai] strana 58/115: 2 zliav (batch)
+  [ai] strana 59/115: 0 zliav (batch)
+  [ai] strana 60/115: 4 zliav (batch)
+  [ai] strana 61/115: 0 zliav (batch)
+  [ai] strana 62/115: 1 zliav (batch)
+  [ai] strana 63/115: 6 zliav (batch)
+  [ai] strana 64/115: 0 zliav (batch)
+  [ai] strana 65/115: 2 zliav (batch)
+  [ai] strana 66/115: 3 zliav (batch)
+  [ai] strana 67/115: 4 zliav (batch)
+  [ai] strana 68/115: 4 zliav (batch)
+  [ai] strana 69/115: 7 zliav (batch)
+  [ai] strana 70/115: 4 zliav (batch)
+  [ai] strana 71/115: 6 zliav (batch)
+  [ai] strana 72/115: 4 zliav (batch)
+  [ai] strana 73/115: 6 zliav (batch)
+  [ai] strana 74/115: 7 zliav (batch)
+  [ai] strana 75/115: 13 zliav (batch)
+  [ai] strana 76/115: 5 zliav (batch)
+  [ai] strana 77/115: 6 zliav (batch)
+  [ai] strana 78/115: 6 zliav (batch)
+  [ai] strana 79/115: 7 zliav (batch)
+  [ai] strana 80/115: 6 zliav (batch)
+  [ai] strana 81/115: 6 zliav (batch)
+  [ai] strana 82/115: 8 zliav (batch)
+  [ai] strana 83/115: 7 zliav (batch)
+  [ai] strana 84/115: 9 zliav (batch)
+  [ai] strana 85/115: 9 zliav (batch)
+  [ai] strana 86/115: 10 zliav (batch)
+  [ai] strana 87/115: 6 zliav (batch)
+  [ai] strana 88/115: 4 zliav (batch)
+  [ai] strana 89/115: 7 zliav (batch)
+  [ai] strana 90/115: 5 zliav (batch)
+  [ai] strana 91/115: 0 zliav (batch)
+  [ai] strana 92/115: 5 zliav (batch)
+  [ai] strana 93/115: 9 zliav (batch)
+  [ai] strana 94/115: 5 zliav (batch)
+  [ai] strana 95/115: 6 zliav (batch)
+  [ai] strana 96/115: 3 zliav (batch)
+  [ai] strana 97/115: 4 zliav (batch)
+  [ai] strana 98/115: 6 zliav (batch)
+  [ai] strana 99/115: 3 zliav (batch)
+  [ai] strana 100/115: 5 zliav (batch)
+  [ai] strana 101/115: 5 zliav (batch)
+  [ai] strana 102/115: 5 zliav (batch)
+  [ai] strana 103/115: 0 zliav (batch)
+  [ai] strana 104/115: 5 zliav (batch)
+  [ai] strana 105/115: 4 zliav (batch)
+  [ai] strana 106/115: 5 zliav (batch)
+  [ai] strana 107/115: 5 zliav (batch)
+  [ai] strana 108/115: 0 zliav (batch)
+  [ai] strana 109/115: 0 zliav (batch)
+  [ai] strana 110/115: 0 zliav (batch)
+  [ai] strana 111/115: 0 zliav (batch)
+  [ai] strana 112/115: 0 zliav (batch)
+  [ai] strana 113/115: 0 zliav (batch)
+  [ai] strana 114/115: 5 zliav (batch)
+  [ai] strana 115/115: 0 zliav (batch)
+[lidl] AI: 647 zliav (pôvodný parser 55), strán 115, model claude-sonnet-5-5, tokeny 217280/48880 (z cache 3 strán, batch 112), zahodených 1, opravených percent 0
+[lidl] uložené: lidl/2026-12-14.json (646 zliav, 2026-12-14 až 2026-12-20)
 [tesco] kontrolujem: kontrola dát na stránke
 [coop] kontrolujem: kontrola dát na stránke
 [kraj] kontrolujem: kontrola dát na stránke
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
 [drogerie101] kontrolujem: kontrola dát na stránke
 WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/101_DROGERIA_vianocny_online_letak_od_2._12._FINAL_20MB.pdf: nenašla sa platnosť
 [yeme] kontrolujem: kontrola dát na stránke
-[yeme] zmeny od 2026-12-09: 698 → 694 produktov, pribudlo 1, ubudlo 5, zmenená cena 1
-[yeme] uložené: yeme/2026-12-10.json (694 zliav, 2026-12-10 až 2026-12-11)
+[yeme] zmeny od 2026-12-10: 694 → 680 produktov, pribudlo 1, ubudlo 15, zmenená cena 6
+[yeme] uložené: yeme/2026-12-11.json (680 zliav, 2026-12-11 až 2026-12-12)
 [teta] kontrolujem: kontrola dát na stránke
 [teta] strana 0: 48 produktov doteraz
 [teta] strana 1: 104 produktov doteraz
@@ -38,19 +145,19 @@ WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/
 [teta] strana 10: 611 produktov doteraz
 [teta] strana 11: 669 produktov doteraz
 [teta] strana 12: 725 produktov doteraz
-[teta] strana 13: 783 produktov doteraz
-[teta] strana 14: 841 produktov doteraz
+[teta] strana 13: 782 produktov doteraz
+[teta] strana 14: 840 produktov doteraz
 [teta] strana 15: 900 produktov doteraz
 [teta] strana 16: 960 produktov doteraz
 [teta] strana 17: 1020 produktov doteraz
 [teta] strana 18: 1077 produktov doteraz
 [teta] strana 19: 1136 produktov doteraz
 [teta] strana 20: 1196 produktov doteraz
-[teta] strana 21: 1256 produktov doteraz
+[teta] strana 21: 1255 produktov doteraz
 [teta] strana 22: 1313 produktov doteraz
-[teta] strana 23: 1369 produktov doteraz
+[teta] strana 23: 1364 produktov doteraz
 [teta] strana 24: 1415 produktov doteraz
-[teta] strana 25: 1468 produktov doteraz
+[teta] strana 25: 1460 produktov doteraz
 [teta] strana 26: 1517 produktov doteraz
 [teta] strana 27: 1577 produktov doteraz
 [teta] strana 28: 1637 produktov doteraz
@@ -59,242 +166,36 @@ WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/
 [teta] strana 31: 1817 produktov doteraz
 [teta] strana 32: 1877 produktov doteraz
 [teta] strana 33: 1937 produktov doteraz
-[teta] strana 34: 1996 produktov doteraz
-[teta] strana 35: 2051 produktov doteraz
-[teta] strana 36: 2089 produktov doteraz
-[teta] strana 37: 2127 produktov doteraz
-[teta] strana 38: 2147 produktov doteraz
-[teta] strana 39: 2182 produktov doteraz
-[teta] strana 40: 2237 produktov doteraz
-[teta] strana 41: 2267 produktov doteraz
-[teta] strana 42: 2319 produktov doteraz
-[teta] strana 43: 2359 produktov doteraz
-[teta] strana 44: 2415 produktov doteraz
-[teta] strana 45: 2472 produktov doteraz
-[teta] strana 46: 2530 produktov doteraz
-[teta] strana 47: 2590 produktov doteraz
-[teta] strana 48: 2641 produktov doteraz
-[teta] strana 49: 2687 produktov doteraz
-[teta] strana 50: 2717 produktov doteraz
-[teta] strana 51: 2717 produktov doteraz
-[teta] zmeny od 2026-12-09: 2719 → 2717 produktov, pribudlo 9, ubudlo 11, zmenená cena 15
-[yeme] yeme/2026-12-10.json: znova zaradených 214 produktov do kategórií
+[teta] strana 34: 1993 produktov doteraz
+[teta] strana 35: 2044 produktov doteraz
+[teta] strana 36: 2084 produktov doteraz
+[teta] strana 37: 2121 produktov doteraz
+[teta] strana 38: 2158 produktov doteraz
+[teta] strana 39: 2195 produktov doteraz
+[teta] strana 40: 2232 produktov doteraz
+[teta] strana 41: 2279 produktov doteraz
+[teta] strana 42: 2330 produktov doteraz
+[teta] strana 43: 2374 produktov doteraz
+[teta] strana 44: 2414 produktov doteraz
+[teta] strana 45: 2474 produktov doteraz
+[teta] strana 46: 2532 produktov doteraz
+[teta] strana 47: 2592 produktov doteraz
+[teta] strana 48: 2643 produktov doteraz
+[teta] strana 49: 2689 produktov doteraz
+[teta] strana 50: 2700 produktov doteraz
+[teta] strana 51: 2700 produktov doteraz
+[teta] zmeny od 2026-12-10: 2717 → 2700 produktov, pribudlo 2, ubudlo 19, zmenená cena 5
+[teta] uložené: teta/2026-12-11.json (2700 zliav, 2026-12-11 až 2026-12-12)
+odstránený starý leták teta/2026-12-02.json
+odstránený starý leták yeme/2026-12-02.json
+[kaufland] kaufland/2026-12-10.json: znova zaradených 177 produktov do kategórií
+[lidl] lidl/2026-12-14.json: znova zaradených 13 produktov do kategórií
+[yeme] yeme/2026-12-11.json: znova zaradených 212 produktov do kategórií
+[teta] teta/2026-12-11.json: znova zaradených 1025 produktov do kategórií
+[classify] batch msgbatch_017TK9uXxzbY6sPHPoUiVAxZ: 14 dávok
+[classify] batch hotový: 14 z 14 dávok, zvyšok dobehne bežne
+[classify] názvy na zaradenie: 533, typy od AI: 530, kategórie od AI: 533, slová od AI: 533
 index.json aktualizovaný
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:09:41.209Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:15:47.076Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:21:53.253Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:27:58.458Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:34:05.253Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:40:11.533Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:46:19.174Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:52:25.718Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T20:58:31.343Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T21:04:37.698Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T21:10:43.755Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
-2026-12-10T21:16:49.634Z
-Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
-Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[kraj] kontrolujem: opakovaný pokus po zlyhaní
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 1/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 2/3): fetch failed
-WARN:   opakujem https://www.krajpotravin.sk/aktualna-ponuka (pokus 3/3): fetch failed
-ERROR: [kraj] CHYBA: TypeError: fetch failed
-    at node:internal/deps/undici/undici:15456:13
-    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
-    at async fetchRetry (file:///home/runner/work/setri/setri/scraper/src/utils.mjs:8:19)
-    at async text (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:12:15)
-    at async Object.fetchLeaflets (file:///home/runner/work/setri/setri/scraper/src/stores/kraj.mjs:22:18)
-    at async processStore (file:///home/runner/work/setri/setri/scraper/src/run.mjs:211:21)
-    at async main (file:///home/runner/work/setri/setri/scraper/src/run.mjs:490:20)
-bez zmien
-[preklad] 9920 názvov, 1961 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
-ERROR: Zlyhali obchody: kraj
+  [preklad] batch msgbatch_013RvNJruwBSTkMbrwT4r5bM: 5 dávok
+ERROR:   [preklad] pokus 1 zlyhal: Expected ',' or ']' after array element in JSON at position 43 (line 1 column 44)
+[preklad] 9547 názvov, 2181 častí podrobností a podmienok; nových 680 (z 680), model claude-haiku-5-5, tokeny 13318/23139
