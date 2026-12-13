@@ -1,11 +1,10 @@
-2026-12-12T19:59:00.571Z
+2026-12-13T19:24:24.125Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [billa] kontrolujem: leták končí, hľadáme nový
 [billa] nájdené letáky: 1
 [billa-katalog] preskakujem (aktuálny leták platí do 2026-12-31)
 [kaufland] kontrolujem: kontrola dát na stránke
-[kaufland] uložené: kaufland/2026-12-10.json (764 zliav, 2026-12-10 až 2026-12-16)
 [lidl] kontrolujem: kontrola dát na stránke
 [tesco] kontrolujem: kontrola dát na stránke
 [coop] kontrolujem: kontrola dát na stránke
@@ -13,8 +12,8 @@ Warning: Cannot polyfill `Path2D`, rendering may be broken.
 [drogerie101] kontrolujem: kontrola dát na stránke
 WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/101_DROGERIA_vianocny_online_letak_od_2._12._FINAL_20MB.pdf: nenašla sa platnosť
 [yeme] kontrolujem: kontrola dát na stránke
-[yeme] zmeny od 2026-12-11: 680 → 680 produktov, pribudlo 0, ubudlo 0, zmenená cena 1
-[yeme] uložené: yeme/2026-12-12.json (680 zliav, 2026-12-12 až 2026-12-13)
+[yeme] zmeny od 2026-12-12: 680 → 680 produktov, pribudlo 0, ubudlo 0, zmenená cena 0
+[yeme] uložené: yeme/2026-12-13.json (680 zliav, 2026-12-13 až 2026-12-14)
 [teta] kontrolujem: kontrola dát na stránke
 [teta] strana 0: 48 produktov doteraz
 [teta] strana 1: 104 produktov doteraz
@@ -37,11 +36,11 @@ WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/
 [teta] strana 18: 1076 produktov doteraz
 [teta] strana 19: 1135 produktov doteraz
 [teta] strana 20: 1195 produktov doteraz
-[teta] strana 21: 1255 produktov doteraz
+[teta] strana 21: 1254 produktov doteraz
 [teta] strana 22: 1312 produktov doteraz
-[teta] strana 23: 1365 produktov doteraz
+[teta] strana 23: 1363 produktov doteraz
 [teta] strana 24: 1414 produktov doteraz
-[teta] strana 25: 1468 produktov doteraz
+[teta] strana 25: 1463 produktov doteraz
 [teta] strana 26: 1516 produktov doteraz
 [teta] strana 27: 1576 produktov doteraz
 [teta] strana 28: 1636 produktov doteraz
@@ -49,32 +48,31 @@ WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/
 [teta] strana 30: 1756 produktov doteraz
 [teta] strana 31: 1816 produktov doteraz
 [teta] strana 32: 1876 produktov doteraz
-[teta] strana 33: 1935 produktov doteraz
-[teta] strana 34: 1989 produktov doteraz
-[teta] strana 35: 2028 produktov doteraz
-[teta] strana 36: 2073 produktov doteraz
-[teta] strana 37: 2122 produktov doteraz
-[teta] strana 38: 2155 produktov doteraz
-[teta] strana 39: 2187 produktov doteraz
-[teta] strana 40: 2227 produktov doteraz
-[teta] strana 41: 2270 produktov doteraz
-[teta] strana 42: 2319 produktov doteraz
-[teta] strana 43: 2367 produktov doteraz
-[teta] strana 44: 2415 produktov doteraz
-[teta] strana 45: 2472 produktov doteraz
-[teta] strana 46: 2530 produktov doteraz
+[teta] strana 33: 1936 produktov doteraz
+[teta] strana 34: 1995 produktov doteraz
+[teta] strana 35: 2053 produktov doteraz
+[teta] strana 36: 2113 produktov doteraz
+[teta] strana 37: 2160 produktov doteraz
+[teta] strana 38: 2201 produktov doteraz
+[teta] strana 39: 2242 produktov doteraz
+[teta] strana 40: 2284 produktov doteraz
+[teta] strana 41: 2323 produktov doteraz
+[teta] strana 42: 2357 produktov doteraz
+[teta] strana 43: 2394 produktov doteraz
+[teta] strana 44: 2445 produktov doteraz
+[teta] strana 45: 2492 produktov doteraz
+[teta] strana 46: 2537 produktov doteraz
 [teta] strana 47: 2590 produktov doteraz
-[teta] strana 48: 2639 produktov doteraz
+[teta] strana 48: 2637 produktov doteraz
 [teta] strana 49: 2685 produktov doteraz
 [teta] strana 50: 2697 produktov doteraz
 [teta] strana 51: 2697 produktov doteraz
-[teta] zmeny od 2026-12-11: 2700 → 2697 produktov, pribudlo 2, ubudlo 3, zmenená cena 8
-[teta] uložené: teta/2026-12-12.json (2697 zliav, 2026-12-12 až 2026-12-13)
-odstránený starý leták teta/2026-12-03.json
-odstránený starý leták yeme/2026-12-03.json
-[kaufland] kaufland/2026-12-10.json: znova zaradených 177 produktov do kategórií
-[yeme] yeme/2026-12-12.json: znova zaradených 212 produktov do kategórií
-[teta] teta/2026-12-12.json: znova zaradených 1027 produktov do kategórií
-[classify] názvy na zaradenie: 2, typy od AI: 2, kategórie od AI: 2, slová od AI: 2
+[teta] zmeny od 2026-12-12: 2697 → 2697 produktov, pribudlo 0, ubudlo 0, zmenená cena 3
+[teta] uložené: teta/2026-12-13.json (2697 zliav, 2026-12-13 až 2026-12-14)
+odstránený starý leták teta/2026-12-04.json
+odstránený starý leták yeme/2026-12-04.json
+[yeme] yeme/2026-12-13.json: znova zaradených 212 produktov do kategórií
+[teta] teta/2026-12-13.json: znova zaradených 1027 produktov do kategórií
+[classify] názvy na zaradenie: 1, typy od AI: 1, kategórie od AI: 1, slová od AI: 1
 index.json aktualizovaný
-[preklad] 9551 názvov, 2182 častí podrobností a podmienok; nových 6 (z 6), model claude-haiku-5-5, tokeny 851/87
+[preklad] 9548 názvov, 2182 častí podrobností a podmienok; nových 0 (z 0), model claude-haiku-5-5, tokeny 0/0
