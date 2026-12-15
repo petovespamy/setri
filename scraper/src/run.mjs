@@ -67,9 +67,7 @@ const dayNumber = (iso) => {
 };
 const daysBetween = (a, b) => dayNumber(b) - dayNumber(a);
 
-/** Najdlhšia možná platnosť jedného letáku (dni vrátane oboch krajných). Dlhšia platnosť = asi chyba pri čítaní dátumov.
- *  Tesco je bez limitu: dátumy dáva priamo jeho rozhranie, leták platí tak, ako uvádza. */
-const MAX_DAYS = { kaufland: 14, billa: 8, "billa-katalog": 120, tesco: Infinity, lidl: 8, coop: 8, kraj: 8, drogerie101: 15, teta: 2, yeme: 2 };
+/** Dĺžka platnosti sa NEobmedzuje: leták platí presne tak, ako je na ňom uvedené (rozhodnutie 2026-12-15). */
 /** Obchody, ktoré nemajú pevné letákové obdobie (dáta zo stránky e-shopu, každý deň nové) – tam sa prekrývanie nekontroluje. */
 const DAILY_SNAPSHOT = new Set(["teta", "yeme"]);
 /** Obchody, ktoré majú naraz viac platných letákov (katalógy): prekrývanie sa nekontroluje a leták sa rozlišuje podľa zdroja, nie podľa začiatku platnosti. */
@@ -80,9 +78,6 @@ const isRealDate = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v)
 function validityProblem(storeId, validFrom, validTo) {
   if (!isRealDate(validFrom) || !isRealDate(validTo)) return `neplatný dátum (${validFrom} – ${validTo})`;
   if (validFrom > validTo) return `začiatok ${validFrom} je po konci ${validTo}`;
-  const days = daysBetween(validFrom, validTo) + 1;
-  const max = MAX_DAYS[storeId] ?? 15;
-  if (days > max) return `platnosť ${validFrom} – ${validTo} je ${days} dní (maximum ${max})`;
   return null;
 }
 
