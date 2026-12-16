@@ -1,58 +1,53 @@
-2026-12-16T00:43:48.979Z
+2026-12-16T15:37:55.130Z
 Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
 Warning: Cannot polyfill `Path2D`, rendering may be broken.
-[billa] kontrolujem: nemáme aktuálny leták
-[billa] nájdené letáky: 1
-[billa] sťahujem https://view.publitas.com/64070/3607620/pdfs/6b23ac01-8f4c-4e9f-b9d3-c172c256e723.pdf
-  [ai] 6 strán z cache (neplatí sa znova)
-  [ai] batch msgbatch_013fmtPGqFbvkkQDXmSAMXiD: 24 strán odoslaných
-  [ai] strana 1/30: 13 zliav (batch)
-  [ai] strana 2/30: 13 zliav (batch)
-  [ai] strana 3/30: 11 zliav (batch)
-  [ai] strana 4/30: 10 zliav (batch)
-  [ai] strana 5/30: 10 zliav (batch)
-  [ai] strana 6/30: 11 zliav (batch)
-  [ai] strana 7/30: 12 zliav (batch)
-  [ai] strana 8/30: 10 zliav (batch)
-  [ai] strana 9/30: 11 zliav (batch)
-  [ai] strana 10/30: 9 zliav (batch)
-  [ai] strana 11/30: 8 zliav (batch)
-  [ai] strana 12/30: 10 zliav (batch)
-  [ai] strana 13/30: 12 zliav (batch)
-  [ai] strana 14/30: 11 zliav (batch)
-  [ai] strana 15/30: 9 zliav (batch)
-  [ai] strana 16/30: 11 zliav (batch)
-  [ai] strana 17/30: 10 zliav (batch)
-  [ai] strana 18/30: 11 zliav (batch)
-  [ai] strana 19/30: 11 zliav (batch)
-  [ai] strana 20/30: 11 zliav (batch)
-  [ai] strana 21/30: 11 zliav (batch)
-  [ai] strana 22/30: 9 zliav (batch)
-  [ai] strana 23/30: 10 zliav (batch)
-  [ai] strana 24/30: 8 zliav (batch)
-[billa] AI: 272 zliav (pôvodný parser 234), strán 30, model claude-sonnet-5-5, tokeny 54432/15593 (z cache 6 strán, batch 24), zahodených 0, opravených percent 6
-[billa] uložené: billa/2026-12-16.json (272 zliav, 2026-12-16 až 2026-12-27)
+[billa] preskakujem (aktuálny leták platí do 2026-12-27)
 [billa-katalog] preskakujem (aktuálny leták platí do 2026-12-31)
 [kaufland] kontrolujem: kontrola dát na stránke
-ERROR:   [kaufland] cyklus s nejasnou platnosťou (2026-12-15 až 2026-12-24, 513/995 ponúk) – neukladám
-ERROR:   [kaufland] cyklus s nejasnou platnosťou (2026-12-15 až 2026-12-24, 513/995 ponúk) – neukladám
+ERROR:   [kaufland] cyklus s nejasnou platnosťou (2026-12-15 až 2026-12-24, 514/996 ponúk) – neukladám
+ERROR:   [kaufland] cyklus s nejasnou platnosťou (2026-12-15 až 2026-12-24, 514/996 ponúk) – neukladám
 [lidl] kontrolujem: kontrola dát na stránke
 [tesco] kontrolujem: kontrola dát na stránke
 [coop] kontrolujem: kontrola dát na stránke
 [kraj] kontrolujem: kontrola dát na stránke
+  [ai] 1 strán z cache (neplatí sa znova)
+  [ai] batch msgbatch_01Nf9UJk9XLmh3hUNQ56YshW: 21 strán odoslaných
+  [ai] strana 1/22: 4 zliav (batch)
+  [ai] strana 2/22: 10 zliav (batch)
+  [ai] strana 3/22: 1 zliav (batch)
+  [ai] strana 4/22: 2 zliav (batch)
+  [ai] strana 5/22: 9 zliav (batch)
+  [ai] strana 6/22: 12 zliav (batch)
+  [ai] strana 7/22: 1 zliav (batch)
+  [ai] strana 8/22: 1 zliav (batch)
+  [ai] strana 9/22: 12 zliav (batch)
+  [ai] strana 10/22: 11 zliav (batch)
+  [ai] strana 11/22: 1 zliav (batch)
+  [ai] strana 12/22: 1 zliav (batch)
+  [ai] strana 13/22: 12 zliav (batch)
+  [ai] strana 14/22: 6 zliav (batch)
+  [ai] strana 15/22: 6 zliav (batch)
+  [ai] strana 16/22: 7 zliav (batch)
+  [ai] strana 17/22: 7 zliav (batch)
+  [ai] strana 18/22: 1 zliav (batch)
+  [ai] strana 19/22: 7 zliav (batch)
+  [ai] strana 21/22: 2 zliav (batch)
+  [ai] strana 22/22: 11 zliav (batch)
+[kraj] AI: 112 zliav (pôvodný parser 78), strán 22, model claude-sonnet-5-5, tokeny 45276/7159 (z cache 1 strán, batch 21), zahodených 2, opravených percent 0
+[kraj] uložené: kraj/2026-12-17.json (112 zliav, 2026-12-17 až 2026-12-31)
 [drogerie101] kontrolujem: kontrola dát na stránke
 WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/101_DROGERIA_vianocny_online_letak_od_2._12._FINAL_20MB.pdf: nenašla sa platnosť
 [yeme] kontrolujem: kontrola dát na stránke
-[yeme] zmeny od 2026-12-15: 682 → 683 produktov, pribudlo 1, ubudlo 0, zmenená cena 0
-[yeme] uložené: yeme/2026-12-16.json (683 zliav, 2026-12-16 až 2026-12-17)
+[yeme] zmeny od 2026-12-15: 682 → 684 produktov, pribudlo 3, ubudlo 1, zmenená cena 0
+[yeme] uložené: yeme/2026-12-16.json (684 zliav, 2026-12-16 až 2026-12-17)
 [teta] kontrolujem: kontrola dát na stránke
 [teta] strana 0: 50 produktov doteraz
 [teta] strana 1: 106 produktov doteraz
 [teta] strana 2: 160 produktov doteraz
 [teta] strana 3: 214 produktov doteraz
 [teta] strana 4: 272 produktov doteraz
-[teta] strana 5: 330 produktov doteraz
-[teta] strana 6: 385 produktov doteraz
+[teta] strana 5: 329 produktov doteraz
+[teta] strana 6: 384 produktov doteraz
 [teta] strana 7: 442 produktov doteraz
 [teta] strana 8: 498 produktov doteraz
 [teta] strana 9: 554 produktov doteraz
@@ -72,41 +67,37 @@ WARN:   [drogerie101] https://101drogerie.sk/storage/app/media/letak/letak_2026/
 [teta] strana 23: 1359 produktov doteraz
 [teta] strana 24: 1412 produktov doteraz
 [teta] strana 25: 1466 produktov doteraz
-[teta] strana 26: 1526 produktov doteraz
+[teta] strana 26: 1524 produktov doteraz
 [teta] strana 27: 1581 produktov doteraz
 [teta] strana 28: 1639 produktov doteraz
 [teta] strana 29: 1699 produktov doteraz
 [teta] strana 30: 1759 produktov doteraz
 [teta] strana 31: 1819 produktov doteraz
 [teta] strana 32: 1879 produktov doteraz
-[teta] strana 33: 1937 produktov doteraz
-[teta] strana 34: 1990 produktov doteraz
-[teta] strana 35: 2033 produktov doteraz
-[teta] strana 36: 2085 produktov doteraz
-[teta] strana 37: 2118 produktov doteraz
-[teta] strana 38: 2150 produktov doteraz
+[teta] strana 33: 1936 produktov doteraz
+[teta] strana 34: 1988 produktov doteraz
+[teta] strana 35: 2030 produktov doteraz
+[teta] strana 36: 2082 produktov doteraz
+[teta] strana 37: 2113 produktov doteraz
+[teta] strana 38: 2146 produktov doteraz
 [teta] strana 39: 2193 produktov doteraz
-[teta] strana 40: 2236 produktov doteraz
+[teta] strana 40: 2235 produktov doteraz
 [teta] strana 41: 2286 produktov doteraz
-[teta] strana 42: 2333 produktov doteraz
-[teta] strana 43: 2366 produktov doteraz
+[teta] strana 42: 2331 produktov doteraz
+[teta] strana 43: 2364 produktov doteraz
 [teta] strana 44: 2413 produktov doteraz
 [teta] strana 45: 2473 produktov doteraz
-[teta] strana 46: 2532 produktov doteraz
+[teta] strana 46: 2531 produktov doteraz
 [teta] strana 47: 2590 produktov doteraz
-[teta] strana 48: 2633 produktov doteraz
-[teta] strana 49: 2685 produktov doteraz
-[teta] strana 50: 2691 produktov doteraz
-[teta] strana 51: 2691 produktov doteraz
-[teta] zmeny od 2026-12-15: 2693 → 2691 produktov, pribudlo 0, ubudlo 2, zmenená cena 6
-[teta] uložené: teta/2026-12-16.json (2691 zliav, 2026-12-16 až 2026-12-17)
-odstránený starý leták billa/2026-12-02.json
-odstránený starý leták teta/2026-12-07.json
-odstránený starý leták yeme/2026-12-07.json
-[billa] billa/2026-12-16.json: doplnené ponuky z predchádzajúceho letáku, ktorých platnosť ešte trvá
-[billa] billa/2026-12-16.json: znova zaradených 19 produktov do kategórií
+[teta] strana 48: 2630 produktov doteraz
+[teta] strana 49: 2683 produktov doteraz
+[teta] strana 50: 2683 produktov doteraz
+[teta] zmeny od 2026-12-15: 2693 → 2683 produktov, pribudlo 0, ubudlo 10, zmenená cena 7
+[teta] uložené: teta/2026-12-16.json (2683 zliav, 2026-12-16 až 2026-12-17)
+[kraj] kraj/2026-12-17.json: doplnené ponuky z predchádzajúceho letáku, ktorých platnosť ešte trvá
+[kraj] kraj/2026-12-17.json: znova zaradených 3 produktov do kategórií
 [yeme] yeme/2026-12-16.json: znova zaradených 212 produktov do kategórií
-[teta] teta/2026-12-16.json: znova zaradených 1023 produktov do kategórií
-[classify] názvy na zaradenie: 161, typy od AI: 152, kategórie od AI: 161, slová od AI: 161
+[teta] teta/2026-12-16.json: znova zaradených 1019 produktov do kategórií
+[classify] názvy na zaradenie: 93, typy od AI: 90, kategórie od AI: 93, slová od AI: 93
 index.json aktualizovaný
-[preklad] 8727 názvov, 1993 častí podrobností a podmienok; nových 199 (z 199), model claude-haiku-5-5, tokeny 3878/5774
+[preklad] 8812 názvov, 2006 častí podrobností a podmienok; nových 98 (z 98), model claude-haiku-5-5, tokeny 2141/1299

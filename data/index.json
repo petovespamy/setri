@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:43:29.308Z",
+  "updatedAt": "2026-12-16T15:37:49.746Z",
   "leaflets": [
     {
       "store": "billa",
@@ -113,6 +113,16 @@
       "count": 109,
       "ai": true,
       "rev": "7abb2c60ea"
+    },
+    {
+      "store": "kraj",
+      "file": "kraj/2026-12-17.json",
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-31",
+      "source": "https://view.publitas.com/75539/3615319/pdfs/82e40114-197c-45c5-81f2-6570613848de.pdf",
+      "count": 138,
+      "ai": true,
+      "rev": "9372707ff4"
     },
     {
       "store": "lidl",
@@ -232,8 +242,8 @@
       "validFrom": "2026-12-16",
       "validTo": "2026-12-17",
       "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-16",
-      "count": 2691,
-      "rev": "b42781e42c"
+      "count": 2683,
+      "rev": "6aa7d2e411"
     },
     {
       "store": "yeme",
@@ -313,8 +323,8 @@
       "validFrom": "2026-12-16",
       "validTo": "2026-12-17",
       "source": "https://www.yeme.sk/hrdinovia#2026-12-16",
-      "count": 683,
-      "rev": "8fa900e99c"
+      "count": 684,
+      "rev": "c96c8b5201"
     }
   ]
 }
