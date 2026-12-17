@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:37:49.746Z",
+  "updatedAt": "2026-12-17T11:14:55.420Z",
   "leaflets": [
     {
       "store": "billa",
@@ -48,16 +48,6 @@
     },
     {
       "store": "coop",
-      "file": "coop/2026-12-03.json",
-      "validFrom": "2026-12-03",
-      "validTo": "2026-12-09",
-      "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-48-2026",
-      "count": 362,
-      "ai": true,
-      "rev": "009aef0a02"
-    },
-    {
-      "store": "coop",
       "file": "coop/2026-12-10.json",
       "validFrom": "2026-12-10",
       "validTo": "2026-12-16",
@@ -78,31 +68,12 @@
     },
     {
       "store": "kaufland",
-      "file": "kaufland/2026-12-03.json",
-      "validFrom": "2026-12-03",
-      "validTo": "2026-12-09",
-      "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-03",
-      "count": 821,
-      "rev": "d8914ed39b"
-    },
-    {
-      "store": "kaufland",
-      "file": "kaufland/2026-12-10.json",
-      "validFrom": "2026-12-10",
-      "validTo": "2026-12-16",
-      "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-10",
-      "count": 755,
-      "rev": "899bd9d61c"
-    },
-    {
-      "store": "kraj",
-      "file": "kraj/2026-12-03.json",
-      "validFrom": "2026-12-03",
-      "validTo": "2026-12-09",
-      "source": "https://view.publitas.com/75539/3582144/pdfs/3ddaa5cc-8fdb-4d68-a9a4-447ee81c1668.pdf",
-      "count": 105,
-      "ai": true,
-      "rev": "52af578b75"
+      "file": "kaufland/2026-12-15.json",
+      "validFrom": "2026-12-15",
+      "validTo": "2026-12-24",
+      "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-15",
+      "count": 582,
+      "rev": "1b5e45e176"
     },
     {
       "store": "kraj",
@@ -119,10 +90,10 @@
       "file": "kraj/2026-12-17.json",
       "validFrom": "2026-12-17",
       "validTo": "2026-12-31",
-      "source": "https://view.publitas.com/75539/3615319/pdfs/82e40114-197c-45c5-81f2-6570613848de.pdf",
-      "count": 138,
+      "source": "https://view.publitas.com/75539/3615319/pdfs/79e82061-72d8-4d14-80a3-77ae59d4e65d.pdf",
+      "count": 142,
       "ai": true,
-      "rev": "9372707ff4"
+      "rev": "949a20c25a"
     },
     {
       "store": "lidl",
@@ -139,10 +110,10 @@
       "file": "lidl/2026-12-14.json",
       "validFrom": "2026-12-14",
       "validTo": "2026-12-20",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a26539-394d-7ac1-b299-8392f8cf7432/Letak-OD-PONDELKA-Platny-od-14-12-2026-00.pdf",
-      "count": 646,
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a26539-394d-7ac1-b299-8392f8cf7432/Aktualny-letak-Platny-od-14-12-2026-01.pdf",
+      "count": 653,
       "ai": true,
-      "rev": "1341fade56"
+      "rev": "7fda47942a"
     },
     {
       "store": "tesco",
@@ -163,15 +134,6 @@
       "count": 763,
       "ai": true,
       "rev": "4998cf3abe"
-    },
-    {
-      "store": "teta",
-      "file": "teta/2026-12-08.json",
-      "validFrom": "2026-12-08",
-      "validTo": "2026-12-09",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-08",
-      "count": 2729,
-      "rev": "8b4080a6d5"
     },
     {
       "store": "teta",
@@ -246,13 +208,13 @@
       "rev": "6aa7d2e411"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-08.json",
-      "validFrom": "2026-12-08",
-      "validTo": "2026-12-09",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-08",
-      "count": 699,
-      "rev": "2a93cb96e6"
+      "store": "teta",
+      "file": "teta/2026-12-17.json",
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-18",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-17",
+      "count": 2679,
+      "rev": "df752b8257"
     },
     {
       "store": "yeme",
@@ -325,6 +287,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-16",
       "count": 684,
       "rev": "c96c8b5201"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-12-17.json",
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-18",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-17",
+      "count": 727,
+      "rev": "54f8a9fcb6"
     }
   ]
 }
