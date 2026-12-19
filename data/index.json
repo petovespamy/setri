@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:14:11.564Z",
+  "updatedAt": "2026-12-19T12:42:05.246Z",
   "leaflets": [
     {
       "store": "billa",
@@ -101,9 +101,9 @@
       "validFrom": "2026-12-17",
       "validTo": "2026-12-31",
       "source": "https://view.publitas.com/75539/3615319/pdfs/79e82061-72d8-4d14-80a3-77ae59d4e65d.pdf",
-      "count": 142,
+      "count": 122,
       "ai": true,
-      "rev": "949a20c25a"
+      "rev": "b8674c44c6"
     },
     {
       "store": "lidl",
@@ -153,7 +153,7 @@
       "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/30872512-799e-420d-8601-fb15515a7422/20261210000425057_2026_P42_SK_HM-CHM.pdf",
       "count": 763,
       "ai": true,
-      "rev": "4998cf3abe"
+      "rev": "74e528d8f0"
     },
     {
       "store": "teta",
@@ -316,6 +316,56 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-19",
       "count": 724,
       "rev": "90297b2cdd"
+    },
+    {
+      "store": "terno",
+      "file": "terno/2026-12-17.json",
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-31",
+      "source": "https://view.publitas.com/75539/3615320/pdfs/6e680664-92c1-4181-84a8-a23843d94132.pdf",
+      "count": 183,
+      "rev": "5ee3f9ac26",
+      "ai": true
+    },
+    {
+      "store": "billa",
+      "file": "billa/2026-12-16-bonus.json",
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-27",
+      "source": "https://view.publitas.com/64070/3615213/pdfs/4b6ba1c3-6b1a-41ac-a928-81793d2915c2.pdf",
+      "count": 133,
+      "rev": "48228fc8f5",
+      "ai": true
+    },
+    {
+      "store": "billa",
+      "file": "billa/2026-12-21-extra.json",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "source": "https://view.publitas.com/64070/3626887/pdfs/ebf22aff-74a2-4965-b002-8d7f536ac844.pdf",
+      "count": 45,
+      "rev": "f838f24606",
+      "ai": true
+    },
+    {
+      "store": "tesco",
+      "file": "tesco/2026-11-23-vianocny-katalog.json",
+      "validFrom": "2026-11-23",
+      "validTo": "2026-12-27",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/afec4eb5-086e-4193-8d96-408b1456deec/20261119002533338_2026_P39-GIFT-CATALOGUE_SK_HM-CHM.pdf",
+      "count": 159,
+      "rev": "17fdacab75",
+      "ai": true
+    },
+    {
+      "store": "tesco",
+      "file": "tesco/2026-12-16-supermarket.json",
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-26",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/7b76ad00-00cf-4acd-8a78-a312200b203c/20261210000903941_2026_P42_SK_SM.pdf",
+      "count": 214,
+      "rev": "f7d33368f1",
+      "ai": true
     }
   ]
 }
