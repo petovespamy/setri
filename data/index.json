@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:10:13.694Z",
+  "updatedAt": "2026-12-19T11:12:57.006Z",
   "leaflets": [
     {
       "store": "billa",
@@ -123,7 +123,7 @@
       "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a288f1-6ec3-709e-a2ae-95af9ade4f55/Letak-OD-PONDELKA-Platny-od-21-12-2026-00.pdf",
       "count": 94,
       "ai": false,
-      "rev": "1bf4467528"
+      "rev": "97faed22bb"
     },
     {
       "store": "tesco",
