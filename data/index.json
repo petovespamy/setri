@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:31:09.122Z",
+  "updatedAt": "2026-12-19T12:14:11.564Z",
   "leaflets": [
     {
       "store": "billa",
@@ -64,7 +64,17 @@
       "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-50-2026",
       "count": 359,
       "ai": true,
-      "rev": "5929a21596"
+      "rev": "121f1de2ab"
+    },
+    {
+      "store": "coop",
+      "file": "coop/2026-12-21.json",
+      "validFrom": "2026-12-21",
+      "validTo": "2027-01-04",
+      "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-51-2026",
+      "count": 319,
+      "ai": true,
+      "rev": "9696b56d07"
     },
     {
       "store": "kaufland",
