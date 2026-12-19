@@ -224,7 +224,7 @@ export async function readFlyerWithAI(pdfBuffer, { apiKey = process.env.ANTHROPI
 
     // Odovzdanie strán (HANDOFF_DIR): neprečítané strany sa uložia ako JPEG s kľúčmi do cache a beh sa skončí
     // bez čítania cez API a bez ukladania ponúk. Čítanie potom spraví človek/Claude a zapíše do cache.
-    if (process.env.HANDOFF_DIR) {
+    if (process.env.HANDOFF_DIR && pending.length) {
       await fs.mkdir(process.env.HANDOFF_DIR, { recursive: true });
       const manifest = [];
       for (const it of pending) {
