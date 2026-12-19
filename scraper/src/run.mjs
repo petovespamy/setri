@@ -181,6 +181,26 @@ function needsCheck(leaflets) {
   return null;
 }
 
+/** Letáky, ktoré obchod vydal, ale ešte nie sú uložené (napr. čakajú na prečítanie). Zapíše sa do data/pending.json. */
+const foundLeaflets = new Map();
+const scannedStores = new Set();
+function noteFound(store, validFrom, validTo, source) {
+  foundLeaflets.set(`${store}|${source ?? validFrom}`, { store, validFrom: validFrom ?? null, validTo: validTo ?? null, source: source ?? null });
+}
+
+async function writePending(index) {
+  const file = path.join(DATA, "pending.json");
+  let old = [];
+  try { old = JSON.parse(await fs.readFile(file, "utf8")).pending ?? []; } catch { /* súbor ešte nie je */ }
+  const kept = old.filter((p) => !scannedStores.has(p.store));
+  const pending = [...kept, ...foundLeaflets.values()].filter((p) => {
+    if (p.validTo && p.validTo < today) return false;
+    return !index.leaflets.some((l) => l.store === p.store && ((p.source && l.source === p.source) || (p.validFrom && l.validFrom === p.validFrom)));
+  });
+  pending.sort((a, b) => a.store.localeCompare(b.store) || (a.validFrom ?? "").localeCompare(b.validFrom ?? ""));
+  await fs.writeFile(file, JSON.stringify({ checkedAt: new Date().toISOString(), pending }, null, 2) + "\n", "utf8");
+}
+
 async function processStore(store, index) {
   const mine = index.leaflets.filter((l) => l.store === store.id);
   const rereads = [];
@@ -196,6 +216,7 @@ async function processStore(store, index) {
     return false;
   }
   console.log(`[${store.id}] kontrolujem: ${reason}`);
+  scannedStores.add(store.id);
 
   // Obchody, ktoré majú dáta priamo na stránke (bez PDF), vracajú hotové letáky.
   if (store.fetchLeaflets) {
@@ -216,6 +237,7 @@ async function processStore(store, index) {
       changed = true;
     }
     for (const lf of fetched) {
+      noteFound(store.id, lf.validFrom, lf.validTo, lf.source);
       if (useAI && lf.pdf) {
         // Za AI čítanie platíme, takže nikdy nečítame leták, ktorý už skončil.
         if (lf.validTo < today) {
@@ -292,6 +314,7 @@ async function processStore(store, index) {
   for (const item of found) {
     const source = item.pdfUrl.split("?")[0];
     if (!force && mine.some((l) => l.source === source && !rereads.includes(l))) continue;
+    noteFound(store.id, item.validFrom, item.validTo, source);
 
     console.log(`[${store.id}] sťahujem ${source}`);
     const pdf = await download(item.pdfUrl);
@@ -517,6 +540,7 @@ async function main() {
   if (changed) changed = (await stampRevisions(index)) || changed;
 
   // Posledná poistka: ak by index obsahoval zlú alebo si odporujúcu platnosť, beh skončí chybou (Actions zčervenie).
+  await writePending(index);
   const audit = await auditIndex(index);
   for (const p of audit) console.error(`KONTROLA PLATNOSTI: ${p}`);
   if (audit.length || problems) failures += audit.length + problems;
