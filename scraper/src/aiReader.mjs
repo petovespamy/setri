@@ -222,6 +222,22 @@ export async function readFlyerWithAI(pdfBuffer, { apiKey = process.env.ANTHROPI
     }
     if (usage.cachedPages) console.log(`  [ai] ${usage.cachedPages} strán z cache (neplatí sa znova)`);
 
+    // Odovzdanie strán (HANDOFF_DIR): neprečítané strany sa uložia ako JPEG s kľúčmi do cache a beh sa skončí
+    // bez čítania cez API a bez ukladania ponúk. Čítanie potom spraví človek/Claude a zapíše do cache.
+    if (process.env.HANDOFF_DIR) {
+      await fs.mkdir(process.env.HANDOFF_DIR, { recursive: true });
+      const manifest = [];
+      for (const it of pending) {
+        const name = `p${String(it.i + 1).padStart(3, "0")}.jpg`;
+        await fs.writeFile(path.join(process.env.HANDOFF_DIR, name), Buffer.from(it.b64, "base64"));
+        manifest.push({ page: it.i + 1, file: name, key: it.key });
+      }
+      await fs.writeFile(path.join(process.env.HANDOFF_DIR, "manifest.json"),
+        JSON.stringify({ model, promptVersion: PROMPT_VERSION, totalPages: files.length, cachedPages: usage.cachedPages, pending: manifest }, null, 1), "utf8");
+      console.log(`  [handoff] ${manifest.length} strán uložených do ${process.env.HANDOFF_DIR}, končím`);
+      process.exit(0);
+    }
+
     try {
       const finish = (it, out, how) => {
         pageDeals[it.i] = out.deals;
