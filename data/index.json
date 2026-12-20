@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:42:05.246Z",
+  "updatedAt": "2026-12-20T10:21:17.948Z",
   "leaflets": [
     {
       "store": "billa",
@@ -18,6 +18,26 @@
       "source": "https://view.publitas.com/64070/3607620/pdfs/6b23ac01-8f4c-4e9f-b9d3-c172c256e723.pdf",
       "ai": true,
       "rev": "3660aabe43"
+    },
+    {
+      "store": "billa",
+      "file": "billa/2026-12-16-bonus.json",
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-27",
+      "source": "https://view.publitas.com/64070/3615213/pdfs/4b6ba1c3-6b1a-41ac-a928-81793d2915c2.pdf",
+      "count": 440,
+      "rev": "63d2da76ee",
+      "ai": true
+    },
+    {
+      "store": "billa",
+      "file": "billa/2026-12-21-extra.json",
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "source": "https://view.publitas.com/64070/3626887/pdfs/ebf22aff-74a2-4965-b002-8d7f536ac844.pdf",
+      "count": 352,
+      "rev": "0b56a9bc38",
+      "ai": true
     },
     {
       "store": "billa-katalog",
@@ -101,9 +121,9 @@
       "validFrom": "2026-12-17",
       "validTo": "2026-12-31",
       "source": "https://view.publitas.com/75539/3615319/pdfs/79e82061-72d8-4d14-80a3-77ae59d4e65d.pdf",
-      "count": 122,
+      "count": 144,
       "ai": true,
-      "rev": "b8674c44c6"
+      "rev": "cc7ed04c18"
     },
     {
       "store": "lidl",
@@ -133,7 +153,27 @@
       "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a288f1-6ec3-709e-a2ae-95af9ade4f55/Letak-OD-PONDELKA-Platny-od-21-12-2026-00.pdf",
       "count": 514,
       "ai": true,
-      "rev": "fb73cad19e"
+      "rev": "4b3cf413ab"
+    },
+    {
+      "store": "terno",
+      "file": "terno/2026-12-17.json",
+      "validFrom": "2026-12-17",
+      "validTo": "2026-12-31",
+      "source": "https://view.publitas.com/75539/3615320/pdfs/6e680664-92c1-4181-84a8-a23843d94132.pdf",
+      "count": 183,
+      "rev": "ba37be0f71",
+      "ai": true
+    },
+    {
+      "store": "tesco",
+      "file": "tesco/2026-11-23-vianocny-katalog.json",
+      "validFrom": "2026-11-23",
+      "validTo": "2026-12-27",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/afec4eb5-086e-4193-8d96-408b1456deec/20261119002533338_2026_P39-GIFT-CATALOGUE_SK_HM-CHM.pdf",
+      "count": 159,
+      "rev": "16be12ff7e",
+      "ai": true
     },
     {
       "store": "tesco",
@@ -156,13 +196,14 @@
       "rev": "74e528d8f0"
     },
     {
-      "store": "teta",
-      "file": "teta/2026-12-11.json",
-      "validFrom": "2026-12-11",
-      "validTo": "2026-12-12",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-11",
-      "count": 2700,
-      "rev": "6fa66ce0ca"
+      "store": "tesco",
+      "file": "tesco/2026-12-16-supermarket.json",
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-26",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/7b76ad00-00cf-4acd-8a78-a312200b203c/20261210000903941_2026_P42_SK_SM.pdf",
+      "count": 566,
+      "rev": "66ad717f92",
+      "ai": true
     },
     {
       "store": "teta",
@@ -237,13 +278,13 @@
       "rev": "fe0b45b536"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-11.json",
-      "validFrom": "2026-12-11",
-      "validTo": "2026-12-12",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-11",
-      "count": 680,
-      "rev": "271de2c986"
+      "store": "teta",
+      "file": "teta/2026-12-20.json",
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-21",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-20",
+      "count": 1239,
+      "rev": "af46cf758a"
     },
     {
       "store": "yeme",
@@ -318,54 +359,13 @@
       "rev": "90297b2cdd"
     },
     {
-      "store": "terno",
-      "file": "terno/2026-12-17.json",
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-31",
-      "source": "https://view.publitas.com/75539/3615320/pdfs/6e680664-92c1-4181-84a8-a23843d94132.pdf",
-      "count": 183,
-      "rev": "5ee3f9ac26",
-      "ai": true
-    },
-    {
-      "store": "billa",
-      "file": "billa/2026-12-16-bonus.json",
-      "validFrom": "2026-12-16",
-      "validTo": "2026-12-27",
-      "source": "https://view.publitas.com/64070/3615213/pdfs/4b6ba1c3-6b1a-41ac-a928-81793d2915c2.pdf",
-      "count": 133,
-      "rev": "48228fc8f5",
-      "ai": true
-    },
-    {
-      "store": "billa",
-      "file": "billa/2026-12-21-extra.json",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "source": "https://view.publitas.com/64070/3626887/pdfs/ebf22aff-74a2-4965-b002-8d7f536ac844.pdf",
-      "count": 45,
-      "rev": "f838f24606",
-      "ai": true
-    },
-    {
-      "store": "tesco",
-      "file": "tesco/2026-11-23-vianocny-katalog.json",
-      "validFrom": "2026-11-23",
-      "validTo": "2026-12-27",
-      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/afec4eb5-086e-4193-8d96-408b1456deec/20261119002533338_2026_P39-GIFT-CATALOGUE_SK_HM-CHM.pdf",
-      "count": 159,
-      "rev": "17fdacab75",
-      "ai": true
-    },
-    {
-      "store": "tesco",
-      "file": "tesco/2026-12-16-supermarket.json",
-      "validFrom": "2026-12-16",
-      "validTo": "2026-12-26",
-      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/7b76ad00-00cf-4acd-8a78-a312200b203c/20261210000903941_2026_P42_SK_SM.pdf",
-      "count": 214,
-      "rev": "f7d33368f1",
-      "ai": true
+      "store": "yeme",
+      "file": "yeme/2026-12-20.json",
+      "validFrom": "2026-12-20",
+      "validTo": "2026-12-21",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-20",
+      "count": 724,
+      "rev": "815f91bbf8"
     }
   ]
 }
