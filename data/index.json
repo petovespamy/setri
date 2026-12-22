@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:13:50.872Z",
+  "updatedAt": "2026-12-22T11:59:02.075Z",
   "leaflets": [
     {
       "store": "billa",
@@ -102,8 +102,8 @@
       "validFrom": "2026-12-15",
       "validTo": "2026-12-24",
       "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-15",
-      "count": 639,
-      "rev": "8f2d59403d"
+      "count": 633,
+      "rev": "d0322cf87f"
     },
     {
       "store": "kraj",
@@ -197,15 +197,6 @@
     },
     {
       "store": "teta",
-      "file": "teta/2026-12-13.json",
-      "validFrom": "2026-12-13",
-      "validTo": "2026-12-14",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-13",
-      "count": 2697,
-      "rev": "13ad57241a"
-    },
-    {
-      "store": "teta",
       "file": "teta/2026-12-14.json",
       "validFrom": "2026-12-14",
       "validTo": "2026-12-15",
@@ -277,13 +268,13 @@
       "rev": "0361dbe450"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-13.json",
-      "validFrom": "2026-12-13",
-      "validTo": "2026-12-14",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-13",
-      "count": 680,
-      "rev": "b22161e46f"
+      "store": "teta",
+      "file": "teta/2026-12-22.json",
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-23",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-22",
+      "count": 649,
+      "rev": "257c93737e"
     },
     {
       "store": "yeme",
@@ -356,6 +347,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-21",
       "count": 721,
       "rev": "7889d4254e"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-12-22.json",
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-23",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-22",
+      "count": 719,
+      "rev": "a40e41b6ff"
     }
   ]
 }
