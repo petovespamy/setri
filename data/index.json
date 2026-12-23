@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-22T11:59:02.075Z",
+  "updatedAt": "2026-12-23T11:46:01.271Z",
   "leaflets": [
-    {
-      "store": "billa",
-      "file": "billa/2026-12-09.json",
-      "validFrom": "2026-12-09",
-      "validTo": "2026-12-15",
-      "source": "https://view.publitas.com/64070/3592194/pdfs/d271b334-9e41-49ae-9c36-499c26b115b7.pdf",
-      "ai": true,
-      "rev": "99b445bee5"
-    },
     {
       "store": "billa",
       "file": "billa/2026-12-16.json",
@@ -106,6 +97,15 @@
       "rev": "d0322cf87f"
     },
     {
+      "store": "kaufland",
+      "file": "kaufland/2026-12-25.json",
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-31",
+      "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-25",
+      "count": 578,
+      "rev": "0f682103f3"
+    },
+    {
       "store": "kraj",
       "file": "kraj/2026-12-10.json",
       "validFrom": "2026-12-10",
@@ -167,16 +167,6 @@
     },
     {
       "store": "tesco",
-      "file": "tesco/2026-12-07.json",
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-15",
-      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/5e07686e-214a-410d-8317-13513992ce02/20261203163324800_2026_P41_SK_HM-CHM.pdf",
-      "count": 759,
-      "ai": true,
-      "rev": "8a460dce9c"
-    },
-    {
-      "store": "tesco",
       "file": "tesco/2026-12-16.json",
       "validFrom": "2026-12-16",
       "validTo": "2026-12-26",
@@ -196,13 +186,14 @@
       "ai": true
     },
     {
-      "store": "teta",
-      "file": "teta/2026-12-14.json",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-15",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-14",
-      "count": 2695,
-      "rev": "c86790c342"
+      "store": "tesco",
+      "file": "tesco/2026-12-27.json",
+      "validFrom": "2026-12-27",
+      "validTo": "2027-01-03",
+      "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/52addf57-6c49-4cee-ad00-c6808f75e426/20261216235632261_2026_P43_SK_HM-CHM.pdf",
+      "count": 728,
+      "ai": false,
+      "rev": "0147666678"
     },
     {
       "store": "teta",
@@ -277,13 +268,13 @@
       "rev": "257c93737e"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-14.json",
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-15",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-14",
-      "count": 678,
-      "rev": "25a6c08a16"
+      "store": "teta",
+      "file": "teta/2026-12-23.json",
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-24",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-23",
+      "count": 663,
+      "rev": "c6b81601f5"
     },
     {
       "store": "yeme",
@@ -356,6 +347,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-22",
       "count": 719,
       "rev": "a40e41b6ff"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-12-23.json",
+      "validFrom": "2026-12-23",
+      "validTo": "2026-12-24",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-23",
+      "count": 719,
+      "rev": "6ee946d8a1"
     }
   ]
 }
