@@ -2334,3 +2334,290 @@ ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"au
 ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfBeToVXKNWNmy6YCv1"}
 [preklad] 8748 názvov, 1929 častí podrobností a podmienok; nových 0 (z 2793), model claude-haiku-5-5, tokeny 0/0
 ERROR: Zlyhali obchody: tesco
+2026-12-23T12:35:47.087Z
+Warning: Cannot polyfill `DOMMatrix`, rendering may be broken.
+Warning: Cannot polyfill `Path2D`, rendering may be broken.
+[tesco] kontrolujem: opakovaný pokus po zlyhaní
+  [tesco] sťahujem tesco-letak-2026-12-27
+  [tesco] záložný parser: 348 ponúk z 350 cien na letáku
+WARN:   [tesco] nespárované: strana 23: cena 0.79, názov "250 g" nevyzerá správne
+WARN:   [tesco] nespárované: strana 26: cena 0.43, názov "7days croissant" nevyzerá správne
+ERROR:   [ai] batch zlyhal (HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfb7nFiyqx4BdJXvQYL"}), zvyšok čítam bežne
+ERROR:   [ai] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfb8J1c2XV8jTjS5rBN"}
+[tesco] AI: 0 zliav (pôvodný parser 348), strán 36, model claude-sonnet-5-5, tokeny 0/0 (z cache 0 strán, batch 0), zahodených 0, opravených percent 0
+WARN: [tesco] AI neprečítala 36 strán, používam pôvodný parser
+ERROR: [tesco] POZOR: leták 2026-12-27 až 2027-01-03 prečítal len záložný parser, môže byť neúplný. Pri ďalšom behu sa AI skúsi znova.
+[tesco] uložené: tesco/2026-12-27.json (348 zliav, 2026-12-27 až 2027-01-03)
+[tesco] tesco/2026-12-27.json: doplnené ponuky z predchádzajúceho letáku, ktorých platnosť ešte trvá
+[tesco] tesco/2026-12-27.json: znova zaradených 25 produktov do kategórií
+ERROR: [classify] batch zlyhal (HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfb9LGi17h2gGvtjeFV"}), všetko prebehne bežne
+ERROR: [classify] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfb9esPQpLQYShvaGGW"}
+ERROR: [classify] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfbTG3L3tKedz7kZZ16"}
+ERROR: [classify] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfc44Yf1XQZ9pxJmJiQ"}
+ERROR: [classify] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfcMhhFvNYNHsUKfHgB"}
+ERROR: [classify] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfcxPmE33bXoehC6vpz"}
+ERROR: [classify] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdFzvULdaNpr9CJNFa"}
+ERROR: [classify] prerušené: AI je nedostupná (sieť alebo limit). Hotová práca sa uloží, zvyšok dobehne nabudúce.
+[classify] názvy na zaradenie: 392, typy od AI: 0, kategórie od AI: 0, slová od AI: 0
+ERROR: KONTROLA PLATNOSTI: [billa] letáky sa prekrývajú: 2026-12-16–2026-12-27 a 2026-12-16–2026-12-27
+ERROR: KONTROLA PLATNOSTI: [billa] letáky sa prekrývajú: 2026-12-16–2026-12-27 a 2026-12-21–2026-12-24
+ERROR: KONTROLA PLATNOSTI: [coop] letáky sa prekrývajú: 2026-12-17–2026-12-24 a 2026-12-21–2027-01-04
+ERROR: KONTROLA PLATNOSTI: [tesco] letáky sa prekrývajú: 2026-11-23–2026-12-27 a 2026-12-16–2026-12-26
+ERROR: KONTROLA PLATNOSTI: [tesco] letáky sa prekrývajú: 2026-12-16–2026-12-26 a 2026-12-16–2026-12-26
+index.json aktualizovaný
+ERROR:   [preklad] batch zlyhal (HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdHGKnc2rSLanPhndJ"}), zvyšok prekladám bežne
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdHkqJtXiHSRUcoXCL"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdJ8uV5boGdSiPQqrF"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdJUkP5nnPDzd2Keax"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdJpbBpwpYBo2LWZi4"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdKAAnSCFqm7jMzrmY"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdKWFqpK7TuYS9EHoq"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdKr6icKgB87qtt3M3"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdLCgR64hMGWcBT18P"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdLYWuSKCWZtKXp3ev"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdLtc5QzjJrxLneuXc"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdMFgk9EtH1rCwNYus"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdMeFTVxrJY2FNgfVU"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdMzLijYZjCm1KfYuT"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdNLv3autdNxq8gqeK"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdNgGLrtKeT51dyTjG"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdP26EA4FmDziDrNsk"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdPMgTHFsWF4usXfZA"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdPjkZxoiCF2UGTNHQ"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdQ66FavD1wh4T2W3v"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdQSRwFHtbW4b59hjc"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdQnWYMn9qxorr7GEx"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdR8rEc9DDokAnopZc"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdRUgPvgR3MrEtG4Uk"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdRpXKWRrvSrU1GtMU"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdSAMTupk3gmrfCUEV"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdSWhahWdTJiiJWFiU"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdStWo3ACuPUPHTWSu"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdTFb3SZkSStmnjwLq"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdTawWxp8beHNUQfi5"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdTwkxnpkvu4cPHXAi"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdUcwXysKYrw6hWsBM"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdUyXfqkL87GhxhrDE"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdVKMxcH14EBAAfFCZ"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdViAxD2mLphQ4BEvF"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdW4kviHU6gnRBTgFf"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdWRqQCWsyhJ1AVU5x"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdWnAtwbm6tggfXWft"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdX9zr8xvL2QGCo2j7"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdXWLHQPFbexGT7ajW"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdXsAVW8Qm6E85fZfJ"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdYDEtGL5Dj9XLoSGi"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdYYqdpC9U479cCP9g"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdYuAnHrixFTvj5Asy"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdZFFkHnirzaWoCw3y"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdZbqDKnwpwk7kFRNq"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdZxvJH1dSsP8T3DvP"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdaJkz27rSm3sYScb7"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdafLXXR3ihk9tRKp8"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdb2fYfqhhehYDv3o6"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdbPyrFHY3Kwi6Fi3g"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdbjaQkzpkQnQTfahr"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdc79oTPr4J2xqt554"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdcSjpLVQmBkiu7cK4"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdcqYn8VkCVRRcfHZf"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfddCPSmXkHrrsGyzoZ"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfddYiaeURg4b9RJTcJ"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfddu43ZmabXdaWBYoE"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdeJMkLMUVMWKgfp1F"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdeeSrZCLTFqj2wpc9"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdezHGpbZR6Agod9Tc"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdfKsa2uDdvqCVxzSG"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdfgTpV3XXtQQdxysQ"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdg3HeTjZFrZRiLfnq"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdgPd5BMSXC82sRoQV"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdgjx5HHjXBJBixwyx"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdh72Z9quRmSAwgXMj"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdhScttuqXayQC1NsE"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdhnTGpZerGtBaMRox"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdi83zeaydues1wSiF"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdiVsj3z5JJFWc2M9p"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdiqDVt6XvhL1LAWPU"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdjBYJHQBkngGDtEAg"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdjYt2mnUba45j7KUu"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdjtiX1bFirVNV59xG"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdkEoTdm8PzeHGBM6R"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdkbscc2AEjWtkXLVa"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdkwxvy8tSqDicCz8Q"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdmJnp3AXUrozMahDy"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdmddjMCxEv2ZzGvJ6"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdmyjBrnx9DqPykbqE"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdnLJS7gryFsSYNyZe"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdnid8JJewk5b8ueyw"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdo4TXEuPjUH8ybp22"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdoS38eJxufk5YiF52"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdom8WTHFnWr2QZj2W"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdp6yRA4ZypqWHN17K"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdpT4DeUk9LKiFncs6"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdpnPybYRf7sUupUBK"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdq8jXTxkiwUU9m6Rb"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdr538waNk6EVjjvc7"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdrRcN8PzuPLr1a5o8"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdrnwurCf3cgMdeiLe"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfds9n8cN3fE5K14onv"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdsVNPHreQ4m9mg6vT"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdsqgwHQ3GccD4eqCB"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdtDmDnmiaueDTZBV7"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdtbqGb6XcGVJx64ev"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdtxBAy9QfQF9JmxXo"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfduHWGqBXhr2dEVApA"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfduf67y8824fVh8H6b"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdv2fEueQPsyukuXLS"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdvPFLESAp5WL5MX1f"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdvjLEadmd5XVtbQ37"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdw7PxwsFZdZi3zXVz"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdwTj4voSCaQtJiw5Q"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdwtH4r3YmG5o2hqho"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdxF6yWQ4tSrFjZM2L"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdxahehW5WBoYHvSv5"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdxw2z5tNtRN58TQwy"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdyHrhwQVGASGARYiD"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdydCwCiF2G2b7tzcr"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdyy3wp5a2W32HbH8A"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdzJdhtVzSbR96BbKw"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfdzexjqNkpsJVnEbje"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe114VEmQRcTkFnBgk"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe1M8yyxkvm9BwR55p"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe1gEwZjDsiBYenmp8"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe22p8ZdyAQwK9esXi"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe2NekT3dNR7NXndgw"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe2jVWGdLb2Q8s1ZHz"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe34pkn2zqvgZgaFxH"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe3RfT9TVAywpyTkjV"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe3myytmp1saxLR9a9"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe48aLoD9mpguyuUzy"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe4UANE4bzo5EBAjiP"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe4pzZRLk2ZnbfNK3y"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe5AayTUMHMvSX2brh"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe5XQzErCXYbCB4bji"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe5rzhDALjZVZmFQuC"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe6DqM9cZFa23eFtep"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe6ZRmFzKJYy3MhzsL"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe6vVZ2yTJFCU6J2NM"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe7G6TNwqFXMewAKfB"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe7cB6UYoXuyFW2tmy"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe7xFrPxP1hYoJy1Qw"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe8KbEssZCwhiZHhSU"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe8fgNJ3M2ZQwqyPMV"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe9219Zmt4tXzoDJP6"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe9MrJ1eMdtow1oiFF"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfe9hwAnKB6NApQ43kG"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeA3XPyAHs8WuH4VnG"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeAP7ZU8v6rrBhvXgd"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeAjhXZezaaSjRVuTq"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeB71hWqjWYp1rbLwx"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeBScTcSghdfoRSpix"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeBoBpZavPVTwGRDBd"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeC92FeG22t3ZcbNP9"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeCVcYbDK5EBxzSjBV"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeCqSp6Xm2UKQL6MGK"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeDBnd7eADnRWeBMVd"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeDXNeEnfXvqxL5drH"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeDsTDHcxwNK8Sy7Hf"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeEDJHy9F7m795n7eA"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeEYt18bn49ssNCXbQ"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeEuigjirKY6hhVxEC"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeFGJMpDTCdT9FCHaw"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeFc8rXtkEn5yDa2Qd"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeFwixQQtJP2fPZwgC"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeGHKmQCGRCheso82o"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeGe9F8HDfpdiLDZt4"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeGzUsgcUQ7WiLfaxD"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeHM4RTEit6ZhkYErF"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeHg9p761fgYNZ91vT"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeJ3VHXPFcbGovQZAb"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeJQZCfAViG6uk14gB"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeJkuCBK5QG48wv8Px"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeK7jPJH7J3jnnCMhy"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeKV3d49FA6ygbYvDr"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeKpe6aRUWCnpmh4Sj"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeLAUVrsmSg1vFSE5Q"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeLVaYbduyrHL7sPux"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeLrf3XNBP7w8kfUpJ"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeMDEivLAJ3bkvHKHU"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeMaJWVWPN9GzySnx1"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeMx8ifsdYdz5FkJXV"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeNJDKz9Zg68SfFuoB"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeNe3z8vstJqkrYJeg"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeNytUQF8xS4ERVLjn"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfePJyqApX8YcsJpgTD"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfePf59ZT9GPsJbMFD3"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeQ2eMDrsqrJkanwbD"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeQTShcxK9RgUc9wBR"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeQp2okRsdLP2h53ky"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeR9cgpF1grk1zLJxQ"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeRWwLCEXCfFNtng3Q"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeRs2d4F1F7E8ENyAq"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeSEMxiJs6Re2766Yq"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeSbBPvuXqTB7ANQjU"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeSw2FdNkAeC5TA37C"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeTGcPpDqGU6kmnPn7"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeTcD1ykvA9gAG763f"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeTxnSy3zbp8hHrpzZ"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeUHt7x6DbdtLFV4H9"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeUexY6GWGXsSoFd7h"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeV138Z97dhmQqMxrV"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeVM8RphnvSPndzGQR"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeVihrxHZcvce7tCan"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeWAjVFW5wjh6CUcqK"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeWWKts36h1dNh5bUZ"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeWsQPESQdqTAaHmcz"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeXDF2UtGF9BKnYuF8"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeXaKL2hXbJpuZcMmV"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeXuftvNW4EzF3NFX9"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeYGFBoNLqhNyoSC16"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeYc69rpn7kn5BevE4"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeYztmcnsgB8NQgWTE"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeZNUcUU2zgXmWXor2"}
+ERROR:   [preklad] batch zlyhal (HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeZmnWE4xbneNgJ85f"}), zvyšok prekladám bežne
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfea7Ny5AYsr1oXtouF"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeaTTgWgyJaarZf14N"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeaoYYD9g9iRoQLcLv"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfebANG3qYAUnBb8jwV"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfebVixumc84mVJZJLL"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfebrYaZp3ZWxJLvdPR"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfecEcid7SR5bMHmawk"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfecu3oFUWd5QhG5k6h"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfedG8rTa2Gw6HHS4rf"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfedcxCsAwVKEVUmSn8"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfedxo29HRfWfAZyi99"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeeJeCsRFi7L5mSWm5"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeefU4qzPxv3SbH96d"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfef1Jp3xWtHMb9zcGj"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfefLPgduMdU6bQsrHW"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfefgyVEptQmCSeteMg"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeg1ptJkzBbidvBg9i"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfegNA7fJPvx4Dboura"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfegiVq3BmBkLXBU7ks"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeh5pRDyxgZohzQH8h"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfehk1mWaN95npe6wmr"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfei6qVNuxaCg1Aa1Sn"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeiTuyu3VT4c9hFsak"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeiqEyWFv6rK1LFsDQ"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfejBLKjzAsitqGZui1"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfejXfUPAAqSnKxwGvY"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfejt16DKoGZ8HTUMR8"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfekDqe955CpY8Dr5Fb"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfekZBRnP8du6qowmRP"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfekxz3afro9c9MPfVC"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfemJKozyVhP7RXGTqt"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfemeuY5nnzVCzXXH9K"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfen1EjSuCuV93EWjKp"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfenMpqLzq7FSgww4QR"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfenhuN9wGkSvYoFbBR"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeo5EibkME2LG716gF"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeoS4U8gJoB9LxEhRw"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeon9aHwfrsN7tupaN"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfep9UNGzSqM1ATQBes"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfepVZPtbCHY7jBPfHs"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfepqteaYk4999n17Kg"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeqCyaKJGQxhNhXKXN"}
+ERROR:   [preklad] pokus 1 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeqZZ2SysiKnra4iFk"}
+ERROR:   [preklad] pokus 2 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJfeqw8RMwiPyPhhQAoT"}
+ERROR:   [preklad] pokus 3 zlyhal: HTTP 401: {"type":"error","error":{"type":"authentication_error","message":"invalid x-api-key"},"request_id":"req_011CiJferGDpb3c35zC9xQ9K"}
+[preklad] 8748 názvov, 1929 častí podrobností a podmienok; nových 0 (z 2793), model claude-haiku-5-5, tokeny 0/0
+ERROR: Zlyhali obchody: tesco
