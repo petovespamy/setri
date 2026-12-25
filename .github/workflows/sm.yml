@@ -1,0 +1,21 @@
+name: Jednorazový export Tesco supermarket
+on:
+  push:
+    branches: [tesco-sm-export]
+permissions:
+  contents: write
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --prefix scraper
+      - run: command -v pdftoppm >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
+      - run: node scraper/src/smExport.mjs
+      - run: |
+          git config user.name setri-bot; git config user.email setri-bot@users.noreply.github.com
+          git checkout --orphan handoff; git rm -rf -q --cached . || true; git clean -fdxq
+          cp -r /tmp/o/. .; git add -A; git commit -q -m "Strany letáku tesco-supermarket na čítanie"; git push -f origin handoff

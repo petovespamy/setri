@@ -1,0 +1,11 @@
+import fs from "node:fs/promises"; import {execFileSync} from "node:child_process";
+import { readPdfPages } from "./pdf.mjs"; import { parseTesco } from "./tescoParser.mjs";
+const q="query($c:CountryCode!,$t:LeafletType!,$s:String!){leafletBySlug(country:$c,leafletType:$t,slug:$s){id type leafletUrl validFrom validTo}}";
+const r=await fetch("https://api.prod.retail.tesco.com/marketing/leaflets-be/graphql",{method:"POST",headers:{"content-type":"application/json","user-agent":"Mozilla/5.0"},body:JSON.stringify({query:q,variables:{c:"sk",t:"SM",s:"tesco-letak-2026-12-27"}})});
+const j=await r.json(); console.log(JSON.stringify(j)); const l=j.data.leafletBySlug;
+const b=Buffer.from(await (await fetch(l.leafletUrl)).arrayBuffer());
+await fs.mkdir("/tmp/o",{recursive:true}); await fs.writeFile("/tmp/f.pdf",b);
+execFileSync("pdftoppm",["-jpeg","-jpegopt","quality=85","-scale-to","1568","/tmp/f.pdf","/tmp/o/p"]);
+const pages=await readPdfPages(b.buffer.slice(b.byteOffset,b.byteOffset+b.byteLength));
+const per=pages.map((p,i)=>({page:i+1,deals:parseTesco([p])}));
+await fs.writeFile("/tmp/o/manifest.json",JSON.stringify({leaflet:l,per}));
