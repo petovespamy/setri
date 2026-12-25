@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:27:16.009Z",
+  "updatedAt": "2026-12-25T20:43:46.417Z",
   "leaflets": [
     {
       "store": "billa",
@@ -36,8 +36,8 @@
       "validFrom": "2026-12-28",
       "validTo": "2027-01-03",
       "source": "https://view.publitas.com/64070/3626886/pdfs/c2e4a788-fbd5-4b3b-b2cb-363b790516de.pdf",
-      "ai": false,
-      "rev": "4744672594"
+      "ai": true,
+      "rev": "75ede5f082"
     },
     {
       "store": "billa-katalog",
@@ -92,9 +92,9 @@
       "validFrom": "2026-12-16",
       "validTo": "2026-12-29",
       "source": "https://101drogerie.sk/storage/app/media/letak/letak_2026/LA23_2026_FINAL_SCREEN.pdf",
-      "count": 107,
-      "ai": false,
-      "rev": "92639b3894"
+      "count": 178,
+      "ai": true,
+      "rev": "f518d09cdd"
     },
     {
       "store": "kaufland",
@@ -145,6 +145,16 @@
       "rev": "4b3cf413ab"
     },
     {
+      "store": "lidl",
+      "file": "lidl/2026-12-28.json",
+      "validFrom": "2026-12-28",
+      "validTo": "2027-01-03",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2a2d3-65d2-7d21-af0e-be943be371f3/Letak-OD-PONDELKA-Platny-od-28-12-2026-00.pdf",
+      "count": 45,
+      "ai": false,
+      "rev": "e2a2fb62fa"
+    },
+    {
       "store": "terno",
       "file": "terno/2026-12-17.json",
       "validFrom": "2026-12-17",
@@ -190,9 +200,9 @@
       "validFrom": "2026-12-27",
       "validTo": "2027-01-03",
       "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/52addf57-6c49-4cee-ad00-c6808f75e426/20261216235632261_2026_P43_SK_HM-CHM.pdf",
-      "count": 728,
-      "ai": false,
-      "rev": "0147666678"
+      "count": 738,
+      "ai": true,
+      "rev": "960f710f6b"
     },
     {
       "store": "teta",
