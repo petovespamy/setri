@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:22:28.709Z",
+  "updatedAt": "2026-12-25T11:45:40.693Z",
   "leaflets": [
     {
       "store": "billa",
@@ -85,6 +85,16 @@
       "count": 319,
       "ai": true,
       "rev": "9696b56d07"
+    },
+    {
+      "store": "drogerie101",
+      "file": "drogerie101/2026-12-16.json",
+      "validFrom": "2026-12-16",
+      "validTo": "2026-12-29",
+      "source": "https://101drogerie.sk/storage/app/media/letak/letak_2026/LA23_2026_FINAL_SCREEN.pdf",
+      "count": 107,
+      "ai": false,
+      "rev": "92639b3894"
     },
     {
       "store": "kaufland",
@@ -186,15 +196,6 @@
     },
     {
       "store": "teta",
-      "file": "teta/2026-12-16.json",
-      "validFrom": "2026-12-16",
-      "validTo": "2026-12-17",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-16",
-      "count": 2683,
-      "rev": "6aa7d2e411"
-    },
-    {
-      "store": "teta",
       "file": "teta/2026-12-17.json",
       "validFrom": "2026-12-17",
       "validTo": "2026-12-18",
@@ -266,13 +267,13 @@
       "rev": "493f99de36"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-16.json",
-      "validFrom": "2026-12-16",
-      "validTo": "2026-12-17",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-16",
-      "count": 684,
-      "rev": "c96c8b5201"
+      "store": "teta",
+      "file": "teta/2026-12-25.json",
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-26",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-25",
+      "count": 663,
+      "rev": "b9b37b3872"
     },
     {
       "store": "yeme",
@@ -345,6 +346,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-24",
       "count": 725,
       "rev": "3ca9c72392"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-12-25.json",
+      "validFrom": "2026-12-25",
+      "validTo": "2026-12-26",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-25",
+      "count": 716,
+      "rev": "a1728b9ce0"
     }
   ]
 }
