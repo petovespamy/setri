@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:55:35.647Z",
+  "updatedAt": "2026-12-25T21:01:45.669Z",
   "leaflets": [
     {
       "store": "billa",
@@ -202,7 +202,7 @@
       "source": "https://digitalcontent.api.tesco.com/v2/media/dotcom-hu/52addf57-6c49-4cee-ad00-c6808f75e426/20261216235632261_2026_P43_SK_HM-CHM.pdf",
       "count": 759,
       "ai": true,
-      "rev": "763f82f9e6"
+      "rev": "9d20d9fe38"
     },
     {
       "store": "teta",
