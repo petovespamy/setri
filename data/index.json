@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:01:45.669Z",
+  "updatedAt": "2026-12-26T11:14:14.676Z",
   "leaflets": [
     {
       "store": "billa",
@@ -206,15 +206,6 @@
     },
     {
       "store": "teta",
-      "file": "teta/2026-12-17.json",
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-18",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-17",
-      "count": 2679,
-      "rev": "df752b8257"
-    },
-    {
-      "store": "teta",
       "file": "teta/2026-12-18.json",
       "validFrom": "2026-12-18",
       "validTo": "2026-12-19",
@@ -286,13 +277,13 @@
       "rev": "b9b37b3872"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-17.json",
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-18",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-17",
-      "count": 727,
-      "rev": "54f8a9fcb6"
+      "store": "teta",
+      "file": "teta/2026-12-26.json",
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-27",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-26",
+      "count": 663,
+      "rev": "ac68c72f6b"
     },
     {
       "store": "yeme",
@@ -365,6 +356,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-25",
       "count": 716,
       "rev": "a1728b9ce0"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-12-26.json",
+      "validFrom": "2026-12-26",
+      "validTo": "2026-12-27",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-26",
+      "count": 716,
+      "rev": "46c856dfb8"
     }
   ]
 }
