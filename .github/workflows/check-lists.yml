@@ -1,0 +1,33 @@
+name: Kontrola zdieľaných zoznamov
+
+on:
+  schedule:
+    - cron: "47 5 * * *"   # každý deň o 5:47 UTC (6:47 / 7:47 na Slovensku)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Kontrola servera
+        run: node scraper/src/listsCheck.mjs
+      - name: Upozornenie
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: "Zdieľané zoznamy: server neodpovedá"
+        run: |
+          # Kým je upozornenie otvorené, ďalšie sa nevytvára.
+          open=$(gh issue list --state open --limit 200 --json title --jq '[.[] | select(.title == env.TITLE)] | length')
+          [ "$open" = "0" ] || exit 0
+          gh issue create --title "$TITLE" --assignee "$GITHUB_REPOSITORY_OWNER" --body "@$GITHUB_REPOSITORY_OWNER Kontrola servera setri-zoznamy (Supabase) zlyhala trikrát po sebe. Zdieľanie zoznamov s Androidom teraz pravdepodobne nefunguje, projekt môže byť pozastavený. Podrobnosti: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
