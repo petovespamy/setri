@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:36:25.073Z",
+  "updatedAt": "2026-12-29T13:00:15.897Z",
   "leaflets": [
     {
       "store": "billa",
@@ -111,8 +111,8 @@
       "validFrom": "2026-12-25",
       "validTo": "2026-12-31",
       "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-25",
-      "count": 576,
-      "rev": "cd1c171ca0"
+      "count": 574,
+      "rev": "df19a8b08f"
     },
     {
       "store": "kraj",
@@ -139,10 +139,10 @@
       "file": "lidl/2026-12-28.json",
       "validFrom": "2026-12-28",
       "validTo": "2027-01-03",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2a2d3-65d2-7d21-af0e-be943be371f3/Letak-OD-PONDELKA-Platny-od-28-12-2026-00.pdf",
-      "count": 430,
-      "ai": true,
-      "rev": "2a43616456"
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2a2d3-65d2-7d21-af0e-be943be371f3/Aktualny-letak-Platny-od-28-12-2026-01.pdf",
+      "count": 45,
+      "ai": false,
+      "rev": "4ab8427a2d"
     },
     {
       "store": "terno",
@@ -193,15 +193,6 @@
       "count": 759,
       "ai": true,
       "rev": "9d20d9fe38"
-    },
-    {
-      "store": "teta",
-      "file": "teta/2026-12-20.json",
-      "validFrom": "2026-12-20",
-      "validTo": "2026-12-21",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-20",
-      "count": 1239,
-      "rev": "af46cf758a"
     },
     {
       "store": "teta",
@@ -276,13 +267,13 @@
       "rev": "47a39c8393"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-20.json",
-      "validFrom": "2026-12-20",
-      "validTo": "2026-12-21",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-20",
-      "count": 724,
-      "rev": "815f91bbf8"
+      "store": "teta",
+      "file": "teta/2026-12-29.json",
+      "validFrom": "2026-12-29",
+      "validTo": "2026-12-30",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-29",
+      "count": 664,
+      "rev": "bc56a06f6c"
     },
     {
       "store": "yeme",
@@ -355,6 +346,15 @@
       "source": "https://www.yeme.sk/hrdinovia#2026-12-28",
       "count": 715,
       "rev": "2790c0054d"
+    },
+    {
+      "store": "yeme",
+      "file": "yeme/2026-12-29.json",
+      "validFrom": "2026-12-29",
+      "validTo": "2026-12-30",
+      "source": "https://www.yeme.sk/hrdinovia#2026-12-29",
+      "count": 716,
+      "rev": "30a47fa392"
     }
   ]
 }
