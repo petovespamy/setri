@@ -1,4 +1,11 @@
 {
-  "checkedAt": "2026-12-29T14:39:10.343Z",
-  "pending": []
+  "checkedAt": "2026-12-30T12:10:50.660Z",
+  "pending": [
+    {
+      "store": "coop",
+      "validFrom": "2027-01-05",
+      "validTo": "2027-01-13",
+      "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-01-2027"
+    }
+  ]
 }
