@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:58:54.966Z",
+  "updatedAt": "2027-01-01T15:09:48.632Z",
   "leaflets": [
     {
       "store": "billa",
@@ -124,6 +124,16 @@
       "count": 45,
       "ai": false,
       "rev": "4ab8427a2d"
+    },
+    {
+      "store": "lidl",
+      "file": "lidl/2027-01-04.json",
+      "validFrom": "2027-01-04",
+      "validTo": "2027-01-10",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a2c7cb-ba2f-7829-b20d-1d39edc7d37a/Letak-OD-PONDELKA-Platny-od-04-01-2027-00.pdf",
+      "count": 52,
+      "ai": false,
+      "rev": "0d358f578d"
     },
     {
       "store": "terno",
