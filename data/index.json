@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:20:35.287Z",
+  "updatedAt": "2027-01-01T13:06:34.666Z",
   "leaflets": [
     {
       "store": "billa",
@@ -22,16 +22,6 @@
     },
     {
       "store": "billa",
-      "file": "billa/2026-12-21-extra.json",
-      "validFrom": "2026-12-21",
-      "validTo": "2026-12-24",
-      "source": "https://view.publitas.com/64070/3626887/pdfs/ebf22aff-74a2-4965-b002-8d7f536ac844.pdf",
-      "count": 352,
-      "rev": "0b56a9bc38",
-      "ai": true
-    },
-    {
-      "store": "billa",
       "file": "billa/2026-12-28.json",
       "validFrom": "2026-12-28",
       "validTo": "2027-01-03",
@@ -50,31 +40,12 @@
     },
     {
       "store": "billa-katalog",
-      "file": "billa-katalog/2026-11-11-vianocne-darceky-billa.json",
-      "validFrom": "2026-11-11",
-      "validTo": "2026-12-24",
-      "source": "https://view.publitas.com/64070/3510705/pdfs/32593879-d4ec-4153-b4b1-7e2804ea987e.pdf",
-      "ai": true,
-      "rev": "04d3c3dc2c"
-    },
-    {
-      "store": "billa-katalog",
       "file": "billa-katalog/2026-12-09-vianocne-pecenie-2-billa.json",
       "validFrom": "2026-12-09",
       "validTo": "2026-12-31",
       "source": "https://view.publitas.com/64070/3599073/pdfs/009f55ea-5b42-423d-aceb-71a665bfb136.pdf",
       "ai": true,
       "rev": "a94b2416ab"
-    },
-    {
-      "store": "coop",
-      "file": "coop/2026-12-17.json",
-      "validFrom": "2026-12-17",
-      "validTo": "2026-12-24",
-      "source": "https://www.coop.sk/letaky/potraviny-supermarket-a-tempo-50-2026",
-      "count": 359,
-      "ai": true,
-      "rev": "121f1de2ab"
     },
     {
       "store": "coop",
@@ -105,15 +76,6 @@
       "count": 95,
       "ai": false,
       "rev": "29b968f6b3"
-    },
-    {
-      "store": "kaufland",
-      "file": "kaufland/2026-12-15.json",
-      "validFrom": "2026-12-15",
-      "validTo": "2026-12-24",
-      "source": "https://predajne.kaufland.sk/aktualna-ponuka/prehlad.html#2026-12-15",
-      "count": 631,
-      "rev": "f5598c7cab"
     },
     {
       "store": "kaufland",
@@ -225,15 +187,6 @@
     },
     {
       "store": "teta",
-      "file": "teta/2026-12-23.json",
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-24",
-      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2026-12-23",
-      "count": 663,
-      "rev": "c6b81601f5"
-    },
-    {
-      "store": "teta",
       "file": "teta/2026-12-24.json",
       "validFrom": "2026-12-24",
       "validTo": "2026-12-25",
@@ -296,13 +249,13 @@
       "rev": "0ee9a59dc4"
     },
     {
-      "store": "yeme",
-      "file": "yeme/2026-12-23.json",
-      "validFrom": "2026-12-23",
-      "validTo": "2026-12-24",
-      "source": "https://www.yeme.sk/hrdinovia#2026-12-23",
-      "count": 719,
-      "rev": "6ee946d8a1"
+      "store": "teta",
+      "file": "teta/2027-01-01.json",
+      "validFrom": "2027-01-01",
+      "validTo": "2027-01-02",
+      "source": "https://www.tetadrogerie.sk/produkty/?letak=true#2027-01-01",
+      "count": 580,
+      "rev": "91dd1e5de6"
     },
     {
       "store": "yeme",
