@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T15:12:52.756Z",
+  "checkedAt": "2027-01-02T11:45:15.384Z",
   "pending": [
     {
       "store": "coop",
@@ -9,9 +9,9 @@
     },
     {
       "store": "yeme",
-      "validFrom": "2027-01-01",
-      "validTo": "2027-01-02",
-      "source": "https://www.yeme.sk/hrdinovia#2027-01-01"
+      "validFrom": "2027-01-02",
+      "validTo": "2027-01-03",
+      "source": "https://www.yeme.sk/hrdinovia#2027-01-02"
     }
   ]
 }
